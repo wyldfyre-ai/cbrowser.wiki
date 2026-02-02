@@ -2,6 +2,8 @@
 
 **Run CBrowser as an MCP server for Claude Desktop integration.**
 
+> **Looking for Remote MCP?** See [[Remote MCP Server]] for deploying CBrowser as a remote MCP server for claude.ai custom connectors. No local installation required!
+
 ---
 
 ## What is MCP?

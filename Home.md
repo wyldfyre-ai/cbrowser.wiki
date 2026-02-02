@@ -1,18 +1,45 @@
 # CBrowser
 
-**The only browser automation that asks: "Can a real user complete this safely?"**
+**The browser automation built for AI agents, not human developers.**
 
-Most AI automation tools ask if a task *can* be completed. CBrowser asks if an **elderly first-timer on mobile** can complete it—and whether the automation should even be allowed to try.
+Most browser automation tools are built for humans writing scripts. CBrowser is built from the ground up as an MCP server for AI agents—natural language is the primary interface, not an afterthought.
 
 ---
 
-## Why CBrowser?
+## The AI-Native Difference
 
-| What Others Do | What CBrowser Does |
-|----------------|-------------------|
-| Test if buttons click | Test if **real humans** can use your site |
-| Execute any command blindly | **Constitutional safety** prevents dangerous actions |
-| Generic automation | **Claude-native** MCP integration |
+| Traditional Tools | CBrowser (AI-Native) |
+|-------------------|----------------------|
+| Scripts written by humans | Natural language as primary interface |
+| Stateless between calls | **Session persistence across calls** |
+| Manual test maintenance | **Self-healing selectors + AI repair** |
+| Only does what you script | **Autonomous discovery (hunt_bugs)** |
+| Single execution path | **Persona-based testing for real users** |
+| Fails silently | **Built-in chaos engineering** |
+| Developer perspective | **Constitutional safety for AI autonomy** |
+
+---
+
+## Try It Now
+
+### Remote MCP (claude.ai) ⭐ NEW
+
+Use CBrowser in claude.ai with zero installation:
+
+1. Go to **claude.ai → Settings → Integrations → Custom MCP**
+2. Add: `https://cbrowser-mcp.wyldfyre.ai/mcp`
+3. You now have 31 browser automation tools!
+
+See [[Remote MCP Server]] for deploying your own.
+
+### Local MCP (Claude Desktop)
+
+```bash
+npm install cbrowser
+npx playwright install chromium
+```
+
+See [[MCP Server]] for Claude Desktop setup.
 
 ---
 
@@ -23,6 +50,10 @@ Most AI automation tools ask if a task *can* be completed. CBrowser asks if an *
 - [[Constitutional Safety]] - Understanding action zones
 - [[Persona Testing]] - User perspective testing
 
+### Integration ⭐
+- [[Remote MCP Server]] - Deploy for claude.ai (NEW)
+- [[MCP Server]] - Claude Desktop integration
+
 ### Features (v6.x)
 - [[Natural Language Tests]] - Write tests in plain English (v6.1.0)
 - [[AI Test Repair]] - Automatically fix broken tests (v6.2.0)
@@ -32,46 +63,41 @@ Most AI automation tools ask if a task *can* be completed. CBrowser asks if an *
 ### Reference
 - [[CLI Reference]] - All commands
 - [[API Reference]] - Programmatic usage
-- [[MCP Server]] - Claude Desktop integration
-
-### Resources
 - [[Examples]] - Code samples
 - [[FAQ]] - Common questions
 - [[Troubleshooting]] - Solving problems
 
 ---
 
-## Feature Comparison
+## 8 Things Only CBrowser Does
 
-| Feature | CBrowser | Skyvern | Browser-Use | Testim |
-|---------|:--------:|:-------:|:-----------:|:------:|
-| Self-healing selectors | ✅ | ✅ | ✅ | ✅ |
-| Natural language | ✅ | ✅ | ✅ | ⚠️ |
-| **Constitutional safety zones** | ✅ | ❌ | ❌ | ❌ |
-| **Multi-persona comparison** | ✅ | ❌ | ❌ | ❌ |
-| **Human behavior simulation** | ✅ | ❌ | ❌ | ❌ |
-| **Claude MCP server** | ✅ | ❌ | ❌ | ❌ |
-| Flaky test detection | ✅ | ❌ | ❌ | ✅ |
-| AI test repair | ✅ | ❌ | ❌ | ⚠️ |
+| Capability | Description |
+|------------|-------------|
+| **AI-Native Architecture** | Built as MCP server for AI agents |
+| **Remote MCP** | Connect claude.ai directly |
+| **Session Persistence** | State persists across calls |
+| **Autonomous Discovery** | hunt_bugs finds issues you didn't know to look for |
+| **Chaos Engineering** | chaos_test injects failures |
+| **Constitutional Safety** | Action zones prevent dangerous operations |
+| **Multi-Persona Testing** | Test as elderly, mobile, first-timer users |
+| **AI Test Repair** | Automatically fix broken tests |
 
 ---
 
-## Installation
+## Feature Comparison
 
-```bash
-npm install cbrowser
-npx playwright install chromium
-```
+### AI-Native Capabilities (Only CBrowser)
 
-## Quick Example
-
-```bash
-# Test if a real user can complete checkout
-npx cbrowser compare-personas \
-  --start "https://your-site.com" \
-  --goal "Complete checkout" \
-  --personas power-user,elderly-user,mobile-user
-```
+| Capability | CBrowser | Skyvern | Browser-Use | Playwright |
+|------------|:--------:|:-------:|:-----------:|:----------:|
+| **Built as MCP Server** | ✅ Native | ❌ | ❌ | ❌ |
+| **Remote MCP (claude.ai)** | ✅ | ❌ | ❌ | ❌ |
+| **Session persistence** | ✅ | ❌ | ❌ | Manual |
+| **Autonomous bug hunting** | ✅ | ❌ | ❌ | ❌ |
+| **Chaos engineering** | ✅ | ❌ | ❌ | ❌ |
+| **Constitutional safety** | ✅ | ❌ | ❌ | ❌ |
+| **Multi-persona testing** | ✅ | ❌ | ❌ | ❌ |
+| **AI test repair** | ✅ | ❌ | ❌ | ❌ |
 
 ---
 
@@ -80,3 +106,4 @@ npx cbrowser compare-personas \
 - [npm Package](https://www.npmjs.com/package/cbrowser)
 - [GitHub Repository](https://github.com/alexandriashai/cbrowser)
 - [Issue Tracker](https://github.com/alexandriashai/cbrowser/issues)
+- [Remote MCP Demo](https://cbrowser-mcp.wyldfyre.ai/health)

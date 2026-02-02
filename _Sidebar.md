@@ -20,7 +20,8 @@
 - [Test Coverage Map](Test-Coverage-Map) (v6.5)
 
 ### Integration
-- [MCP Server](MCP-Server)
+- [MCP Server](MCP-Server) (Local)
+- [Remote MCP Server](Remote-MCP-Server) (claude.ai) ⭐
 
 ### Reference
 - [CLI Reference](CLI-Reference)
