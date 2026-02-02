@@ -4,6 +4,8 @@
 
 This guide shows how to set up CBrowser on your own server so your entire team can use it through claude.ai without local installation.
 
+> **Version:** 7.4.6 | **Auth:** OAuth 2.1 + API Keys | **Tools:** 31
+
 ---
 
 ## Why Remote MCP?
@@ -19,16 +21,38 @@ This guide shows how to set up CBrowser on your own server so your entire team c
 
 ## Quick Start
 
-### Try the Demo
+### Option 1: Public Demo Server (Rate Limited)
 
-Before deploying your own, try our public demo:
+Try CBrowser without any setup:
+
+| | |
+|---|---|
+| **URL** | `https://cbrowser-mcp-demo.wyldfyre.ai/mcp` |
+| **Auth** | None required |
+| **Rate Limit** | 5 requests/minute, burst of 10 |
+| **Purpose** | Evaluation only |
+
+1. Go to [claude.ai](https://claude.ai)
+2. Open **Settings → Integrations → Custom MCP Servers**
+3. Add: `https://cbrowser-mcp-demo.wyldfyre.ai/mcp`
+4. Click **Connect**
+
+### Option 2: Authenticated Server (Full Access)
+
+For production use with Auth0 OAuth:
+
+| | |
+|---|---|
+| **URL** | `https://cbrowser-mcp.wyldfyre.ai/mcp` |
+| **Auth** | Auth0 OAuth 2.1 |
+| **Rate Limit** | None |
+| **Purpose** | Production use |
 
 1. Go to [claude.ai](https://claude.ai)
 2. Open **Settings → Integrations → Custom MCP Servers**
 3. Add: `https://cbrowser-mcp.wyldfyre.ai/mcp`
-4. Click **Connect**
-
-You now have 31 browser automation tools available!
+4. Complete the Auth0 login flow when prompted
+5. You now have 31 browser automation tools available!
 
 ---
 
@@ -108,6 +132,14 @@ Environment=PORT=3100
 Environment=HOST=127.0.0.1
 Environment=MCP_SESSION_MODE=stateless
 
+# Authentication (choose one or both)
+# API Key authentication
+Environment=MCP_API_KEY=your-secure-api-key
+
+# Auth0 OAuth (for claude.ai)
+Environment=AUTH0_DOMAIN=your-tenant.auth0.com
+Environment=AUTH0_AUDIENCE=https://your-domain.com/
+
 [Install]
 WantedBy=multi-user.target
 ```
@@ -154,9 +186,20 @@ sudo nginx -t && sudo systemctl reload nginx
 
 ### Step 4: Connect to Claude.ai
 
+**With Auth0 OAuth (recommended):**
+
 1. Go to **claude.ai → Settings → Integrations → Custom MCP Servers**
 2. Add URL: `https://cbrowser-mcp.yourdomain.com/mcp`
-3. Click **Connect**
+3. Claude.ai will automatically discover OAuth via `/.well-known/oauth-protected-resource`
+4. Complete the Auth0 login flow when prompted
+5. The connector will be enabled after successful authentication
+
+**With API Key:**
+
+1. Go to **claude.ai → Settings → Integrations → Custom MCP Servers**
+2. Add URL: `https://cbrowser-mcp.yourdomain.com/mcp`
+3. Add header: `Authorization: Bearer your-api-key`
+4. Click **Connect**
 
 ---
 
@@ -225,13 +268,55 @@ The remote MCP server provides 31 tools:
 
 ## Security Considerations
 
-### Authentication
+### Authentication (v7.4.6)
 
-The current MCP server is open. For production:
+CBrowser supports **dual authentication** - both can be enabled simultaneously:
 
-1. **Cloudflare Access** - Add authentication layer
-2. **IP Whitelist** - Restrict to known IPs
-3. **API Keys** - Coming in future version
+#### Auth0 OAuth (for claude.ai)
+
+OAuth 2.1 with PKCE for secure claude.ai integration:
+
+```bash
+# Add to systemd service
+Environment=AUTH0_DOMAIN=your-tenant.auth0.com
+Environment=AUTH0_AUDIENCE=https://your-server.com/
+```
+
+Features:
+- **OAuth 2.1 with PKCE** - Secure authorization flow
+- **JWT & Opaque Token Support** - Validates both via JWKS and userinfo
+- **30-Minute Token Caching** - Avoids Auth0 rate limits
+- **Protected Resource Metadata** - `/.well-known/oauth-protected-resource`
+
+See [Auth0 Setup Guide](https://github.com/alexandriashai/cbrowser/blob/main/docs/AUTH0-SETUP.md) for full configuration.
+
+#### API Keys (for Claude Code CLI)
+
+Simple API key authentication for programmatic access:
+
+```bash
+# Single key
+Environment=MCP_API_KEY=your-secret-key
+
+# Multiple keys
+Environment=MCP_API_KEYS=key1,key2,key3
+```
+
+Usage:
+```bash
+# Bearer token (recommended)
+curl -H "Authorization: Bearer your-api-key" https://your-server/mcp
+
+# X-API-Key header
+curl -H "X-API-Key: your-api-key" https://your-server/mcp
+```
+
+#### Public Endpoints (No Auth)
+
+These endpoints are always accessible:
+- `/health` - Health check
+- `/info` - Server info
+- `/.well-known/oauth-protected-resource` - OAuth metadata
 
 ### Rate Limiting
 
@@ -254,7 +339,19 @@ location / {
 
 ```bash
 curl https://your-domain.com/health
-# {"status":"ok","version":"7.4.2"}
+# {"status":"ok","version":"7.4.6","auth":true,"auth_methods":{"api_key":true,"oauth":true}}
+```
+
+### OAuth Metadata
+
+```bash
+curl https://your-domain.com/.well-known/oauth-protected-resource
+# {
+#   "resource": "https://your-domain.com",
+#   "authorization_servers": ["https://your-tenant.auth0.com"],
+#   "bearer_methods_supported": ["header"],
+#   "scopes_supported": ["openid", "profile", "cbrowser:read", "cbrowser:write"]
+# }
 ```
 
 ### View Logs
@@ -306,3 +403,5 @@ For complete deployment guide with Cloudflare configuration, Docker setup, and m
 - [[MCP Server]] - Local MCP for Claude Desktop
 - [[Getting Started]] - Basic CBrowser setup
 - [[Constitutional Safety]] - Safety in automation
+- [Auth0 Setup Guide](https://github.com/alexandriashai/cbrowser/blob/main/docs/AUTH0-SETUP.md) - Full OAuth configuration
+- [Remote MCP Deployment Guide](https://github.com/alexandriashai/cbrowser/blob/main/docs/REMOTE-MCP-SERVER.md) - Complete deployment docs
