@@ -17,6 +17,7 @@
 - [AI Test Repair](AI-Test-Repair) (v6.2)
 - [Flaky Test Detection](Flaky-Test-Detection) (v6.3)
 - [Performance Regression](Performance-Regression) (v6.4)
+- [Test Coverage Map](Test-Coverage-Map) (v6.5)
 
 ### Integration
 - [MCP Server](MCP-Server)
