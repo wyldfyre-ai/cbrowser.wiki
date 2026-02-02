@@ -22,13 +22,20 @@ Most browser automation tools are built for humans writing scripts. CBrowser is 
 
 ## Try It Now
 
-### Remote MCP (claude.ai) ⭐ NEW
+### Remote MCP (claude.ai) ⭐ v7.4.6
 
 Use CBrowser in claude.ai with zero installation:
 
+**Demo Server (rate limited):**
+1. Go to **claude.ai → Settings → Integrations → Custom MCP**
+2. Add: `https://cbrowser-mcp-demo.wyldfyre.ai/mcp`
+3. Rate limit: 5 requests/minute (for evaluation)
+
+**Authenticated Server (full access):**
 1. Go to **claude.ai → Settings → Integrations → Custom MCP**
 2. Add: `https://cbrowser-mcp.wyldfyre.ai/mcp`
-3. You now have 31 browser automation tools!
+3. Complete Auth0 OAuth login when prompted
+4. You now have 31 browser automation tools!
 
 See [[Remote MCP Server]] for deploying your own.
 
@@ -53,6 +60,13 @@ See [[MCP Server]] for Claude Desktop setup.
 ### Integration ⭐
 - [[Remote MCP Server]] - Deploy for claude.ai (NEW)
 - [[MCP Server]] - Claude Desktop integration
+
+### Features (v7.x)
+- **AI Visual Regression** - Semantic screenshot comparison (v7.0.0)
+- **Cross-Browser Testing** - Chrome, Firefox, Safari comparison (v7.1.0)
+- **Responsive Testing** - Mobile, tablet, desktop viewports (v7.2.0)
+- **A/B Comparison** - Compare staging vs production (v7.3.0)
+- **Auth0 OAuth** - Secure claude.ai integration (v7.4.6)
 
 ### Features (v6.x)
 - [[Natural Language Tests]] - Write tests in plain English (v6.1.0)
