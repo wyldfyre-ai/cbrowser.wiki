@@ -1,0 +1,434 @@
+# Examples
+
+Practical examples for common CBrowser use cases.
+
+---
+
+## Basic Automation
+
+### Navigate and Screenshot
+
+```bash
+# CLI
+npx cbrowser navigate "https://news.ycombinator.com" --screenshot hn.png
+```
+
+```typescript
+// API
+import { CBrowser } from 'cbrowser';
+
+const browser = new CBrowser();
+const result = await browser.navigate('https://news.ycombinator.com');
+console.log(`Title: ${result.title}`);
+console.log(`Load time: ${result.loadTime}ms`);
+await browser.close();
+```
+
+### Fill a Form
+
+```bash
+# CLI
+npx cbrowser navigate "https://example.com/contact"
+npx cbrowser fill "name" "John Doe"
+npx cbrowser fill "email" "john@example.com"
+npx cbrowser fill "message" "Hello, I have a question..."
+npx cbrowser smart-click "Send Message"
+```
+
+```typescript
+// API
+const browser = new CBrowser({ persistent: true });
+await browser.navigate('https://example.com/contact');
+await browser.fill('name', 'John Doe');
+await browser.fill('email', 'john@example.com');
+await browser.fill('message', 'Hello, I have a question...');
+await browser.smartClick('Send Message');
+await browser.close();
+```
+
+---
+
+## Testing
+
+### Simple Test Suite
+
+Create `login-tests.txt`:
+
+```txt
+# Test: Successful Login
+go to https://myapp.com/login
+type "valid@email.com" in email field
+type "correctpassword" in password field
+click "Sign In"
+verify url contains "/dashboard"
+verify page contains "Welcome back"
+
+# Test: Invalid Password
+go to https://myapp.com/login
+type "valid@email.com" in email field
+type "wrongpassword" in password field
+click "Sign In"
+verify page contains "Invalid credentials"
+verify url contains "/login"
+
+# Test: Empty Fields
+go to https://myapp.com/login
+click "Sign In"
+verify page contains "Email is required"
+```
+
+Run:
+
+```bash
+npx cbrowser test-suite login-tests.txt --html
+```
+
+### E-commerce Checkout Test
+
+Create `checkout-tests.txt`:
+
+```txt
+# Test: Add to Cart
+go to https://shop.example.com/products/widget
+click "Add to Cart"
+verify page contains "Added to cart"
+click "View Cart"
+verify page contains "Widget"
+verify page contains "$19.99"
+
+# Test: Complete Purchase
+go to https://shop.example.com/cart
+click "Proceed to Checkout"
+type "John Doe" in name field
+type "john@example.com" in email field
+type "123 Main St" in address field
+type "12345" in zip field
+select "California" from state dropdown
+click "Continue to Payment"
+verify url contains "/payment"
+
+# Test: Apply Discount Code
+go to https://shop.example.com/cart
+type "SAVE10" in discount code field
+click "Apply"
+verify page contains "10% off"
+```
+
+---
+
+## Persona Testing
+
+### Compare User Experience
+
+```bash
+# Compare how different users experience signup
+npx cbrowser compare-personas \
+  --start "https://myapp.com" \
+  --goal "Complete account registration" \
+  --personas power-user,first-timer,elderly-user,mobile-user \
+  --html
+```
+
+### Create Custom Persona
+
+```bash
+# Create persona for your specific users
+npx cbrowser persona create "busy professional checking on mobile during commute" --name commuter
+
+# Use it
+npx cbrowser journey commuter \
+  --start "https://myapp.com" \
+  --goal "Check latest notifications"
+```
+
+### Accessibility Testing
+
+```bash
+# Test with screen reader user
+npx cbrowser journey screen-reader-user \
+  --start "https://myapp.com" \
+  --goal "Navigate to pricing page"
+```
+
+---
+
+## Flaky Test Management
+
+### Find Flaky Tests
+
+```bash
+# Run tests 10 times to find unreliable ones
+npx cbrowser flaky-check tests.txt --runs 10 --output flaky-report.json
+```
+
+### Fix Flaky Tests
+
+```bash
+# Analyze and auto-fix
+npx cbrowser repair-tests tests.txt --auto-apply --verify --output fixed-tests.txt
+```
+
+### CI/CD Integration
+
+```yaml
+# GitHub Actions
+name: Test Suite
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: |
+          npm install cbrowser
+          npx playwright install chromium
+
+      - name: Run tests
+        run: npx cbrowser test-suite tests.txt --output results.json
+
+      - name: Check for flaky tests
+        run: |
+          npx cbrowser flaky-check tests.txt --runs 5 --output flaky.json
+          FLAKY=$(cat flaky.json | jq '.summary.flakyTests')
+          if [ "$FLAKY" -gt "0" ]; then
+            echo "⚠️ Found $FLAKY flaky tests"
+            cat flaky.json | jq '.testAnalyses[] | select(.isFlaky) | .testName'
+          fi
+
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: |
+            results.json
+            flaky.json
+```
+
+---
+
+## Session Management
+
+### Save Authenticated Session
+
+```typescript
+import { CBrowser } from 'cbrowser';
+
+const browser = new CBrowser({ persistent: true });
+
+// Log in manually or automate it
+await browser.navigate('https://myapp.com/login');
+await browser.fill('email', 'user@example.com');
+await browser.fill('password', 'mypassword');
+await browser.smartClick('Sign In');
+
+// Wait for dashboard
+await browser.assert("url contains '/dashboard'");
+
+// Save the session for later
+await browser.saveSession('myapp-logged-in');
+await browser.close();
+```
+
+### Reuse Session
+
+```typescript
+const browser = new CBrowser({ persistent: true });
+
+// Load saved session
+await browser.loadSession('myapp-logged-in');
+
+// Now you're already logged in
+await browser.navigate('https://myapp.com/settings');
+// No login required!
+
+await browser.close();
+```
+
+---
+
+## Data Extraction
+
+### Scrape Product Data
+
+```bash
+npx cbrowser extract "all product names and prices" \
+  --url "https://shop.example.com/category/electronics" \
+  --format json
+```
+
+### Extract Article Content
+
+```typescript
+const browser = new CBrowser();
+await browser.navigate('https://blog.example.com/post/123');
+
+const result = await browser.extract('the main article text');
+console.log(result.data);
+
+await browser.close();
+```
+
+---
+
+## Page Analysis
+
+### Analyze Before Testing
+
+```bash
+# Understand page structure first
+npx cbrowser analyze "https://myapp.com/login"
+```
+
+Output:
+```
+📊 Page Analysis:
+   Title: Login - MyApp
+   Forms: 1
+     - form#login-form (3 fields)
+       - email (input[type=email])
+       - password (input[type=password])
+       - remember (checkbox)
+       🔐 Login form detected
+   Buttons: 2
+     - "Sign In" (primary)
+     - "Forgot Password" (link)
+   Links: 5
+   Has Social Login: ✅ (Google, GitHub)
+   Has CAPTCHA: ❌
+```
+
+### Generate Tests from Analysis
+
+```bash
+npx cbrowser generate-tests "https://myapp.com/login" --output login-tests.txt
+```
+
+---
+
+## Performance Testing
+
+### Check Core Web Vitals
+
+```bash
+npx cbrowser perf "https://myapp.com" --budget-lcp 2500 --budget-cls 0.1
+```
+
+Output:
+```
+📊 Performance Report: https://myapp.com
+
+Core Web Vitals:
+  LCP: 1,823ms ✅ (budget: 2,500ms)
+  FID: 12ms ✅
+  CLS: 0.05 ✅ (budget: 0.1)
+
+Additional Metrics:
+  TTFB: 245ms
+  FCP: 892ms
+  TTI: 2,134ms
+  Total Blocking Time: 89ms
+
+Resources:
+  Total Size: 1.2MB
+  Scripts: 450KB (8 files)
+  Styles: 120KB (3 files)
+  Images: 580KB (12 files)
+```
+
+---
+
+## Complete Workflow Example
+
+```typescript
+import {
+  CBrowser,
+  parseNLTestSuite,
+  runNLTestSuite,
+  detectFlakyTests,
+  repairTestSuite,
+  comparePersonas,
+} from 'cbrowser';
+
+async function fullTestWorkflow() {
+  // 1. Create test suite
+  const suite = parseNLTestSuite(`
+    # Test: Homepage loads
+    go to https://myapp.com
+    verify title contains "MyApp"
+    verify page contains "Get Started"
+
+    # Test: Navigation works
+    go to https://myapp.com
+    click "Features"
+    verify url contains "/features"
+    verify page contains "Our Features"
+
+    # Test: Contact form
+    go to https://myapp.com/contact
+    type "Test User" in name field
+    type "test@example.com" in email field
+    type "This is a test message" in message field
+    click "Send"
+    verify page contains "Thank you"
+  `, "MyApp E2E Tests");
+
+  // 2. Run tests
+  console.log('Running tests...');
+  const testResult = await runNLTestSuite(suite, {
+    continueOnFailure: true,
+    screenshotOnFailure: true,
+  });
+  console.log(`Pass rate: ${testResult.summary.passRate}%`);
+
+  // 3. Check for flaky tests
+  console.log('Checking for flaky tests...');
+  const flakyResult = await detectFlakyTests(suite, { runs: 5 });
+  if (flakyResult.summary.flakyTests > 0) {
+    console.log(`Found ${flakyResult.summary.flakyTests} flaky tests`);
+  }
+
+  // 4. Repair any failures
+  if (testResult.summary.failed > 0) {
+    console.log('Attempting repairs...');
+    const repairResult = await repairTestSuite(suite, {
+      autoApply: true,
+      verifyRepairs: true,
+    });
+    console.log(`Repaired: ${repairResult.summary.repaired} tests`);
+  }
+
+  // 5. Compare user experiences
+  console.log('Running persona comparison...');
+  const comparison = await comparePersonas({
+    startUrl: 'https://myapp.com',
+    goal: 'Navigate to pricing and understand costs',
+    personas: ['power-user', 'first-timer', 'elderly-user'],
+  });
+
+  for (const result of comparison.results) {
+    console.log(`${result.persona}: ${result.success ? 'SUCCESS' : 'FAILED'}`);
+    console.log(`  Time: ${result.totalTime}ms`);
+    console.log(`  Friction: ${result.frictionPoints.length} points`);
+  }
+}
+
+fullTestWorkflow().catch(console.error);
+```
+
+---
+
+## Related
+
+- [[CLI Reference]] - All commands
+- [[API Reference]] - Programmatic usage
+- [[Natural Language Tests]] - Test format
+- [[Persona Testing]] - User perspective testing
