@@ -16,6 +16,7 @@
 - [Natural Language Tests](Natural-Language-Tests) (v6.1)
 - [AI Test Repair](AI-Test-Repair) (v6.2)
 - [Flaky Test Detection](Flaky-Test-Detection) (v6.3)
+- [Performance Regression](Performance-Regression) (v6.4)
 
 ### Integration
 - [MCP Server](MCP-Server)
