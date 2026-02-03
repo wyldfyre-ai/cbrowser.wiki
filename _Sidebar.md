@@ -1,6 +1,6 @@
 ## CBrowser Wiki
 
-**[Home](Home)**
+**[Home](Home)** | v7.4.6
 
 ### Getting Started
 - [Installation](Getting-Started)
@@ -11,6 +11,13 @@
 - [Constitutional Safety](Constitutional-Safety)
 - [Persona Testing](Persona-Testing)
 - [Multi-Persona Comparison](Multi-Persona-Comparison)
+
+### v7.x Features ⭐
+- AI Visual Regression (v7.0)
+- Cross-Browser Testing (v7.1)
+- Responsive Testing (v7.2)
+- A/B Comparison (v7.3)
+- Auth0 OAuth (v7.4.6)
 
 ### v6.x Features
 - [Natural Language Tests](Natural-Language-Tests) (v6.1)
