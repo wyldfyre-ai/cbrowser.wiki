@@ -19,7 +19,50 @@ Try CBrowser instantly in claude.ai with zero installation:
 
 ## Installation
 
-### npm (recommended)
+### Option A: PAI Skill (Claude Code Users)
+
+If you use [Claude Code](https://claude.ai/claude-code) with PAI (Personal AI Infrastructure), install CBrowser as a skill for the best experience:
+
+```bash
+# One-line installation
+curl -fsSL https://raw.githubusercontent.com/alexandriashai/cbrowser/main/scripts/install-skill.sh | bash
+
+# Or via npm CLI
+npx cbrowser install-skill
+```
+
+This creates the full skill structure at `~/.claude/skills/CBrowser/`:
+
+| File/Directory | Purpose |
+|----------------|---------|
+| `SKILL.md` | Main skill file with triggers, routing, CLI reference |
+| `Philosophy.md` | Constitutional safety principles |
+| `AIVision.md` | AI selector documentation |
+| `Personas.md` | Built-in and custom persona system |
+| `Workflows/*.md` | Navigate, Interact, Extract, Test, Journey workflows |
+| `Tools/CBrowser.ts` | CLI wrapper for PAI |
+| `.memory/` | Persistent storage (sessions, selectors, personas) |
+
+**After installation:**
+
+1. Add to `~/.claude/skills/skill-index.json`:
+```json
+{
+  "CBrowser": "~/.claude/skills/CBrowser/SKILL.md"
+}
+```
+
+2. Install dependencies:
+```bash
+npm install -g cbrowser
+npx playwright install
+```
+
+See [[PAI-Skill-Installation]] for detailed guide.
+
+---
+
+### Option B: npm (Standard)
 
 ```bash
 npm install cbrowser
@@ -37,17 +80,16 @@ bun add cbrowser
 yarn add cbrowser
 ```
 
-### Install Browser
+### Install Browsers
 
-CBrowser uses Playwright under the hood. Install the Chromium browser:
+CBrowser uses Playwright under the hood. Install all browsers for cross-browser testing:
 
 ```bash
+# Recommended: Install all browsers
+npx playwright install
+
+# Or just specific browsers
 npx playwright install chromium
-```
-
-For other browsers:
-
-```bash
 npx playwright install firefox
 npx playwright install webkit
 ```

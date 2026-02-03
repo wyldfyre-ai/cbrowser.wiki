@@ -22,7 +22,23 @@ Most browser automation tools are built for humans writing scripts. CBrowser is 
 
 ## Try It Now
 
-### Remote MCP (claude.ai) ⭐ v7.4.6
+### PAI Skill (Claude Code) ⭐ NEW in v7.4.7
+
+For [Claude Code](https://claude.ai/claude-code) users with [PAI (Personal AI Infrastructure)](https://github.com/danielmiessler/Personal_AI_Infrastructure):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/alexandriashai/cbrowser/main/scripts/install-skill.sh | bash
+npm install -g cbrowser && npx playwright install
+```
+
+Then add to `~/.claude/skills/skill-index.json`:
+```json
+{"CBrowser": "~/.claude/skills/CBrowser/SKILL.md"}
+```
+
+See [[PAI Skill Installation]] for full guide.
+
+### Remote MCP (claude.ai) ⭐
 
 Use CBrowser in claude.ai with zero installation:
 
@@ -43,7 +59,7 @@ See [[Remote MCP Server]] for deploying your own.
 
 ```bash
 npm install cbrowser
-npx playwright install chromium
+npx playwright install
 ```
 
 See [[MCP Server]] for Claude Desktop setup.
@@ -54,6 +70,7 @@ See [[MCP Server]] for Claude Desktop setup.
 
 ### Core Concepts
 - [[Getting Started]] - Installation and first steps
+- [[PAI Skill Installation]] - Install as PAI skill ⭐
 - [[Constitutional Safety]] - Understanding action zones
 - [[Persona Testing]] - User perspective testing
 
@@ -62,6 +79,7 @@ See [[MCP Server]] for Claude Desktop setup.
 - [[MCP Server]] - Claude Desktop integration
 
 ### Features (v7.x)
+- **PAI Skill System** - Install as PAI skill for Claude Code (v7.4.7)
 - **AI Visual Regression** - Semantic screenshot comparison (v7.0.0)
 - **Cross-Browser Testing** - Chrome, Firefox, Safari comparison (v7.1.0)
 - **Responsive Testing** - Mobile, tablet, desktop viewports (v7.2.0)
