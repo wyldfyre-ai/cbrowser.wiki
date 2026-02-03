@@ -1,6 +1,6 @@
 ## CBrowser Wiki
 
-**[Home](Home)** | v7.4.7
+**[Home](Home)** | v7.4.8
 
 ### Getting Started
 - [Installation](Getting-Started)
