@@ -1,8 +1,8 @@
 # CBrowser
 
-**The browser automation built for AI agents, not human developers.**
+**The browser automation that thinks like your users.**
 
-Most browser automation tools are built for humans writing scripts. CBrowser is built from the ground up as an MCP server for AI agents—natural language is the primary interface, not an afterthought.
+Most tools test if buttons click. CBrowser tests if **real humans** can use your site — simulating patience, frustration, confusion, and the moment users give up. The only browser automation with cognitive user simulation, abandonment detection, and constitutional safety for autonomous AI.
 
 ---
 
@@ -109,35 +109,41 @@ See [[MCP Server]] for Claude Desktop setup.
 
 ---
 
-## 8 Things Only CBrowser Does
+## What ONLY CBrowser Does
 
-| Capability | Description |
-|------------|-------------|
-| **AI-Native Architecture** | Built as MCP server for AI agents |
-| **Remote MCP** | Connect claude.ai directly |
-| **Session Persistence** | State persists across calls |
-| **Autonomous Discovery** | hunt_bugs finds issues you didn't know to look for |
-| **Chaos Engineering** | chaos_test injects failures |
-| **Constitutional Safety** | Action zones prevent dangerous operations |
-| **Multi-Persona Testing** | Test as elderly, mobile, first-timer users |
-| **AI Test Repair** | Automatically fix broken tests |
+No other browser automation tool has these capabilities:
+
+| Capability | What It Does | Why It Matters |
+|------------|--------------|----------------|
+| **Cognitive User Simulation** | AI simulates how users THINK — patience, frustration, confusion | Test if real humans can use your site, not just if buttons click |
+| **Abandonment Detection** | Automatically detects when users would give up | Find UX friction before losing customers |
+| **Constitutional Safety** | Risk zones (Green/Yellow/Red/Black) prevent destructive actions | Safe to run AI agents unsupervised |
+| **Chaos Engineering** | Inject failures — network slowdown, timeouts, failed assets | Verify error handling before production incidents |
+| **Autonomous Bug Hunting** | AI explores your site and reports issues without being told what to test | Finds bugs you didn't know to look for |
+| **7 Cognitive Traits** | patience, riskTolerance, comprehension, persistence, curiosity, workingMemory, readingTendency | Model realistic user behavior, not just click timing |
 
 ---
 
-## Feature Comparison
+## Feature Comparison (Updated February 2026)
 
-### AI-Native Capabilities (Only CBrowser)
+### TRUE Differentiators (Only CBrowser)
 
-| Capability | CBrowser | Skyvern | Browser-Use | Playwright |
-|------------|:--------:|:-------:|:-----------:|:----------:|
-| **Built as MCP Server** | ✅ Native | ❌ | ❌ | ❌ |
-| **Remote MCP (claude.ai)** | ✅ | ❌ | ❌ | ❌ |
-| **Session persistence** | ✅ | ❌ | ❌ | Manual |
-| **Autonomous bug hunting** | ✅ | ❌ | ❌ | ❌ |
-| **Chaos engineering** | ✅ | ❌ | ❌ | ❌ |
-| **Constitutional safety** | ✅ | ❌ | ❌ | ❌ |
-| **Multi-persona testing** | ✅ | ❌ | ❌ | ❌ |
-| **AI test repair** | ✅ | ❌ | ❌ | ❌ |
+| Capability | CBrowser | Skyvern | Browser-Use | Browserbase | Playwright MCP |
+|------------|:--------:|:-------:|:-----------:|:-----------:|:--------------:|
+| **Cognitive User Simulation** | ✅ | ❌ | ❌ | ❌ | ❌ |
+| **Abandonment Detection** | ✅ | ❌ | ❌ | ❌ | ❌ |
+| **Constitutional Safety** | ✅ | ❌ | ❌ | Partial | ❌ |
+| **Chaos Engineering** | ✅ | ❌ | ❌ | ❌ | ❌ |
+| **Multi-Persona Testing** | ✅ | ❌ | ❌ | ❌ | ❌ |
+
+### Industry Standard (All Tools Have)
+
+| Capability | CBrowser | Skyvern | Browser-Use | Browserbase | Playwright MCP |
+|------------|:--------:|:-------:|:-----------:|:-----------:|:--------------:|
+| **MCP Server** | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Session Persistence** | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Natural Language** | ✅ | ✅ | Partial | Partial | ✅ |
+| **Self-Healing Selectors** | ✅ | Partial | ❌ | ❌ | ✅ |
 
 ---
 
