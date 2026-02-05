@@ -152,6 +152,122 @@ npx cbrowser journey screen-reader-user \
 
 ---
 
+## Cognitive User Simulation (v8.4.0)
+
+### Basic Cognitive Journey
+
+```bash
+# Simulate a first-timer trying to sign up
+npx cbrowser cognitive-journey \
+  --persona first-timer \
+  --start "https://example.com" \
+  --goal "create an account"
+```
+
+### With Vision Mode
+
+Vision mode sends screenshots to Claude for better visual understanding:
+
+```bash
+npx cbrowser cognitive-journey \
+  --persona elderly-user \
+  --start "https://example.com" \
+  --goal "find the help page" \
+  --vision \
+  --verbose
+```
+
+### All Options
+
+```bash
+npx cbrowser cognitive-journey \
+  --persona mobile-user \
+  --start "https://shop.example.com" \
+  --goal "add a product to cart" \
+  --max-steps 50 \
+  --max-time 180 \
+  --vision \
+  --headless \
+  --verbose
+```
+
+### Daemon Mode for Manual Journeys
+
+Keep browser open between commands:
+
+```bash
+# Start persistent session
+npx cbrowser daemon start
+
+# Navigate
+npx cbrowser navigate "https://example.com"
+
+# Interact with dropdowns (hover reveals menu)
+npx cbrowser hover "Products"
+npx cbrowser click "Software"
+
+# Fill forms
+npx cbrowser fill "email" "test@example.com"
+
+# Take screenshots
+npx cbrowser screenshot step-3.png
+
+# Stop daemon when done
+npx cbrowser daemon stop
+```
+
+### Cognitive Journey with TypeScript
+
+```typescript
+import { runCognitiveJourney } from 'cbrowser';
+
+const result = await runCognitiveJourney({
+  persona: 'first-timer',
+  startUrl: 'https://myapp.com',
+  goal: 'complete registration',
+  vision: true,
+  maxSteps: 30,
+  maxTime: 120,
+});
+
+if (result.goalAchieved) {
+  console.log('Goal achieved!');
+  console.log(`Steps: ${result.steps.length}`);
+  console.log(`Time: ${result.totalTime}s`);
+} else {
+  console.log(`Abandoned: ${result.abandonmentReason}`);
+  console.log('Friction points:');
+  result.frictionPoints.forEach(fp => {
+    console.log(`  - ${fp.description} (frustration: +${fp.frustrationIncrease})`);
+  });
+}
+```
+
+### Compare Multiple Personas
+
+```bash
+# See how different users experience your site
+npx cbrowser compare-personas \
+  --start "https://myapp.com/signup" \
+  --goal "complete registration" \
+  --personas power-user,first-timer,elderly-user \
+  --vision \
+  --html
+```
+
+### Available Personas
+
+| Persona | Key Traits |
+|---------|------------|
+| `power-user` | High comprehension (0.95), low patience (0.4) |
+| `first-timer` | Low comprehension (0.3), medium patience (0.6) |
+| `mobile-user` | Quick taps, exploratory attention |
+| `screen-reader-user` | Sequential attention, keyboard nav |
+| `elderly-user` | High patience (0.9), low comprehension (0.2) |
+| `impatient-user` | Low patience (0.2), impulsive decisions |
+
+---
+
 ## Flaky Test Management
 
 ### Find Flaky Tests

@@ -1,0 +1,271 @@
+# Cognitive User Simulation
+
+**v8.3.0+** | Autonomous, goal-driven user simulation where AI acts as a realistic persona with cognitive traits.
+
+## Overview
+
+Cognitive User Simulation goes beyond traditional testing by simulating how **real users think and behave**. Instead of testing if buttons click, it tests whether an elderly first-timer can actually complete your signup flow.
+
+```bash
+npx cbrowser cognitive-journey \
+  --persona first-timer \
+  --start "https://example.com" \
+  --goal "sign up for an account" \
+  --vision --verbose
+```
+
+## How It Works
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                    COGNITIVE JOURNEY LOOP                            │
+│                                                                      │
+│  PERCEIVE → COMPREHEND → DECIDE → EXECUTE → EVALUATE → (loop)      │
+│                                                                      │
+│  ┌─────────────┐   ┌─────────────┐   ┌─────────────┐               │
+│  │  Snapshot   │   │  AI thinks  │   │  Execute    │               │
+│  │  the page   │──▶│  as persona │──▶│  action     │               │
+│  │  (a11y tree)│   │  (Claude)   │   │  (click/fill)│              │
+│  └─────────────┘   └─────────────┘   └─────────────┘               │
+│         ▲                                    │                       │
+│         └────────────────────────────────────┘                       │
+│                      (until goal or abandon)                         │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+## The 7 Cognitive Traits
+
+Each persona has traits that affect how they interact with your site:
+
+| Trait | Range | What It Measures |
+|-------|-------|------------------|
+| **patience** | 0-1 | How quickly they give up |
+| **riskTolerance** | 0-1 | Willingness to click unfamiliar elements |
+| **comprehension** | 0-1 | Ability to understand UI conventions |
+| **persistence** | 0-1 | Tendency to retry vs. try something else |
+| **curiosity** | 0-1 | Focused path vs. exploratory behavior |
+| **workingMemory** | 0-1 | Remembers what they've already tried |
+| **readingTendency** | 0-1 | Scans for CTAs vs. reads everything |
+
+### Trait Examples
+
+**elderly-user** (patience: 0.9, comprehension: 0.2):
+- Very patient, keeps trying
+- Struggles with modern UI conventions
+- Reads everything thoroughly
+
+**impatient-user** (patience: 0.2, riskTolerance: 0.6):
+- Gives up quickly
+- Clicks things without reading
+- Expects instant results
+
+## Built-in Personas
+
+| Persona | Description | Key Traits |
+|---------|-------------|------------|
+| `power-user` | Tech-savvy expert | High comprehension, low patience |
+| `first-timer` | New user exploring | Low comprehension, medium patience |
+| `mobile-user` | Touch interface user | Quick taps, exploratory |
+| `screen-reader-user` | Keyboard navigation | Sequential attention |
+| `elderly-user` | Vision/motor limitations | High patience, low comprehension |
+| `impatient-user` | Quick to abandon | Low patience, impulsive |
+
+## Attention Patterns
+
+How different personas scan pages:
+
+| Pattern | Behavior | Typical Persona |
+|---------|----------|-----------------|
+| **targeted** | Looks for specific elements | power-user |
+| **f-pattern** | Top → left side → content | general users |
+| **exploratory** | Random exploration | first-timer |
+| **sequential** | Tab order, keyboard nav | screen-reader-user |
+| **thorough** | Reads everything | elderly-user |
+| **skim** | Only large/bold elements | impatient-user |
+
+## Abandonment Detection
+
+The simulation automatically ends when a real user would give up:
+
+| Trigger | Threshold | Example |
+|---------|-----------|---------|
+| Patience depleted | < 0.1 | "This is taking too long" |
+| Too confused | > 0.8 for 30s | "I have no idea what to do" |
+| Too frustrated | > 0.85 | "This is so frustrating!" |
+| No progress | 10+ steps, < 0.1 progress | "I'm not getting anywhere" |
+| Stuck in loop | Same page 3x | "I keep ending up here" |
+
+## Vision Mode (v8.4.0)
+
+Enable `--vision` to send actual screenshots to Claude:
+
+```bash
+npx cbrowser cognitive-journey \
+  --persona elderly-user \
+  --start "https://example.com" \
+  --goal "find help page" \
+  --vision
+```
+
+Vision mode dramatically improves accuracy for:
+- Complex layouts with multiple similar elements
+- Dropdown menus that need hover to reveal items
+- Visual cues not captured in element text
+- Pages with dynamic content
+
+## Hover-Before-Click (v8.4.0)
+
+All clicks automatically hover parent menu triggers first:
+
+```
+User wants to click "International Admissions" in dropdown:
+
+WITHOUT hover-before-click:
+  → Click fails (item hidden)
+  → Frustration increases
+  → May abandon
+
+WITH hover-before-click:
+  → Auto-detects "Admissions" is parent
+  → Hovers "Admissions" to reveal dropdown
+  → Clicks "International Admissions"
+  → Success!
+```
+
+## CLI Usage
+
+### Basic Journey
+
+```bash
+npx cbrowser cognitive-journey \
+  --persona first-timer \
+  --start "https://example.com" \
+  --goal "create an account"
+```
+
+### With All Options
+
+```bash
+npx cbrowser cognitive-journey \
+  --persona elderly-user \
+  --start "https://example.com" \
+  --goal "find the help page" \
+  --max-steps 50 \
+  --max-time 180 \
+  --vision \
+  --headless \
+  --verbose
+```
+
+### Options
+
+| Option | Description |
+|--------|-------------|
+| `--persona` | Persona name (see built-in list) |
+| `--start` | Starting URL |
+| `--goal` | Natural language goal description |
+| `--max-steps` | Maximum steps before stopping (default: 30) |
+| `--max-time` | Maximum seconds (default: 120) |
+| `--vision` | Send screenshots to Claude (v8.4.0) |
+| `--headless` | Run without visible browser |
+| `--verbose` | Show detailed step-by-step output |
+
+## MCP Tools
+
+Three MCP tools for integration with Claude Desktop:
+
+### `cognitive_journey_init`
+
+Initialize a journey with persona and goal:
+
+```json
+{
+  "persona": "first-timer",
+  "startUrl": "https://example.com",
+  "goal": "sign up for an account"
+}
+```
+
+Returns: Cognitive profile, initial state, abandonment thresholds
+
+### `cognitive_journey_update_state`
+
+Update state after taking actions:
+
+```json
+{
+  "journeyId": "journey-123",
+  "actionSuccess": true,
+  "currentUrl": "https://example.com/signup"
+}
+```
+
+Returns: Updated state, abandonment check
+
+### `list_cognitive_personas`
+
+List all personas with their cognitive traits.
+
+## Output Example
+
+```
+🎭 COGNITIVE JOURNEY
+Persona: elderly-user
+Goal: Find the help page
+Starting: https://example.com
+
+━━━ Step 1 ━━━
+PERCEIVE: Looking at the page carefully...
+I see a lot of things. There's a menu at the top...
+
+COMPREHEND:
+- Dashboard → Not sure what this means (0.2 confidence)
+- "?" icon → Maybe that's help? (0.4 confidence)
+
+DECIDE: Let me look for the word "Help" first...
+
+[Inner monologue: "I wish they would just write 'Help' somewhere.
+Why do they make everything so small?"]
+
+━━━ Step 2 ━━━
+...
+
+━━━ JOURNEY COMPLETE ━━━
+Result: SUCCESS
+Time: 28.4 seconds
+Steps: 3
+Friction points: 1 (small "?" icon, missed on first scan)
+
+Recommendation: Add visible "Help" text link in main navigation
+```
+
+## Daemon Mode (v8.4.0)
+
+For manual cognitive journeys, use daemon mode to maintain browser state:
+
+```bash
+# Start persistent session
+npx cbrowser daemon start
+
+# Run journey steps manually
+npx cbrowser navigate "https://example.com"
+npx cbrowser hover "Menu"           # Reveal dropdown
+npx cbrowser click "Submenu Item"   # Click revealed item
+
+# Stop when done
+npx cbrowser daemon stop
+```
+
+## Best Practices
+
+1. **Test multiple personas** - What works for power-users may fail for first-timers
+2. **Use vision mode** - Especially for complex UIs
+3. **Check abandonment reasons** - They reveal UX friction
+4. **Review inner monologue** - Understand user confusion
+5. **Compare personas** - `npx cbrowser compare-personas` for side-by-side
+
+## Related
+
+- [Persona Testing](Persona-Testing) - Traditional persona-based journeys
+- [Multi-Persona Comparison](Multi-Persona-Comparison) - Compare across personas
+- [Examples](Examples) - More code examples

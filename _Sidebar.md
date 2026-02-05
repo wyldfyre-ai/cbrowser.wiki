@@ -1,6 +1,6 @@
 ## CBrowser Wiki
 
-**[Home](Home)** | v7.4.8
+**[Home](Home)** | v8.4.0
 
 ### Getting Started
 - [Installation](Getting-Started)
@@ -8,12 +8,18 @@
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 
+### v8.x Features ⭐ NEW
+- [Cognitive User Simulation](Cognitive-User-Simulation) ⭐
+- Vision Mode (v8.4)
+- Hover-Before-Click (v8.4)
+- Daemon Mode (v8.4)
+
 ### Unique Features
 - [Constitutional Safety](Constitutional-Safety)
 - [Persona Testing](Persona-Testing)
 - [Multi-Persona Comparison](Multi-Persona-Comparison)
 
-### v7.x Features ⭐
+### v7.x Features
 - AI Visual Regression (v7.0)
 - Cross-Browser Testing (v7.1)
 - Responsive Testing (v7.2)

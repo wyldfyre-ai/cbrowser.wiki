@@ -78,6 +78,14 @@ See [[MCP Server]] for Claude Desktop setup.
 - [[Remote MCP Server]] - Deploy for claude.ai (NEW)
 - [[MCP Server]] - Claude Desktop integration
 
+### Features (v8.x) - NEW
+- **[[Cognitive User Simulation]]** - AI simulates realistic users with cognitive traits (v8.3.0) ⭐
+- **Vision Mode** - Send screenshots to Claude for visual understanding (v8.4.0) ⭐
+- **Hover-Before-Click** - Automatic dropdown menu navigation (v8.4.0)
+- **Daemon Mode** - Persistent browser sessions between CLI commands (v8.4.0)
+- **Abandonment Detection** - Know when simulated users would give up
+- **7 Cognitive Traits** - patience, riskTolerance, comprehension, and more
+
 ### Features (v7.x)
 - **PAI Skill System** - Install as PAI skill for Claude Code (v7.4.7)
 - **AI Visual Regression** - Semantic screenshot comparison (v7.0.0)
