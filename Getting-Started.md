@@ -33,15 +33,30 @@ npx cbrowser install-skill
 
 This creates the full skill structure at `~/.claude/skills/CBrowser/`:
 
-| File/Directory | Purpose |
-|----------------|---------|
-| `SKILL.md` | Main skill file with triggers, routing, CLI reference |
-| `Philosophy.md` | Constitutional safety principles |
-| `AIVision.md` | AI selector documentation |
-| `Personas.md` | Built-in and custom persona system |
-| `Workflows/*.md` | Navigate, Interact, Extract, Test, Journey workflows |
-| `Tools/CBrowser.ts` | CLI wrapper for Claude Code |
-| `.memory/` | Persistent storage (sessions, selectors, personas) |
+```
+~/.claude/skills/CBrowser/
+├── SKILL.md              # Entry point: triggers, routing, CLI reference
+├── Philosophy.md         # Constitutional safety (Green/Yellow/Red/Black zones)
+├── AIVision.md           # AI selector modes (NL, visual, ARIA, semantic)
+├── Personas.md           # Built-in + custom personas with cognitive traits
+├── SessionManagement.md  # Session persistence (cookies, localStorage)
+├── Credentials.md        # Encrypted credential vault with 2FA
+├── Workflows/
+│   ├── Navigate.md       # Smart navigation with AI wait detection
+│   ├── Interact.md       # AI-guided click, fill, submit
+│   ├── Extract.md        # Intelligent data extraction
+│   ├── Authenticate.md   # Login handling with credential vault
+│   ├── Test.md           # Test scenarios and assertions
+│   └── Journey.md        # Autonomous persona exploration
+├── Tools/
+│   └── CBrowser.ts       # TypeScript CLI wrapper
+└── .memory/              # Persistent storage (survives sessions)
+    ├── sessions/         # Saved browser sessions
+    ├── selectors/        # Self-healing selector cache
+    └── personas/         # Custom persona definitions
+```
+
+See [[Claude-Skill-Installation]] for detailed architecture diagrams.
 
 **After installation:**
 

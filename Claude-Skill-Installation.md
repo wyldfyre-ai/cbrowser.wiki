@@ -77,28 +77,89 @@ npx playwright install chromium
 After installation, `~/.claude/skills/CBrowser/` contains:
 
 ```
-CBrowser/
+~/.claude/skills/CBrowser/
+│
 ├── SKILL.md                    # Main skill file (entry point)
-├── Philosophy.md               # Constitutional safety principles
-├── AIVision.md                 # AI selector documentation
-├── SessionManagement.md        # Session persistence
-├── Credentials.md              # Credential vault
-├── Personas.md                 # Persona framework
-├── Workflows/
-│   ├── Navigate.md             # Smart navigation
-│   ├── Interact.md             # AI-guided interactions
-│   ├── Extract.md              # Data extraction
-│   ├── Authenticate.md         # Login handling
-│   ├── Test.md                 # Test scenarios
-│   └── Journey.md              # Autonomous journeys
+│   └── Workflow routing, trigger phrases, CLI reference
+│
+├── Context Files (loaded on demand)
+│   ├── Philosophy.md           # Constitutional safety principles
+│   │   └── Action zones (Green/Yellow/Red/Black)
+│   ├── AIVision.md             # AI selector documentation
+│   │   └── Natural language, visual, ARIA, semantic modes
+│   ├── SessionManagement.md    # Session persistence
+│   │   └── Cookies, localStorage, URL restoration
+│   ├── Credentials.md          # Credential vault
+│   │   └── Encrypted storage, 2FA/TOTP support
+│   └── Personas.md             # Persona framework
+│       └── Built-in + custom personas, cognitive traits
+│
+├── Workflows/                  # Task-specific workflows
+│   ├── Navigate.md             # Smart navigation with AI wait detection
+│   ├── Interact.md             # AI-guided click, fill, submit
+│   ├── Extract.md              # Intelligent data extraction
+│   ├── Authenticate.md         # Login handling with credential vault
+│   ├── Test.md                 # Test scenarios and assertions
+│   └── Journey.md              # Autonomous persona exploration
+│
 ├── Tools/
-│   └── CBrowser.ts             # CLI wrapper
-└── .memory/                    # Persistent storage
+│   └── CBrowser.ts             # TypeScript CLI wrapper
+│       └── Invokes npx cbrowser with skill integration
+│
+└── .memory/                    # Persistent storage (survives sessions)
     ├── sessions/               # Saved browser sessions
+    │   └── {name}.json         # Cookies + localStorage + URL
     ├── selectors/              # Learned selector mappings
+    │   └── Self-healing selector cache
     ├── personas/               # Custom personas
+    │   └── {name}.json         # Persona definitions
     ├── scenarios/              # Test scenarios
+    │   └── {name}.txt          # NL test scripts
     └── audit/                  # Action audit logs
+        └── Constitutional safety audit trail
+```
+
+### Architecture Diagram
+
+```
+┌────────────────────────────────────────────────────────────────────┐
+│                        Claude Code                                  │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │  User: "Test checkout as elderly user"                       │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                              │                                      │
+│                              ▼                                      │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │  SKILL.md (Entry Point)                                      │  │
+│  │  └── Trigger: "journey", "run as", "simulate"                │  │
+│  │      └── Route to: Workflows/Journey.md                      │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                              │                                      │
+│                              ▼                                      │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │  Workflows/Journey.md                                        │  │
+│  │  └── Load: Personas.md → elderly-user                        │  │
+│  │  └── Invoke: npx cbrowser cognitive-journey                  │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                              │                                      │
+└──────────────────────────────│──────────────────────────────────────┘
+                               │
+                               ▼
+┌────────────────────────────────────────────────────────────────────┐
+│                     CBrowser npm Package                            │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │  Cognitive User Simulation                                    │  │
+│  │  ├── patience, frustration, confusion tracking               │  │
+│  │  ├── Abandonment detection                                   │  │
+│  │  └── Constitutional safety verification                      │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                              │                                      │
+│                              ▼                                      │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │  Playwright (Browser Automation)                             │  │
+│  │  └── Chromium / Firefox / WebKit                             │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+└────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
