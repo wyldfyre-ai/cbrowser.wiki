@@ -51,7 +51,7 @@ Use CBrowser in claude.ai with zero installation:
 1. Go to **claude.ai → Settings → Integrations → Custom MCP**
 2. Add: `https://cbrowser-mcp.wyldfyre.ai/mcp`
 3. Complete Auth0 OAuth login when prompted
-4. You now have 31 browser automation tools!
+4. You now have 43 browser automation tools!
 
 See [[Remote MCP Server]] for deploying your own.
 
@@ -78,9 +78,16 @@ See [[MCP Server]] for Claude Desktop setup.
 - [[Remote MCP Server]] - Deploy for claude.ai (NEW)
 - [[MCP Server]] - Claude Desktop integration
 
-### Features (v8.x) - NEW
-- **[[Cognitive User Simulation]]** - AI simulates realistic users with cognitive traits (v8.3.0) ⭐
-- **Vision Mode** - Send screenshots to Claude for visual understanding (v8.4.0) ⭐
+### Features (v9.x) - NEW ⭐
+- **UX Analysis Suite** - Agent-Ready Audit, Competitive Benchmark, Accessibility Empathy Mode (v9.0.0) ⭐
+- **Chrome Extension** - Hybrid LOCAL + REMOTE automation, journey recording (v9.1.0)
+- **Deterministic Cognitive Journeys** - No random behavior, all AI-driven (v9.6.0)
+- **Claude Code Session Detection** - Cognitive features without API key via MCP (v9.7.0)
+- **API-Free Persona Comparison** - Session bridge tools for Claude-orchestrated comparisons (v9.8.0) ⭐
+
+### Features (v8.x)
+- **[[Cognitive User Simulation]]** - AI simulates realistic users with cognitive traits (v8.3.0)
+- **Vision Mode** - Send screenshots to Claude for visual understanding (v8.4.0)
 - **Hover-Before-Click** - Automatic dropdown menu navigation (v8.4.0)
 - **Daemon Mode** - Persistent browser sessions between CLI commands (v8.4.0)
 - **Abandonment Detection** - Know when simulated users would give up

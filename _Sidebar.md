@@ -1,15 +1,22 @@
 ## CBrowser Wiki
 
-**[Home](Home)** | v8.4.0
+**[Home](Home)** | v9.8.0
 
 ### Getting Started
 - [Installation](Getting-Started)
-- [PAI Skill Installation](PAI-Skill-Installation) ⭐
+- [PAI Skill Installation](PAI-Skill-Installation)
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 
-### v8.x Features ⭐ NEW
-- [Cognitive User Simulation](Cognitive-User-Simulation) ⭐
+### v9.x Features ⭐ NEW
+- [UX Analysis Suite](UX-Analysis-Suite) ⭐
+- [API-Free Cognitive Features](API-Free-Cognitive-Features) ⭐
+- Chrome Extension (v9.1)
+- Deterministic Journeys (v9.6)
+- Session Bridge (v9.8)
+
+### v8.x Features
+- [Cognitive User Simulation](Cognitive-User-Simulation)
 - Vision Mode (v8.4)
 - Hover-Before-Click (v8.4)
 - Daemon Mode (v8.4)
@@ -36,7 +43,7 @@
 
 ### Integration
 - [MCP Server](MCP-Server) (Local)
-- [Remote MCP Server](Remote-MCP-Server) (claude.ai) ⭐
+- [Remote MCP Server](Remote-MCP-Server) (claude.ai)
 
 ### Reference
 - [CLI Reference](CLI-Reference)
