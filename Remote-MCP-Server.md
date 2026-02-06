@@ -4,7 +4,7 @@
 
 This guide shows how to set up CBrowser on your own server so your entire team can use it through claude.ai without local installation.
 
-> **Version:** 7.4.6 | **Auth:** OAuth 2.1 + API Keys | **Tools:** 31
+> **Version:** 9.8.2 | **Auth:** OAuth 2.1 + API Keys | **Tools:** 43
 
 ---
 
@@ -52,7 +52,7 @@ For production use with Auth0 OAuth:
 2. Open **Settings → Integrations → Custom MCP Servers**
 3. Add: `https://cbrowser-mcp.wyldfyre.ai/mcp`
 4. Complete the Auth0 login flow when prompted
-5. You now have 31 browser automation tools available!
+5. You now have 43 browser automation tools available!
 
 ---
 
@@ -205,7 +205,7 @@ sudo nginx -t && sudo systemctl reload nginx
 
 ## Available Tools
 
-The remote MCP server provides 31 tools:
+The remote MCP server provides 43 tools:
 
 ### Core Tools
 
@@ -256,6 +256,16 @@ The remote MCP server provides 31 tools:
 | `create_persona` | Create custom persona |
 | `list_personas` | List available personas |
 
+### Session Bridge (API-Free Cognitive Features)
+
+These tools enable Claude to orchestrate cognitive user simulation without requiring an API key on the server:
+
+| Tool | Description |
+|------|-------------|
+| `compare_personas_init` | Initialize comparison session with persona profiles |
+| `compare_personas_record_result` | Record journey outcome for a persona |
+| `compare_personas_summarize` | Generate comparison report from recorded results |
+
 ### Session Management
 
 | Tool | Description |
@@ -268,7 +278,7 @@ The remote MCP server provides 31 tools:
 
 ## Security Considerations
 
-### Authentication (v7.4.6)
+### Authentication (v7.4.6+)
 
 CBrowser supports **dual authentication** - both can be enabled simultaneously:
 

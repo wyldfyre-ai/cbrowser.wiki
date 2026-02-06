@@ -11,7 +11,7 @@ Try CBrowser instantly in claude.ai with zero installation:
 1. Go to [claude.ai](https://claude.ai)
 2. Open **Settings → Integrations → Custom MCP Servers**
 3. Add: `https://cbrowser-mcp-demo.wyldfyre.ai/mcp`
-4. You now have 31 browser automation tools available!
+4. You now have 43 browser automation tools available!
 
 > **Note:** Demo server has rate limits (5 req/min). For full access, use the authenticated server with Auth0 OAuth.
 
@@ -115,7 +115,7 @@ npx playwright install webkit
 
 ```bash
 npx cbrowser --version
-# cbrowser v7.4.8
+# cbrowser v9.8.2
 ```
 
 ---
