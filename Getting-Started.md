@@ -19,9 +19,9 @@ Try CBrowser instantly in claude.ai with zero installation:
 
 ## Installation
 
-### Option A: PAI Skill (Claude Code Users)
+### Option A: Claude Skill (Claude Code Users)
 
-If you use [Claude Code](https://claude.ai/claude-code) with PAI (Personal AI Infrastructure), install CBrowser as a skill for the best experience:
+If you use [Claude Code](https://claude.ai/claude-code), install CBrowser as a skill for the best experience:
 
 ```bash
 # One-line installation
@@ -40,7 +40,7 @@ This creates the full skill structure at `~/.claude/skills/CBrowser/`:
 | `AIVision.md` | AI selector documentation |
 | `Personas.md` | Built-in and custom persona system |
 | `Workflows/*.md` | Navigate, Interact, Extract, Test, Journey workflows |
-| `Tools/CBrowser.ts` | CLI wrapper for PAI |
+| `Tools/CBrowser.ts` | CLI wrapper for Claude Code |
 | `.memory/` | Persistent storage (sessions, selectors, personas) |
 
 **After installation:**
@@ -58,7 +58,7 @@ npm install -g cbrowser
 npx playwright install
 ```
 
-See [[PAI-Skill-Installation]] for detailed guide.
+See [[Claude-Skill-Installation]] for detailed guide.
 
 ---
 

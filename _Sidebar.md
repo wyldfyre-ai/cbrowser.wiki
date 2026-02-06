@@ -4,7 +4,7 @@
 
 ### Getting Started
 - [Installation](Getting-Started)
-- [PAI Skill Installation](PAI-Skill-Installation)
+- [Claude Skill Installation](Claude-Skill-Installation)
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 
@@ -32,7 +32,7 @@
 - Responsive Testing (v7.2)
 - A/B Comparison (v7.3)
 - Auth0 OAuth (v7.4.6)
-- PAI Skill System (v7.4.7)
+- Claude Skill System (v7.4.7)
 
 ### v6.x Features
 - [Natural Language Tests](Natural-Language-Tests) (v6.1)

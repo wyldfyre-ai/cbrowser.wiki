@@ -1,19 +1,6 @@
-# PAI Skill Installation
+# Claude Skill Installation
 
-CBrowser is available as a [PAI (Personal AI Infrastructure)](https://github.com/danielmiessler/Personal_AI_Infrastructure) skill for Claude Code users.
-
----
-
-## What is PAI?
-
-[PAI (Personal AI Infrastructure)](https://github.com/danielmiessler/Personal_AI_Infrastructure) is a system for magnifying human capabilities through AI. It provides:
-
-- **Skills** - Modular, domain-specific capabilities
-- **Workflows** - Trigger-based task routing
-- **Memory** - Persistent state across sessions
-- **Tools** - CLI and API integrations
-
-CBrowser integrates as a PAI skill, giving Claude Code access to browser automation with constitutional safety, AI visual regression, persona testing, and more.
+CBrowser is available as a Claude Code skill for browser automation with constitutional safety, AI visual regression, persona testing, and more.
 
 ---
 
@@ -116,7 +103,7 @@ CBrowser/
 
 ---
 
-## Using CBrowser as a PAI Skill
+## Using CBrowser as a Claude Skill
 
 Once installed, you can use CBrowser in Claude Code with natural language:
 
@@ -184,7 +171,7 @@ which cbrowser
 # Should output a path, e.g., /usr/local/bin/cbrowser
 
 npx cbrowser --version
-# Should output: cbrowser v7.4.7
+# Should output: cbrowser v9.8.0
 ```
 
 ### Browser Not Starting
@@ -214,4 +201,3 @@ sudo chown -R $(whoami) ~/.claude/skills/CBrowser/
 - [[Getting-Started]] - General quickstart
 - [[Constitutional-Safety]] - Safety principles
 - [[Persona-Testing]] - User perspective testing
-- [PAI Documentation](https://github.com/danielmiessler/Personal_AI_Infrastructure)

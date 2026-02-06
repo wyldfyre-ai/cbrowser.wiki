@@ -22,9 +22,9 @@ Most tools test if buttons click. CBrowser tests if **real humans** can use your
 
 ## Try It Now
 
-### PAI Skill (Claude Code) ⭐ NEW in v7.4.7
+### Claude Skill (Claude Code) ⭐
 
-For [Claude Code](https://claude.ai/claude-code) users with [PAI (Personal AI Infrastructure)](https://github.com/danielmiessler/Personal_AI_Infrastructure):
+For [Claude Code](https://claude.ai/claude-code) users:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/alexandriashai/cbrowser/main/scripts/install-skill.sh | bash
@@ -36,7 +36,7 @@ Then add to `~/.claude/skills/skill-index.json`:
 {"CBrowser": "~/.claude/skills/CBrowser/SKILL.md"}
 ```
 
-See [[PAI Skill Installation]] for full guide.
+See [[Claude Skill Installation]] for full guide.
 
 ### Remote MCP (claude.ai) ⭐
 
@@ -70,7 +70,7 @@ See [[MCP Server]] for Claude Desktop setup.
 
 ### Core Concepts
 - [[Getting Started]] - Installation and first steps
-- [[PAI Skill Installation]] - Install as PAI skill ⭐
+- [[Claude Skill Installation]] - Install as Claude skill ⭐
 - [[Constitutional Safety]] - Understanding action zones
 - [[Persona Testing]] - User perspective testing
 
@@ -94,7 +94,7 @@ See [[MCP Server]] for Claude Desktop setup.
 - **7 Cognitive Traits** - patience, riskTolerance, comprehension, and more
 
 ### Features (v7.x)
-- **PAI Skill System** - Install as PAI skill for Claude Code (v7.4.7)
+- **Claude Skill System** - Install as Claude Code skill (v7.4.7)
 - **AI Visual Regression** - Semantic screenshot comparison (v7.0.0)
 - **Cross-Browser Testing** - Chrome, Firefox, Safari comparison (v7.1.0)
 - **Responsive Testing** - Mobile, tablet, desktop viewports (v7.2.0)
