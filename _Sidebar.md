@@ -1,6 +1,6 @@
 ## CBrowser Wiki
 
-**[Home](Home)** | v9.8.0
+**[Home](Home)** | v9.9.0
 
 ### Getting Started
 - [Installation](Getting-Started)
@@ -14,6 +14,7 @@
 - Chrome Extension (v9.1)
 - Deterministic Journeys (v9.6)
 - Session Bridge (v9.8)
+- Cognitive Enhancements (v9.9)
 
 ### v8.x Features
 - [Cognitive User Simulation](Cognitive-User-Simulation)
