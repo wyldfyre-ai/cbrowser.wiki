@@ -232,7 +232,7 @@ which cbrowser
 # Should output a path, e.g., /usr/local/bin/cbrowser
 
 npx cbrowser --version
-# Should output: cbrowser v9.9.0
+# Should output: cbrowser v10.0.0
 ```
 
 ### Browser Not Starting

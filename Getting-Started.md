@@ -115,7 +115,7 @@ npx playwright install webkit
 
 ```bash
 npx cbrowser --version
-# cbrowser v9.9.0
+# cbrowser v10.0.0
 ```
 
 ---

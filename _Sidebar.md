@@ -1,6 +1,6 @@
 ## CBrowser Wiki
 
-**[Home](Home)** | v9.9.0
+**[Home](Home)** | v10.0.0
 
 ### Getting Started
 - [Installation](Getting-Started)

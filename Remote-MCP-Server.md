@@ -4,7 +4,7 @@
 
 This guide shows how to set up CBrowser on your own server so your entire team can use it through claude.ai without local installation.
 
-> **Version:** 9.9.0 | **Auth:** OAuth 2.1 + API Keys | **Tools:** 43
+> **Version:** 10.0.0 | **Auth:** OAuth 2.1 + API Keys | **Tools:** 43
 
 ---
 
