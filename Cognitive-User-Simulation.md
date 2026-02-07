@@ -1,6 +1,6 @@
 # Cognitive User Simulation
 
-**v10.0.0** | Autonomous, goal-driven user simulation where AI acts as a realistic persona with cognitive traits, grounded in cognitive science research.
+**v10.2.0** | Autonomous, goal-driven user simulation where AI acts as a realistic persona with cognitive traits, grounded in cognitive science research.
 
 ## Overview
 
@@ -83,7 +83,7 @@ How different personas scan pages:
 | **thorough** | Reads everything | elderly-user |
 | **skim** | Only large/bold elements | impatient-user |
 
-## Cognitive Science Foundations (v9.9.0-v10.0.0)
+## Cognitive Science Foundations (v9.9.0-v10.2.0)
 
 CBrowser's simulation is grounded in established cognitive science research:
 
@@ -131,6 +131,69 @@ Foundational HCI research from Card, Moran & Newell:
 | P (pointing) | 1100 | Standard mouse movement |
 | H (homing) | 400 | Hand movement keyboard↔mouse |
 | M (mental) | 600-1350 | Familiar to unfamiliar task prep |
+
+### F-Pattern Degradation (v10.1.0)
+
+Eye-tracking research shows scan patterns narrow under cognitive load:
+
+| Cognitive Load | Effective Scan Width | Visual Field |
+|----------------|---------------------|--------------|
+| 0.0-0.5 | 100% | Full viewport |
+| 0.5-0.7 | 60% | Narrowed to left side |
+| 0.7-0.8 | 30% | Tunnel vision |
+| 0.8-1.0 | 20% | Severe tunnel vision |
+
+### Prospect Theory Loss Aversion (v10.1.0)
+
+Based on Kahneman & Tversky's Nobel-winning research:
+
+| Frame Type | Keywords | Click Modifier |
+|------------|----------|----------------|
+| **Loss** | "don't miss", "limited time", "last chance" | +50% (risk-seeking) |
+| **Gain** | "get", "save", "earn", "free" | -30% (risk-averse) |
+
+### WebGazer Saliency (v10.2.0)
+
+Visual attention priority based on eye-tracking research:
+
+| Factor | Weight | Description |
+|--------|--------|-------------|
+| Semantic | 40% | Goal relevance |
+| Position | 25% | Center = high, edges = low |
+| Contrast | 20% | Color contrast with background |
+| Size | 10% | Size relative to viewport |
+| Motion | 5% | Animation/movement |
+
+### Gaze-Mouse Lag (v10.2.0)
+
+Eyes lead mouse movements by 200-500ms depending on age:
+- Age 20: ~200ms lag
+- Age 40: ~300ms lag
+- Age 60+: ~400-500ms lag
+
+### Stress-Induced Tunnel Vision (v10.2.0)
+
+Based on Yerkes-Dodson Law — high arousal narrows peripheral vision:
+
+| Arousal Level | Peripheral Width | Peripheral Height |
+|---------------|------------------|-------------------|
+| 0.0-0.4 | 100% | 100% |
+| 0.4-0.6 | 75% | 80% |
+| 0.6-0.8 | 50% | 60% |
+| 0.8-1.0 | 30% | 40% |
+
+### Banner Blindness & Habituation (v10.2.0)
+
+Users develop blindness to repeated UI patterns:
+
+| Pattern | Typical Blind After |
+|---------|---------------------|
+| Cookie banners | 2-3 exposures |
+| Newsletter popups | 2-3 exposures |
+| Consent dialogs | 3 exposures |
+| Promotional banners | 3-4 exposures |
+
+Low comprehension users develop blindness faster (lower threshold).
 
 ---
 

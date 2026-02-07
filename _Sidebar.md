@@ -1,6 +1,6 @@
 ## CBrowser Wiki
 
-**[Home](Home)** | v10.0.0
+**[Home](Home)** | v10.2.0
 
 ### Getting Started
 - [Installation](Getting-Started)
@@ -9,8 +9,13 @@
 - [Troubleshooting](Troubleshooting)
 
 ### v10.x Features ⭐ NEW
-- Dual-Process Theory (v10.0) ⭐
-- GOMS/KLM Timing (v10.0) ⭐
+- Dual-Process Theory (v10.0)
+- GOMS/KLM Timing (v10.0)
+- F-Pattern Degradation (v10.1)
+- Prospect Theory (v10.1)
+- WebGazer Saliency (v10.2) ⭐
+- Tunnel Vision (v10.2) ⭐
+- Banner Blindness (v10.2) ⭐
 
 ### v9.x Features
 - [UX Analysis Suite](UX-Analysis-Suite)
