@@ -1,6 +1,6 @@
 ## CBrowser Wiki
 
-**[Home](Home)** | v10.4.0
+**[Home](Home)** | v11.5.0
 
 ### Getting Started
 - [Installation](Getting-Started)
@@ -8,8 +8,17 @@
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 
-### v10.x Features ⭐ NEW
-- Persona Aliases (v10.4) ⭐
+### v11.x Features ⭐ NEW
+- Self-Efficacy Trait (v11.5) ⭐
+- Satisficing Trait (v11.5) ⭐
+- Trust Calibration (v11.5) ⭐
+- Interrupt Recovery (v11.5) ⭐
+- 12 Cognitive Traits Total
+- Research-Backed State Systems
+
+### v10.x Features
+- Resilience Trait (v10.7)
+- Persona Aliases (v10.4)
 - Research-Grounded Scoring (v10.3)
 - Dual-Process Theory (v10.0)
 - GOMS/KLM Timing (v10.0)

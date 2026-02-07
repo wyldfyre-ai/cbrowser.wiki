@@ -1,6 +1,6 @@
 # Cognitive User Simulation
 
-**v10.2.0** | Autonomous, goal-driven user simulation where AI acts as a realistic persona with cognitive traits, grounded in cognitive science research.
+**v11.5.0** | Autonomous, goal-driven user simulation where AI acts as a realistic persona with cognitive traits, grounded in cognitive science research.
 
 ## Overview
 
@@ -33,7 +33,7 @@ npx cbrowser cognitive-journey \
 └─────────────────────────────────────────────────────────────────────┘
 ```
 
-## The 7 Cognitive Traits
+## The 12 Cognitive Traits
 
 Each persona has traits that affect how they interact with your site:
 
@@ -46,6 +46,11 @@ Each persona has traits that affect how they interact with your site:
 | **curiosity** | 0-1 | Focused path vs. exploratory behavior |
 | **workingMemory** | 0-1 | Remembers what they've already tried |
 | **readingTendency** | 0-1 | Scans for CTAs vs. reads everything |
+| **resilience** | 0-1 | Emotional recovery from setbacks (v10.7.0) |
+| **selfEfficacy** | 0-1 | Belief in ability to solve problems (v11.5.0) |
+| **satisficing** | 0-1 | Accept "good enough" vs. optimize (v11.5.0) |
+| **trustCalibration** | 0-1 | Baseline trust toward websites (v11.5.0) |
+| **interruptRecovery** | 0-1 | Resume after interruption (v11.5.0) |
 
 ### Trait Examples
 
@@ -194,6 +199,70 @@ Users develop blindness to repeated UI patterns:
 | Promotional banners | 3-4 exposures |
 
 Low comprehension users develop blindness faster (lower threshold).
+
+### Resilience & Emotional Recovery (v10.7.0)
+
+Based on Smith et al. (2008) Brief Resilience Scale — measures ability to bounce back from setbacks:
+
+| Resilience Level | Frustration Decay | Recovery Speed |
+|------------------|-------------------|----------------|
+| Low (0.0-0.3) | 10% per success | Frustration lingers |
+| Medium (0.3-0.7) | 20% per success | Normal recovery |
+| High (0.7-1.0) | 30% per success | Rapid bounce-back |
+
+### Self-Efficacy Theory (v11.5.0)
+
+Based on Bandura (1977) — belief in one's ability to solve problems:
+
+| Self-Efficacy | Behavior Impact |
+|---------------|-----------------|
+| Low (< 0.4) | Abandons 40% faster on first error, blames self |
+| Medium (0.4-0.7) | Tries a few solutions, moderate confidence |
+| High (> 0.7) | Tries 3x more solution paths, persists through errors |
+
+**State tracking:** `SelfEfficacyState` with `currentEfficacy`, `recentSuccesses`, `recentFailures`, `domainConfidence`
+
+### Satisficing / Bounded Rationality (v11.5.0)
+
+Based on Simon (1956) — accept "good enough" vs. seek optimal:
+
+| Tendency | Decision Style | Speed Impact |
+|----------|---------------|--------------|
+| Maximizer (< 0.4) | Examines all options, seeks best | Slower decisions |
+| Balanced (0.4-0.7) | Evaluates key options | Normal speed |
+| Satisficer (> 0.7) | Picks first acceptable option | 50% faster decisions |
+
+**State tracking:** `SatisficingState` with `aspirationLevel`, `optionsExamined`, `searchFatigue`
+
+### Trust Calibration (v11.5.0)
+
+Based on Fogg (2003) Stanford Persuasive Tech Lab — baseline trust toward websites:
+
+| Trust Level | Behavior Impact |
+|-------------|-----------------|
+| Low/Skeptical (< 0.4) | Scrutinizes security, reads policies, 3-10x longer on CTAs |
+| Medium (0.4-0.7) | Evaluates trust signals normally |
+| High/Trusting (> 0.7) | Clicks through without reading |
+
+**8 Trust Signals Detected:**
+- `https`, `security_badge`, `brand_recognition`, `professional_design`
+- `reviews_visible`, `contact_info`, `privacy_policy`, `social_proof`
+
+**State tracking:** `TrustState` with `currentTrust`, `signalsDetected`, `betrayalHistory`
+
+### Interrupt Recovery (v11.5.0)
+
+Based on Mark et al. (2005) "No Task Left Behind?" — average recovery time is 23 minutes:
+
+| Recovery Ability | Resumption Outcome |
+|------------------|-------------------|
+| Low (< 0.4) | Restarts from beginning, loses context |
+| Medium (0.4-0.7) | Resumes with some lost progress (10-30%) |
+| High (> 0.7) | Seamless recovery using environmental cues |
+
+**Interruption Types:** `external`, `system`, `self_initiated`, `timeout`
+
+**State tracking:** `InterruptRecoveryState` with `currentTaskContext`, `environmentalCues`, `interruptionLog`
 
 ---
 

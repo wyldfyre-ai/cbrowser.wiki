@@ -74,8 +74,16 @@ See [[MCP Server]] for Claude Desktop setup.
 - [[Remote MCP Server]] - Deploy for claude.ai
 - [[MCP Server]] - Claude Desktop integration
 
-### Features (v10.x) - NEW ⭐
-- **Persona Aliases** - Short names for empathy audit: `motor-tremor`, `low-vision`, `adhd` (v10.4.0) ⭐
+### Features (v11.x) - NEW ⭐
+- **Self-Efficacy Trait** - Bandura (1977) belief in problem-solving ability (v11.5.0) ⭐
+- **Satisficing Trait** - Simon (1956) "good enough" vs. optimal decisions (v11.5.0) ⭐
+- **Trust Calibration** - Fogg (2003) website trust with 8 signal types (v11.5.0) ⭐
+- **Interrupt Recovery** - Mark (2005) task resumption after interruption (v11.5.0) ⭐
+- **12 Cognitive Traits** - Research-backed state systems for realistic simulation
+- **Resilience Trait** - Smith (2008) emotional recovery from setbacks (v10.7.0)
+
+### Features (v10.x)
+- **Persona Aliases** - Short names for empathy audit: `motor-tremor`, `low-vision`, `adhd` (v10.4.0)
 - **Research-Grounded Scoring** - 13+ academic citations, WCAG severity levels (v10.3.0)
 - **Banner Blindness** - Habituation simulation for repeated UI patterns (v10.2.0)
 - **Tunnel Vision** - Stress-induced focus narrowing under frustration (v10.2.0)
@@ -96,7 +104,6 @@ See [[MCP Server]] for Claude Desktop setup.
 - **Hover-Before-Click** - Automatic dropdown menu navigation (v8.4.0)
 - **Daemon Mode** - Persistent browser sessions between CLI commands (v8.4.0)
 - **Abandonment Detection** - Know when simulated users would give up
-- **7 Cognitive Traits** - patience, riskTolerance, comprehension, and more
 
 ### Features (v7.x)
 - **Claude Skill System** - Install as Claude Code skill (v7.4.7)
@@ -132,7 +139,7 @@ No other browser automation tool has these capabilities:
 | **Constitutional Safety** | Risk zones (Green/Yellow/Red/Black) prevent destructive actions | Safe to run AI agents unsupervised |
 | **Chaos Engineering** | Inject failures — network slowdown, timeouts, failed assets | Verify error handling before production incidents |
 | **Autonomous Bug Hunting** | AI explores your site and reports issues without being told what to test | Finds bugs you didn't know to look for |
-| **7 Cognitive Traits** | patience, riskTolerance, comprehension, persistence, curiosity, workingMemory, readingTendency | Model realistic user behavior, not just click timing |
+| **12 Cognitive Traits** | patience, riskTolerance, comprehension, persistence, curiosity, workingMemory, readingTendency | Model realistic user behavior, not just click timing |
 
 ---
 
