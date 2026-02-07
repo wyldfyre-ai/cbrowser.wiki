@@ -152,7 +152,7 @@ npx cbrowser journey screen-reader-user \
 
 ---
 
-## Cognitive User Simulation (v8.4.0)
+## Cognitive User Simulation (v10.0.0)
 
 ### Basic Cognitive Journey
 
@@ -265,6 +265,107 @@ npx cbrowser compare-personas \
 | `screen-reader-user` | Sequential attention, keyboard nav |
 | `elderly-user` | High patience (0.9), low comprehension (0.2) |
 | `impatient-user` | Low patience (0.2), impulsive decisions |
+
+### Decision Fatigue Metrics (v9.9.0)
+
+Track how decision overload affects user behavior:
+
+```typescript
+import { runCognitiveJourney } from 'cbrowser';
+
+const result = await runCognitiveJourney({
+  persona: 'first-timer',
+  startUrl: 'https://myapp.com/signup',
+  goal: 'complete registration',
+});
+
+// New v9.9.0 metrics
+console.log(`Decisions made: ${result.summary.decisionsMade}`);
+console.log(`Decision fatigue: ${(result.summary.finalDecisionFatigue * 100).toFixed(0)}%`);
+
+if (result.summary.wasChoosingDefaults) {
+  console.log('⚠️ User started choosing defaults due to fatigue');
+}
+```
+
+CLI output now shows decision fatigue:
+```
+🎭 COGNITIVE JOURNEY COMPLETE
+...
+   Decisions made: 12
+   Decision fatigue: 67%
+   ⚠️  Was choosing defaults (high fatigue)
+```
+
+### Fitts' Law Motor Timing (v9.9.0)
+
+Mouse movement timing based on target distance and size:
+
+```bash
+# Elderly users show 2x slower mouse movements
+npx cbrowser cognitive-journey \
+  --persona elderly-user \
+  --start "https://example.com" \
+  --goal "click the small help icon" \
+  --verbose
+```
+
+Output shows realistic motor delays:
+```
+━━━ Step 3 ━━━
+Moving mouse to small target (48x48 pixels, 450px away)
+Fitts' Law: MT = 100 + 150 × log₂(450/48 + 1) = 612ms
+Age modifier: 1.8x → 1102ms actual delay
+```
+
+### Dual-Process Theory (v10.0.0)
+
+Simulate Kahneman's System 1 (automatic) and System 2 (deliberate) thinking:
+
+```typescript
+import { runCognitiveJourney } from 'cbrowser';
+
+const result = await runCognitiveJourney({
+  persona: 'power-user',  // Starts in System 1
+  startUrl: 'https://complex-app.com',
+  goal: 'configure advanced settings',
+  verbose: true,
+});
+
+// Experts start fast (System 1), switch to slow (System 2) when confused
+console.log(`Time in System 1: ${result.cognitiveMode.timeInSystem1}ms`);
+console.log(`Time in System 2: ${result.cognitiveMode.timeInSystem2}ms`);
+```
+
+Verbose output shows cognitive switching:
+```
+━━━ Step 5 ━━━
+🧠 Switching to System 2 (deliberate thinking)
+   Trigger: confusion level 0.72 exceeded threshold 0.6
+
+━━━ Step 8 ━━━
+🧠 Returning to System 1 (automatic mode)
+   Trigger: confusion dropped to 0.15, last action succeeded
+```
+
+### GOMS/KLM Realistic Timing (v10.0.0)
+
+Fill actions now use empirically-derived keystroke timing:
+
+```typescript
+// Typing "user@example.com" as a novice vs expert
+// Novice: 500ms/keystroke + 1350ms mental prep = ~9.3s
+// Expert: 120ms/keystroke + 600ms mental prep = ~2.5s
+
+const result = await runCognitiveJourney({
+  persona: 'elderly-user',  // expertise: 0.3
+  startUrl: 'https://myapp.com/signup',
+  goal: 'enter email address',
+});
+
+// Result includes typing time metrics
+console.log(`Typing time: ${result.steps[2].typingTimeMs}ms`);
+```
 
 ---
 
