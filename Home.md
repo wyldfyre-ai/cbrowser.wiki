@@ -51,8 +51,6 @@ Use CBrowser in claude.ai with zero installation:
 
 See [[Remote MCP Server]] to deploy your own authenticated server with Auth0 OAuth.
 
-See [[Remote MCP Server]] for deploying your own.
-
 ### Local MCP (Claude Desktop)
 
 ```bash
@@ -73,15 +71,24 @@ See [[MCP Server]] for Claude Desktop setup.
 - [[Persona Testing]] - User perspective testing
 
 ### Integration ⭐
-- [[Remote MCP Server]] - Deploy for claude.ai (NEW)
+- [[Remote MCP Server]] - Deploy for claude.ai
 - [[MCP Server]] - Claude Desktop integration
 
-### Features (v9.x) - NEW ⭐
-- **UX Analysis Suite** - Agent-Ready Audit, Competitive Benchmark, Accessibility Empathy Mode (v9.0.0) ⭐
+### Features (v10.x) - NEW ⭐
+- **Persona Aliases** - Short names for empathy audit: `motor-tremor`, `low-vision`, `adhd` (v10.4.0) ⭐
+- **Research-Grounded Scoring** - 13+ academic citations, WCAG severity levels (v10.3.0)
+- **Banner Blindness** - Habituation simulation for repeated UI patterns (v10.2.0)
+- **Tunnel Vision** - Stress-induced focus narrowing under frustration (v10.2.0)
+- **WebGazer Saliency** - Gaze prediction based on visual attention research (v10.2.0)
+- **Dual-Process Theory** - System 1/2 thinking simulation (v10.0.0)
+- **GOMS/KLM Timing** - Realistic keystroke-level timing models (v10.0.0)
+
+### Features (v9.x)
+- **[[UX Analysis Suite]]** - Agent-Ready Audit, Competitive Benchmark, Accessibility Empathy Mode (v9.0.0)
 - **Chrome Extension** - Hybrid LOCAL + REMOTE automation, journey recording (v9.1.0)
 - **Deterministic Cognitive Journeys** - No random behavior, all AI-driven (v9.6.0)
 - **Claude Code Session Detection** - Cognitive features without API key via MCP (v9.7.0)
-- **API-Free Persona Comparison** - Session bridge tools for Claude-orchestrated comparisons (v9.8.0) ⭐
+- **API-Free Persona Comparison** - Session bridge tools for Claude-orchestrated comparisons (v9.8.0)
 
 ### Features (v8.x)
 - **[[Cognitive User Simulation]]** - AI simulates realistic users with cognitive traits (v8.3.0)

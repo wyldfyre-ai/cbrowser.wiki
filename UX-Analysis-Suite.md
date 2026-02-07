@@ -1,6 +1,6 @@
-# UX Analysis Suite (v9.0.0)
+# UX Analysis Suite (v10.4.0)
 
-CBrowser v9 introduces four breakthrough features for understanding and improving user experience at scale.
+CBrowser's UX Analysis Suite provides breakthrough features for understanding and improving user experience at scale. Scoring is grounded in academic research with 13+ citations from Nielsen Norman Group, WCAG, and eye-tracking studies.
 
 ## Agent-Ready Audit
 
@@ -87,6 +87,27 @@ npx cbrowser empathy-audit "https://example.com" \
 | `dyslexic` | Dyslexia — slower reading, word jumbling |
 | `deaf` | Deaf/hard of hearing — no audio cues, relies on captions |
 | `elderly` | Age-related decline — slower reactions, larger touch targets |
+| `color-blind` | Deuteranopia (red-green) — relies on non-color cues |
+
+### Persona Aliases (v10.4.0)
+
+Short aliases for easier CLI usage:
+
+| Alias | Full Name |
+|-------|-----------|
+| `motor`, `tremor` | `motor-impairment-tremor` |
+| `vision`, `magnified` | `low-vision-magnified` |
+| `adhd`, `attention` | `cognitive-adhd` |
+| `dyslexia`, `reading` | `dyslexic-user` |
+| `hearing` | `deaf-user` |
+| `senior` | `elderly-low-vision` |
+| `colorblind`, `deuteranopia` | `color-blind-deuteranopia` |
+
+```bash
+# These are equivalent:
+npx cbrowser empathy-audit "https://example.com" --disabilities "motor-tremor,low-vision"
+npx cbrowser empathy-audit "https://example.com" --disabilities "motor,vision"
+```
 
 ### Barrier Detection
 - Motor precision issues (touch targets < 44x44px)
@@ -125,13 +146,21 @@ Task-type-specific attention patterns based on eye-tracking research.
 
 ---
 
-## Methodology
+## Methodology (v10.3.0+)
 
-See [METHODOLOGY.md](https://github.com/alexandriashai/cbrowser/blob/main/docs/METHODOLOGY.md) for research bibliography including:
-- Nielsen Norman Group studies
-- Baymard Institute research
-- W3C WCAG guidelines
-- Eye-tracking studies
+All scoring is research-grounded with 13+ academic citations. See [METHODOLOGY.md](https://github.com/alexandriashai/cbrowser/blob/main/docs/METHODOLOGY.md) for full bibliography.
+
+### Research Sources
+- **Nielsen Norman Group** — Abandonment rates, cognitive load
+- **Baymard Institute** — E-commerce UX friction studies
+- **W3C WCAG 2.2** — Accessibility severity levels (Critical/Serious/Moderate/Minor)
+- **Eye-tracking studies** — F-pattern, banner blindness, saliency
+- **Motor control research** — Fitts' Law, tremor simulation
+
+### Scoring Philosophy
+- No arbitrary heuristics — every penalty tied to research
+- WCAG severity mapping for accessibility scores
+- Abandonment risk calibrated to industry benchmarks
 
 ---
 
