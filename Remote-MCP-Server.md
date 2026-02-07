@@ -37,22 +37,9 @@ Try CBrowser without any setup:
 3. Add: `https://cbrowser-mcp-demo.wyldfyre.ai/mcp`
 4. Click **Connect**
 
-### Option 2: Authenticated Server (Full Access)
+### Option 2: Deploy Your Own Authenticated Server
 
-For production use with Auth0 OAuth:
-
-| | |
-|---|---|
-| **URL** | `https://cbrowser-mcp.wyldfyre.ai/mcp` |
-| **Auth** | Auth0 OAuth 2.1 |
-| **Rate Limit** | None |
-| **Purpose** | Production use |
-
-1. Go to [claude.ai](https://claude.ai)
-2. Open **Settings → Integrations → Custom MCP Servers**
-3. Add: `https://cbrowser-mcp.wyldfyre.ai/mcp`
-4. Complete the Auth0 login flow when prompted
-5. You now have 43 browser automation tools available!
+For production use with Auth0 OAuth, follow the [Deployment Steps](#deployment-steps) below to set up your own server with full authentication.
 
 ---
 

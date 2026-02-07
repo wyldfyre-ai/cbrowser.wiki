@@ -48,10 +48,8 @@ Use CBrowser in claude.ai with zero installation:
 3. Rate limit: 5 requests/minute (for evaluation)
 
 **Authenticated Server (full access):**
-1. Go to **claude.ai → Settings → Integrations → Custom MCP**
-2. Add: `https://cbrowser-mcp.wyldfyre.ai/mcp`
-3. Complete Auth0 OAuth login when prompted
-4. You now have 43 browser automation tools!
+
+See [[Remote MCP Server]] to deploy your own authenticated server with Auth0 OAuth.
 
 See [[Remote MCP Server]] for deploying your own.
 
@@ -159,4 +157,4 @@ No other browser automation tool has these capabilities:
 - [npm Package](https://www.npmjs.com/package/cbrowser)
 - [GitHub Repository](https://github.com/alexandriashai/cbrowser)
 - [Issue Tracker](https://github.com/alexandriashai/cbrowser/issues)
-- [Remote MCP Demo](https://cbrowser-mcp.wyldfyre.ai/health)
+- [Remote MCP Demo](https://cbrowser-mcp-demo.wyldfyre.ai/health)
