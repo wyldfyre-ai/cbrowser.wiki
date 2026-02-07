@@ -1,6 +1,6 @@
 # Cognitive User Simulation
 
-**v8.3.0+** | Autonomous, goal-driven user simulation where AI acts as a realistic persona with cognitive traits.
+**v10.0.0** | Autonomous, goal-driven user simulation where AI acts as a realistic persona with cognitive traits, grounded in cognitive science research.
 
 ## Overview
 
@@ -83,6 +83,57 @@ How different personas scan pages:
 | **thorough** | Reads everything | elderly-user |
 | **skim** | Only large/bold elements | impatient-user |
 
+## Cognitive Science Foundations (v9.9.0-v10.0.0)
+
+CBrowser's simulation is grounded in established cognitive science research:
+
+### Decision Fatigue (v9.9.0)
+
+Based on Baumeister's ego depletion research. Fatigue accumulates logarithmically with each decision:
+
+| Metric | Description |
+|--------|-------------|
+| `decisionsMade` | Count of choices made during journey |
+| `finalDecisionFatigue` | 0-1 fatigue level at end |
+| `wasChoosingDefaults` | True when fatigue exceeded threshold |
+
+When fatigue exceeds threshold (based on `persistence` trait), users start choosing defaults instead of optimal options.
+
+### Fitts' Law Mouse Timing (v9.9.0)
+
+Classic motor control research: `MT = a + b × log₂(D/W + 1)`
+
+- **D** = distance to target
+- **W** = target width
+- Age/tremor modifiers from persona traits
+- Elderly personas show 2x+ slower mouse movements
+
+### Dual-Process Theory (v10.0.0)
+
+Based on Kahneman's Nobel-winning research on System 1/2 thinking:
+
+| System | Mode | When Used |
+|--------|------|-----------|
+| **System 1** | Automatic, fast, intuitive | Experts, familiar tasks |
+| **System 2** | Deliberate, slow, analytical | Novices, confusion, errors |
+
+Automatic switching:
+- → **System 2** when confusion exceeds threshold OR after 3+ errors
+- → **System 1** when confusion drops AND recent action succeeded
+
+### GOMS/KLM Timing (v10.0.0)
+
+Foundational HCI research from Card, Moran & Newell:
+
+| Operator | Time (ms) | Description |
+|----------|-----------|-------------|
+| K (keystroke) | 120-500 | Expert to novice typing |
+| P (pointing) | 1100 | Standard mouse movement |
+| H (homing) | 400 | Hand movement keyboard↔mouse |
+| M (mental) | 600-1350 | Familiar to unfamiliar task prep |
+
+---
+
 ## Abandonment Detection
 
 The simulation automatically ends when a real user would give up:
@@ -94,6 +145,7 @@ The simulation automatically ends when a real user would give up:
 | Too frustrated | > 0.85 | "This is so frustrating!" |
 | No progress | 10+ steps, < 0.1 progress | "I'm not getting anywhere" |
 | Stuck in loop | Same page 3x | "I keep ending up here" |
+| Decision fatigue | > threshold (v9.9.0) | "I'll just pick the first option" |
 
 ## Vision Mode (v8.4.0)
 
