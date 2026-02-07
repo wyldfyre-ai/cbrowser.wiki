@@ -8,9 +8,13 @@
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 
-### v9.x Features ⭐ NEW
-- [UX Analysis Suite](UX-Analysis-Suite) ⭐
-- [API-Free Cognitive Features](API-Free-Cognitive-Features) ⭐
+### v10.x Features ⭐ NEW
+- Dual-Process Theory (v10.0) ⭐
+- GOMS/KLM Timing (v10.0) ⭐
+
+### v9.x Features
+- [UX Analysis Suite](UX-Analysis-Suite)
+- [API-Free Cognitive Features](API-Free-Cognitive-Features)
 - Chrome Extension (v9.1)
 - Deterministic Journeys (v9.6)
 - Session Bridge (v9.8)
