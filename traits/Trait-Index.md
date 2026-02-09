@@ -1,11 +1,5 @@
 # Cognitive Traits Index
 
-> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
->
-> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.
->
-> **Contact**: alexandria.shai.eden@gmail.com
-
 CBrowser's cognitive simulation system is built on 25 research-backed psychological traits organized into 6 tiers. Each trait represents a measurable dimension of human cognition that affects how users interact with web interfaces.
 
 ## Trait Tiers Overview
@@ -156,3 +150,11 @@ npx cbrowser cognitive-journey \
 ## Bibliography
 
 See [Complete Bibliography](../research/Bibliography) for all academic sources.
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.
+>
+> **Contact**: alexandria.shai.eden@gmail.com

@@ -1,11 +1,5 @@
 # Persona Index
 
-> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
->
-> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.
->
-> **Contact**: alexandria.shai.eden@gmail.com
-
 CBrowser includes 9 pre-configured user personas, each with research-backed cognitive trait profiles. Personas represent common user archetypes for testing how different users experience web interfaces.
 
 ## Available Personas
@@ -168,3 +162,11 @@ const customPersona = {
 ## Bibliography
 
 See [Complete Bibliography](../research/Bibliography) for all academic sources used in persona development.
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.
+>
+> **Contact**: alexandria.shai.eden@gmail.com

@@ -1,11 +1,5 @@
 # Bibliography
 
-> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
->
-> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.
->
-> **Note**: All research citations reference publicly available academic sources. Contact: alexandria.shai.eden@gmail.com
-
 Complete academic references for CBrowser's cognitive trait system, organized by trait tier.
 
 ---
@@ -267,3 +261,11 @@ All citations follow APA 7th Edition format. When citing CBrowser's trait system
 - [Trait Index](../traits/Trait-Index) - All 25 cognitive traits
 - [Persona Index](../personas/Persona-Index) - Pre-configured personas
 - [Research Methodology](Research-Methodology) - Trait selection process
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.
+>
+> **Note**: All research citations reference publicly available academic sources. Contact: alexandria.shai.eden@gmail.com

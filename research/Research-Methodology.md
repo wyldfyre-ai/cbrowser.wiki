@@ -1,11 +1,5 @@
 # Research Methodology
 
-> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
->
-> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.
->
-> **Contact**: alexandria.shai.eden@gmail.com
-
 This document explains how CBrowser's 25 cognitive traits were selected, validated, and mapped to behavioral parameters.
 
 ---
@@ -222,3 +216,11 @@ If you have research that could improve trait calibration:
 - [Persona Index](../personas/Persona-Index) - Pre-configured personas
 - [Bibliography](Bibliography) - Complete academic references
 - [Cognitive User Simulation](../Cognitive-User-Simulation) - Main documentation
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.
+>
+> **Contact**: alexandria.shai.eden@gmail.com
