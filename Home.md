@@ -24,7 +24,7 @@ Most tools test if buttons click. CBrowser tests if **real humans** can use your
 
 ## Try It Now
 
-### Claude Skill (Claude Code) ⭐
+### Claude Skill (Claude Code)
 
 For [Claude Code](https://claude.ai/claude-code) users:
 
@@ -38,9 +38,9 @@ Then add to `~/.claude/skills/skill-index.json`:
 {"CBrowser": "~/.claude/skills/CBrowser/SKILL.md"}
 ```
 
-See [[Claude Skill Installation]] for full guide.
+See [[Claude-Skill-Installation]] for full guide.
 
-### Remote MCP (claude.ai) ⭐
+### Remote MCP (claude.ai)
 
 Use CBrowser in claude.ai with zero installation:
 
@@ -51,7 +51,7 @@ Use CBrowser in claude.ai with zero installation:
 
 **Authenticated Server (full access):**
 
-See [[Remote MCP Server]] to deploy your own authenticated server with Auth0 OAuth.
+See [[Remote-MCP-Server]] to deploy your own authenticated server with Auth0 OAuth.
 
 ### Local MCP (Claude Desktop)
 
@@ -60,33 +60,33 @@ npm install cbrowser
 npx playwright install
 ```
 
-See [[MCP Server]] for Claude Desktop setup.
+See [[MCP-Server]] for Claude Desktop setup.
 
 ---
 
 ## Quick Navigation
 
 ### Core Concepts
-- [[Getting Started]] - Installation and first steps
-- [[Claude Skill Installation]] - Install as Claude skill ⭐
-- [[Constitutional Safety]] - Understanding action zones
-- [[Persona Testing]] - User perspective testing
+- [[Getting-Started]] - Installation and first steps
+- [[Claude-Skill-Installation]] - Install as Claude skill
+- [[Constitutional-Safety]] - Understanding action zones
+- [[Persona-Testing]] - User perspective testing
 
-### Integration ⭐
-- [[Remote MCP Server]] - Deploy for claude.ai
-- [[MCP Server]] - Claude Desktop integration
+### Integration
+- [[Remote-MCP-Server]] - Deploy for claude.ai
+- [[MCP-Server]] - Claude Desktop integration
 
-### Cognitive Documentation (v16.7.1) - NEW ⭐
-- **[[Trait Index|traits/Trait-Index]]** - All 25 cognitive traits with research citations ⭐
-- **[[Persona Index|personas/Persona-Index]]** - 9 pre-configured user personas ⭐
-- **[[Bibliography|research/Bibliography]]** - 60+ peer-reviewed academic sources ⭐
-- **[[Research Methodology|research/Research-Methodology]]** - How traits were selected and validated ⭐
+### Cognitive Documentation (v16.7.1)
+- **[[traits/Trait-Index|Trait Index]]** - All 25 cognitive traits with research citations
+- **[[personas/Persona-Index|Persona Index]]** - 9 pre-configured user personas
+- **[[research/Bibliography|Bibliography]]** - 60+ peer-reviewed academic sources
+- **[[research/Research-Methodology|Research Methodology]]** - How traits were selected and validated
 
-### Features (v16.x) ⭐
-- **[[Persona Questionnaire]]** - Research-backed custom persona creation (v16.6.0) ⭐
-- **25 Cognitive Traits** - Expanded from 12 to 25 research-backed traits (v16.6.0) ⭐
-- **Trait Reference Matrix** - 5 behavioral levels per trait with research citations ⭐
-- **Trait Correlations** - Automatic adjustment of related traits (e.g., low self-efficacy → high internal attribution) ⭐
+### Features (v16.x)
+- **[[Persona-Questionnaire]]** - Research-backed custom persona creation (v16.6.0)
+- **25 Cognitive Traits** - Expanded from 12 to 25 research-backed traits (v16.6.0)
+- **Trait Reference Matrix** - 5 behavioral levels per trait with research citations
+- **Trait Correlations** - Automatic adjustment of related traits (e.g., low self-efficacy → high internal attribution)
 - **48 MCP Tools** - Full Claude integration with 3 new persona questionnaire tools
 - **AskUserQuestion Integration** - Create personas via Claude's structured question format
 
@@ -108,14 +108,14 @@ See [[MCP Server]] for Claude Desktop setup.
 - **GOMS/KLM Timing** - Realistic keystroke-level timing models (v10.0.0)
 
 ### Features (v9.x)
-- **[[UX Analysis Suite]]** - Agent-Ready Audit, Competitive Benchmark, Accessibility Empathy Mode (v9.0.0)
+- **[[UX-Analysis-Suite]]** - Agent-Ready Audit, Competitive Benchmark, Accessibility Empathy Mode (v9.0.0)
 - **Chrome Extension** - Hybrid LOCAL + REMOTE automation, journey recording (v9.1.0)
 - **Deterministic Cognitive Journeys** - No random behavior, all AI-driven (v9.6.0)
 - **Claude Code Session Detection** - Cognitive features without API key via MCP (v9.7.0)
 - **API-Free Persona Comparison** - Session bridge tools for Claude-orchestrated comparisons (v9.8.0)
 
 ### Features (v8.x)
-- **[[Cognitive User Simulation]]** - AI simulates realistic users with cognitive traits (v8.3.0)
+- **[[Cognitive-User-Simulation]]** - AI simulates realistic users with cognitive traits (v8.3.0)
 - **Vision Mode** - Send screenshots to Claude for visual understanding (v8.4.0)
 - **Hover-Before-Click** - Automatic dropdown menu navigation (v8.4.0)
 - **Daemon Mode** - Persistent browser sessions between CLI commands (v8.4.0)
@@ -130,14 +130,14 @@ See [[MCP Server]] for Claude Desktop setup.
 - **Auth0 OAuth** - Secure claude.ai integration (v7.4.6)
 
 ### Features (v6.x)
-- [[Natural Language Tests]] - Write tests in plain English (v6.1.0)
-- [[AI Test Repair]] - Automatically fix broken tests (v6.2.0)
-- [[Flaky Test Detection]] - Find unreliable tests (v6.3.0)
-- [[Multi-Persona Comparison]] - Compare user experiences (v6.0.0)
+- [[Natural-Language-Tests]] - Write tests in plain English (v6.1.0)
+- [[AI-Test-Repair]] - Automatically fix broken tests (v6.2.0)
+- [[Flaky-Test-Detection]] - Find unreliable tests (v6.3.0)
+- [[Multi-Persona-Comparison]] - Compare user experiences (v6.0.0)
 
 ### Reference
-- [[CLI Reference]] - All commands
-- [[API Reference]] - Programmatic usage
+- [[CLI-Reference]] - All commands
+- [[API-Reference]] - Programmatic usage
 - [[Examples]] - Code samples
 - [[FAQ]] - Common questions
 - [[Troubleshooting]] - Solving problems
@@ -155,7 +155,7 @@ No other browser automation tool has these capabilities:
 | **Constitutional Safety** | Risk zones (Green/Yellow/Red/Black) prevent destructive actions | Safe to run AI agents unsupervised |
 | **Chaos Engineering** | Inject failures — network slowdown, timeouts, failed assets | Verify error handling before production incidents |
 | **Autonomous Bug Hunting** | AI explores your site and reports issues without being told what to test | Finds bugs you didn't know to look for |
-| **[[25 Cognitive Traits|traits/Trait-Index]]** | patience, riskTolerance, selfEfficacy, satisficing, trustCalibration, interruptRecovery + 19 more | Model realistic user behavior with research-backed correlations |
+| **[[traits/Trait-Index|25 Cognitive Traits]]** | patience, riskTolerance, selfEfficacy, satisficing, trustCalibration, interruptRecovery + 19 more | Model realistic user behavior with research-backed correlations |
 | **Persona Questionnaire** | Build custom personas via behavioral questions with 5-level trait mapping | No more 0.5 defaults — differentiated profiles with proper research grounding |
 
 ---
