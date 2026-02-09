@@ -74,7 +74,13 @@ See [[MCP Server]] for Claude Desktop setup.
 - [[Remote MCP Server]] - Deploy for claude.ai
 - [[MCP Server]] - Claude Desktop integration
 
-### Features (v16.x) - NEW ⭐
+### Cognitive Documentation (v16.7.1) - NEW ⭐
+- **[[Trait Index|traits/Trait-Index]]** - All 25 cognitive traits with research citations ⭐
+- **[[Persona Index|personas/Persona-Index]]** - 9 pre-configured user personas ⭐
+- **[[Bibliography|research/Bibliography]]** - 60+ peer-reviewed academic sources ⭐
+- **[[Research Methodology|research/Research-Methodology]]** - How traits were selected and validated ⭐
+
+### Features (v16.x) ⭐
 - **[[Persona Questionnaire]]** - Research-backed custom persona creation (v16.6.0) ⭐
 - **25 Cognitive Traits** - Expanded from 12 to 25 research-backed traits (v16.6.0) ⭐
 - **Trait Reference Matrix** - 5 behavioral levels per trait with research citations ⭐
@@ -147,7 +153,7 @@ No other browser automation tool has these capabilities:
 | **Constitutional Safety** | Risk zones (Green/Yellow/Red/Black) prevent destructive actions | Safe to run AI agents unsupervised |
 | **Chaos Engineering** | Inject failures — network slowdown, timeouts, failed assets | Verify error handling before production incidents |
 | **Autonomous Bug Hunting** | AI explores your site and reports issues without being told what to test | Finds bugs you didn't know to look for |
-| **25 Cognitive Traits** | patience, riskTolerance, selfEfficacy, satisficing, trustCalibration, interruptRecovery + 19 more | Model realistic user behavior with research-backed correlations |
+| **[[25 Cognitive Traits|traits/Trait-Index]]** | patience, riskTolerance, selfEfficacy, satisficing, trustCalibration, interruptRecovery + 19 more | Model realistic user behavior with research-backed correlations |
 | **Persona Questionnaire** | Build custom personas via behavioral questions with 5-level trait mapping | No more 0.5 defaults — differentiated profiles with proper research grounding |
 
 ---
