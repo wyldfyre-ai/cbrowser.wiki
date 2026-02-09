@@ -212,9 +212,9 @@ If you have research that could improve trait calibration:
 
 ## See Also
 
-- [Trait Index](../traits/Trait-Index) - All 25 cognitive traits
-- [Persona Index](../personas/Persona-Index) - Pre-configured personas
-- [Bibliography](Bibliography) - Complete academic references
+- [Trait Index](/traits/Trait-Index) - All 25 cognitive traits
+- [Persona Index](/personas/Persona-Index) - Pre-configured personas
+- [Bibliography](/research/Bibliography) - Complete academic references
 - [Cognitive User Simulation](../Cognitive-User-Simulation) - Main documentation
 
 ---

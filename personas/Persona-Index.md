@@ -152,7 +152,7 @@ const customPersona = {
 
 ## See Also
 
-- [Trait Index](../traits/Trait-Index) - All 25 cognitive traits explained
+- [Trait Index](/traits/Trait-Index) - All 25 cognitive traits explained
 - [Cognitive User Simulation](../Cognitive-User-Simulation) - Main documentation
 - [Persona Questionnaire](../Persona-Questionnaire) - Generate custom personas
 - [Multi-Persona Comparison](../Multi-Persona-Comparison) - Compare across personas

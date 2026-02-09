@@ -126,11 +126,11 @@ npx cbrowser cognitive-journey --persona mobile-user --start https://example.com
 
 ## See Also
 
-- [Persona Index](Persona-Index)
-- [Trait Index](../traits/Trait-Index)
-- [Patience](../traits/Trait-Patience.md)
-- [Satisficing](../traits/Trait-Satisficing.md)
-- [Reading Tendency](../traits/Trait-ReadingTendency.md)
+- [Persona Index](/personas/Persona-Index)
+- [Trait Index](/traits/Trait-Index)
+- [Patience](/traits/Trait-Patience)
+- [Satisficing](/traits/Trait-Satisficing)
+- [Reading Tendency](/traits/Trait-ReadingTendency)
 
 ---
 

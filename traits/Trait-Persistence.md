@@ -63,11 +63,11 @@ Duckworth's Grit Scale measures two factors relevant to web behavior:
 
 | Related Trait | Correlation | Mechanism |
 |---------------|-------------|-----------|
-| [Patience](Trait-Patience) | r = 0.45 | Both load on conscientiousness |
-| [Resilience](../traits/Trait-Resilience) | r = 0.52 | Emotional recovery enables persistence |
-| [Self-Efficacy](../traits/Trait-SelfEfficacy) | r = 0.48 | Confidence fuels continued effort |
-| [Metacognitive Planning](../traits/Trait-MetacognitivePlanning) | r = 0.41 | Planning enables strategic persistence |
-| [Attribution Style](../traits/Trait-AttributionStyle) | r = 0.39 | Internal locus promotes persistence |
+| [Patience](/traits/Trait-Patience) | r = 0.45 | Both load on conscientiousness |
+| [Resilience](/traits/Trait-Resilience) | r = 0.52 | Emotional recovery enables persistence |
+| [Self-Efficacy](/traits/Trait-SelfEfficacy) | r = 0.48 | Confidence fuels continued effort |
+| [Metacognitive Planning](/traits/Trait-MetacognitivePlanning) | r = 0.41 | Planning enables strategic persistence |
+| [Attribution Style](/traits/Trait-AttributionStyle) | r = 0.39 | Internal locus promotes persistence |
 
 ## Impact on Web Behavior
 
@@ -109,12 +109,12 @@ Very High: Exhaust all options (5+ attempts)
 
 | Persona | Persistence Value | Rationale |
 |---------|-------------------|-----------|
-| [Rushed Professional](../personas/Persona-RushedProfessional) | 0.3 | Values time over persistence |
-| [Distracted Parent](../personas/Persona-DistractedParent) | 0.35 | Interruptions prevent sustained effort |
-| [Anxious First-Timer](../personas/Persona-AnxiousFirstTimer) | 0.4 | Anxiety undermines persistence |
-| [Impulsive Shopper](../personas/Persona-ImpulsiveShopper) | 0.25 | Low frustration tolerance |
-| [Methodical Senior](../personas/Persona-MethodicalSenior) | 0.75 | Patient and thorough |
-| [Tech-Savvy Explorer](../personas/Persona-TechSavvyExplorer) | 0.8 | Challenges are interesting problems |
+| [Rushed Professional](/personas/Persona-RushedProfessional) | 0.3 | Values time over persistence |
+| [Distracted Parent](/personas/Persona-DistractedParent) | 0.35 | Interruptions prevent sustained effort |
+| [Anxious First-Timer](/personas/Persona-AnxiousFirstTimer) | 0.4 | Anxiety undermines persistence |
+| [Impulsive Shopper](/personas/Persona-ImpulsiveShopper) | 0.25 | Low frustration tolerance |
+| [Methodical Senior](/personas/Persona-MethodicalSenior) | 0.75 | Patient and thorough |
+| [Tech-Savvy Explorer](/personas/Persona-TechSavvyExplorer) | 0.8 | Challenges are interesting problems |
 
 ## UX Design Implications
 
@@ -138,11 +138,11 @@ Very High: Exhaust all options (5+ attempts)
 
 ## See Also
 
-- [Trait Index](Trait-Index) - All cognitive traits
-- [Patience](Trait-Patience) - Related time tolerance trait
-- [Resilience](../traits/Trait-Resilience) - Emotional recovery from setbacks
-- [Self-Efficacy](../traits/Trait-SelfEfficacy) - Confidence in ability to succeed
-- [Persona Index](../personas/Persona-Index) - Pre-configured personas
+- [Trait Index](/traits/Trait-Index) - All cognitive traits
+- [Patience](/traits/Trait-Patience) - Related time tolerance trait
+- [Resilience](/traits/Trait-Resilience) - Emotional recovery from setbacks
+- [Self-Efficacy](/traits/Trait-SelfEfficacy) - Confidence in ability to succeed
+- [Persona Index](/personas/Persona-Index) - Pre-configured personas
 
 ## Bibliography
 

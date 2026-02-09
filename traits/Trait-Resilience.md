@@ -133,11 +133,11 @@ Research and theoretical models indicate the following correlations:
 
 ## See Also
 
-- [Trait-SelfEfficacy](Trait-SelfEfficacy) - Belief in problem-solving ability (strongly correlated)
-- [Trait-Persistence](Trait-Persistence) - Tendency to continue trying (behavioral manifestation)
-- [Trait-Patience](Trait-Patience) - Time-based tolerance (distinct but related construct)
-- [Trait-InterruptRecovery](Trait-InterruptRecovery) - Recovery from external disruptions
-- [Trait-Index](Trait-Index) - Complete trait listing
+- [Trait-SelfEfficacy](/traits/Trait-SelfEfficacy) - Belief in problem-solving ability (strongly correlated)
+- [Trait-Persistence](/traits/Trait-Persistence) - Tendency to continue trying (behavioral manifestation)
+- [Trait-Patience](/traits/Trait-Patience) - Time-based tolerance (distinct but related construct)
+- [Trait-InterruptRecovery](/traits/Trait-InterruptRecovery) - Recovery from external disruptions
+- [Trait-Index](/traits/Trait-Index) - Complete trait listing
 
 ## Bibliography
 

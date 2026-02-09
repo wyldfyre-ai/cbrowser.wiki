@@ -127,12 +127,12 @@ npx cbrowser cognitive-journey --persona cognitive-adhd --start https://example.
 
 ## See Also
 
-- [Persona Index](Persona-Index)
-- [Trait Index](../traits/Trait-Index)
-- [Working Memory](../traits/Trait-WorkingMemory.md)
-- [Patience](../traits/Trait-Patience.md)
-- [Curiosity](../traits/Trait-Curiosity.md)
-- [FOMO](../traits/Trait-FOMO.md)
+- [Persona Index](/personas/Persona-Index)
+- [Trait Index](/traits/Trait-Index)
+- [Working Memory](/traits/Trait-WorkingMemory)
+- [Patience](/traits/Trait-Patience)
+- [Curiosity](/traits/Trait-Curiosity)
+- [FOMO](/traits/Trait-FOMO)
 
 ---
 

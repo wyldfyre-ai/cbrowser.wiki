@@ -126,11 +126,11 @@ npx cbrowser cognitive-journey --persona motor-tremor --start https://example.co
 
 ## See Also
 
-- [Persona Index](Persona-Index)
-- [Trait Index](../traits/Trait-Index)
-- [Patience](../traits/Trait-Patience.md)
-- [Persistence](../traits/Trait-Persistence.md)
-- [Risk Tolerance](../traits/Trait-RiskTolerance.md)
+- [Persona Index](/personas/Persona-Index)
+- [Trait Index](/traits/Trait-Index)
+- [Patience](/traits/Trait-Patience)
+- [Persistence](/traits/Trait-Persistence)
+- [Risk Tolerance](/traits/Trait-RiskTolerance)
 
 ---
 

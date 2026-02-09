@@ -124,11 +124,11 @@ npx cbrowser cognitive-journey --persona elderly-user --start https://example.co
 
 ## See Also
 
-- [Persona Index](Persona-Index)
-- [Trait Index](../traits/Trait-Index)
-- [Patience](../traits/Trait-Patience.md)
-- [Working Memory](../traits/Trait-WorkingMemory.md)
-- [Reading Tendency](../traits/Trait-ReadingTendency.md)
+- [Persona Index](/personas/Persona-Index)
+- [Trait Index](/traits/Trait-Index)
+- [Patience](/traits/Trait-Patience)
+- [Working Memory](/traits/Trait-WorkingMemory)
+- [Reading Tendency](/traits/Trait-ReadingTendency)
 
 ---
 

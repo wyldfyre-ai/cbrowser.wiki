@@ -73,11 +73,11 @@ Loewenstein (1994) extended Berlyne's work:
 
 | Related Trait | Correlation | Mechanism |
 |---------------|-------------|-----------|
-| [Risk Tolerance](Trait-RiskTolerance) | r = 0.44 | Curiosity accepts risk of unknown content |
-| [Information Foraging](../traits/Trait-InformationForaging) | r = 0.51 | Curiosity drives broader foraging patterns |
-| [Working Memory](Trait-WorkingMemory) | r = 0.28 | Capacity limits exploration complexity |
-| [Patience](Trait-Patience) | r = 0.32 | Time allows for exploration |
-| [Persistence](Trait-Persistence) | r = 0.35 | Persistence enables deep curiosity dives |
+| [Risk Tolerance](/traits/Trait-RiskTolerance) | r = 0.44 | Curiosity accepts risk of unknown content |
+| [Information Foraging](/traits/Trait-InformationForaging) | r = 0.51 | Curiosity drives broader foraging patterns |
+| [Working Memory](/traits/Trait-WorkingMemory) | r = 0.28 | Capacity limits exploration complexity |
+| [Patience](/traits/Trait-Patience) | r = 0.32 | Time allows for exploration |
+| [Persistence](/traits/Trait-Persistence) | r = 0.35 | Persistence enables deep curiosity dives |
 
 ## Impact on Web Behavior
 
@@ -130,12 +130,12 @@ High curiosity users click:
 
 | Persona | Curiosity Value | Rationale |
 |---------|-----------------|-----------|
-| [Rushed Professional](../personas/Persona-RushedProfessional) | 0.2 | No time for exploration |
-| [Distracted Parent](../personas/Persona-DistractedParent) | 0.3 | Task-focused due to time pressure |
-| [Anxious First-Timer](../personas/Persona-AnxiousFirstTimer) | 0.35 | Fear limits exploration |
-| [Methodical Senior](../personas/Persona-MethodicalSenior) | 0.55 | Thorough but not exploratory |
-| [Tech-Savvy Explorer](../personas/Persona-TechSavvyExplorer) | 0.9 | Exploration is intrinsically rewarding |
-| [Impulsive Shopper](../personas/Persona-ImpulsiveShopper) | 0.65 | Curious about products, not features |
+| [Rushed Professional](/personas/Persona-RushedProfessional) | 0.2 | No time for exploration |
+| [Distracted Parent](/personas/Persona-DistractedParent) | 0.3 | Task-focused due to time pressure |
+| [Anxious First-Timer](/personas/Persona-AnxiousFirstTimer) | 0.35 | Fear limits exploration |
+| [Methodical Senior](/personas/Persona-MethodicalSenior) | 0.55 | Thorough but not exploratory |
+| [Tech-Savvy Explorer](/personas/Persona-TechSavvyExplorer) | 0.9 | Exploration is intrinsically rewarding |
+| [Impulsive Shopper](/personas/Persona-ImpulsiveShopper) | 0.65 | Curious about products, not features |
 
 ## UX Design Implications
 
@@ -158,11 +158,11 @@ High curiosity users click:
 
 ## See Also
 
-- [Trait Index](Trait-Index) - All cognitive traits
-- [Information Foraging](../traits/Trait-InformationForaging) - Related foraging trait
-- [Risk Tolerance](Trait-RiskTolerance) - Risk acceptance enables exploration
-- [Working Memory](Trait-WorkingMemory) - Capacity for exploration
-- [Persona Index](../personas/Persona-Index) - Pre-configured personas
+- [Trait Index](/traits/Trait-Index) - All cognitive traits
+- [Information Foraging](/traits/Trait-InformationForaging) - Related foraging trait
+- [Risk Tolerance](/traits/Trait-RiskTolerance) - Risk acceptance enables exploration
+- [Working Memory](/traits/Trait-WorkingMemory) - Capacity for exploration
+- [Persona Index](/personas/Persona-Index) - Pre-configured personas
 
 ## Bibliography
 

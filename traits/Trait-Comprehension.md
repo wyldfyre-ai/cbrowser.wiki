@@ -71,11 +71,11 @@ Card, Moran, and Newell's GOMS model breaks user behavior into:
 
 | Related Trait | Correlation | Mechanism |
 |---------------|-------------|-----------|
-| [Working Memory](Trait-WorkingMemory) | r = 0.52 | Memory capacity enables complex comprehension |
-| [Procedural Fluency](../traits/Trait-ProceduralFluency) | r = 0.61 | Comprehension enables procedure learning |
-| [Transfer Learning](../traits/Trait-TransferLearning) | r = 0.48 | Understanding enables cross-domain transfer |
-| [Reading Tendency](Trait-ReadingTendency) | r = 0.35 | Reading enables text-based comprehension |
-| [Self-Efficacy](../traits/Trait-SelfEfficacy) | r = 0.42 | Understanding builds confidence |
+| [Working Memory](/traits/Trait-WorkingMemory) | r = 0.52 | Memory capacity enables complex comprehension |
+| [Procedural Fluency](/traits/Trait-ProceduralFluency) | r = 0.61 | Comprehension enables procedure learning |
+| [Transfer Learning](/traits/Trait-TransferLearning) | r = 0.48 | Understanding enables cross-domain transfer |
+| [Reading Tendency](/traits/Trait-ReadingTendency) | r = 0.35 | Reading enables text-based comprehension |
+| [Self-Efficacy](/traits/Trait-SelfEfficacy) | r = 0.42 | Understanding builds confidence |
 
 ## Readability and Comprehension
 
@@ -120,12 +120,12 @@ Very High: Debugs issues independently, consults documentation
 
 | Persona | Comprehension Value | Rationale |
 |---------|---------------------|-----------|
-| [Anxious First-Timer](../personas/Persona-AnxiousFirstTimer) | 0.4 | Anxiety impairs comprehension |
-| [Methodical Senior](../personas/Persona-MethodicalSenior) | 0.5 | Slower but thorough processing |
-| [Distracted Parent](../personas/Persona-DistractedParent) | 0.5 | Divided attention limits comprehension |
-| [Rushed Professional](../personas/Persona-RushedProfessional) | 0.7 | Experienced but hurried |
-| [Tech-Savvy Explorer](../personas/Persona-TechSavvyExplorer) | 0.85 | High baseline + practice |
-| [Accessibility User](../personas/Persona-AccessibilityUser) | 0.6 | Variable, depends on accommodations |
+| [Anxious First-Timer](/personas/Persona-AnxiousFirstTimer) | 0.4 | Anxiety impairs comprehension |
+| [Methodical Senior](/personas/Persona-MethodicalSenior) | 0.5 | Slower but thorough processing |
+| [Distracted Parent](/personas/Persona-DistractedParent) | 0.5 | Divided attention limits comprehension |
+| [Rushed Professional](/personas/Persona-RushedProfessional) | 0.7 | Experienced but hurried |
+| [Tech-Savvy Explorer](/personas/Persona-TechSavvyExplorer) | 0.85 | High baseline + practice |
+| [Accessibility User](/personas/Persona-AccessibilityUser) | 0.6 | Variable, depends on accommodations |
 
 ## UX Design Implications
 
@@ -149,11 +149,11 @@ Very High: Debugs issues independently, consults documentation
 
 ## See Also
 
-- [Trait Index](Trait-Index) - All cognitive traits
-- [Working Memory](Trait-WorkingMemory) - Capacity for understanding
-- [Procedural Fluency](../traits/Trait-ProceduralFluency) - Learned comprehension
-- [Reading Tendency](Trait-ReadingTendency) - Text processing behavior
-- [Persona Index](../personas/Persona-Index) - Pre-configured personas
+- [Trait Index](/traits/Trait-Index) - All cognitive traits
+- [Working Memory](/traits/Trait-WorkingMemory) - Capacity for understanding
+- [Procedural Fluency](/traits/Trait-ProceduralFluency) - Learned comprehension
+- [Reading Tendency](/traits/Trait-ReadingTendency) - Text processing behavior
+- [Persona Index](/personas/Persona-Index) - Pre-configured personas
 
 ## Bibliography
 

@@ -194,11 +194,11 @@ Research and theoretical models indicate the following correlations:
 
 ## See Also
 
-- [Trait-RiskTolerance](Trait-RiskTolerance) - Willingness to take chances (related but distinct)
-- [Trait-ReadingTendency](Trait-ReadingTendency) - Tendency to read content (skeptics read more)
-- [Trait-Patience](Trait-Patience) - Time tolerance for verification
-- [Trait-SelfEfficacy](Trait-SelfEfficacy) - Confidence may relate to trust
-- [Trait-Index](Trait-Index) - Complete trait listing
+- [Trait-RiskTolerance](/traits/Trait-RiskTolerance) - Willingness to take chances (related but distinct)
+- [Trait-ReadingTendency](/traits/Trait-ReadingTendency) - Tendency to read content (skeptics read more)
+- [Trait-Patience](/traits/Trait-Patience) - Time tolerance for verification
+- [Trait-SelfEfficacy](/traits/Trait-SelfEfficacy) - Confidence may relate to trust
+- [Trait-Index](/traits/Trait-Index) - Complete trait listing
 
 ## Bibliography
 

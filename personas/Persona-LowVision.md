@@ -126,11 +126,11 @@ npx cbrowser cognitive-journey --persona low-vision --start https://example.com 
 
 ## See Also
 
-- [Persona Index](Persona-Index)
-- [Trait Index](../traits/Trait-Index)
-- [Reading Tendency](../traits/Trait-ReadingTendency.md)
-- [Persistence](../traits/Trait-Persistence.md)
-- [Change Blindness](../traits/Trait-ChangeBlindness.md)
+- [Persona Index](/personas/Persona-Index)
+- [Trait Index](/traits/Trait-Index)
+- [Reading Tendency](/traits/Trait-ReadingTendency)
+- [Persistence](/traits/Trait-Persistence)
+- [Change Blindness](/traits/Trait-ChangeBlindness)
 
 ---
 

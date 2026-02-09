@@ -74,11 +74,11 @@ Nielsen's eyetracking research identified the F-shaped reading pattern:
 
 | Related Trait | Correlation | Mechanism |
 |---------------|-------------|-----------|
-| [Comprehension](Trait-Comprehension) | r = 0.35 | Reading enables comprehension |
-| [Patience](Trait-Patience) | r = 0.42 | Time allows for reading |
-| [Curiosity](Trait-Curiosity) | r = 0.38 | Interest drives deeper reading |
-| [Working Memory](Trait-WorkingMemory) | r = 0.25 | Capacity to process text |
-| [Risk Tolerance](Trait-RiskTolerance) | r = -0.28 | Risk-averse users read warnings |
+| [Comprehension](/traits/Trait-Comprehension) | r = 0.35 | Reading enables comprehension |
+| [Patience](/traits/Trait-Patience) | r = 0.42 | Time allows for reading |
+| [Curiosity](/traits/Trait-Curiosity) | r = 0.38 | Interest drives deeper reading |
+| [Working Memory](/traits/Trait-WorkingMemory) | r = 0.25 | Capacity to process text |
+| [Risk Tolerance](/traits/Trait-RiskTolerance) | r = -0.28 | Risk-averse users read warnings |
 
 ## Impact on Web Behavior
 
@@ -139,12 +139,12 @@ Nielsen's eyetracking research identified the F-shaped reading pattern:
 
 | Persona | Reading Tendency Value | Rationale |
 |---------|------------------------|-----------|
-| [Rushed Professional](../personas/Persona-RushedProfessional) | 0.2 | Time pressure = scanning |
-| [Impulsive Shopper](../personas/Persona-ImpulsiveShopper) | 0.25 | Action-oriented, not reading |
-| [Distracted Parent](../personas/Persona-DistractedParent) | 0.3 | Interruptions prevent sustained reading |
-| [Anxious First-Timer](../personas/Persona-AnxiousFirstTimer) | 0.45 | Reads more due to uncertainty |
-| [Tech-Savvy Explorer](../personas/Persona-TechSavvyExplorer) | 0.5 | Selective reading of interesting content |
-| [Methodical Senior](../personas/Persona-MethodicalSenior) | 0.8 | Thorough, careful reading |
+| [Rushed Professional](/personas/Persona-RushedProfessional) | 0.2 | Time pressure = scanning |
+| [Impulsive Shopper](/personas/Persona-ImpulsiveShopper) | 0.25 | Action-oriented, not reading |
+| [Distracted Parent](/personas/Persona-DistractedParent) | 0.3 | Interruptions prevent sustained reading |
+| [Anxious First-Timer](/personas/Persona-AnxiousFirstTimer) | 0.45 | Reads more due to uncertainty |
+| [Tech-Savvy Explorer](/personas/Persona-TechSavvyExplorer) | 0.5 | Selective reading of interesting content |
+| [Methodical Senior](/personas/Persona-MethodicalSenior) | 0.8 | Thorough, careful reading |
 
 ## UX Design Implications
 
@@ -189,11 +189,11 @@ Structure content for scanners:
 
 ## See Also
 
-- [Trait Index](Trait-Index) - All cognitive traits
-- [Comprehension](Trait-Comprehension) - Understanding what is read
-- [Patience](Trait-Patience) - Time to read
-- [Working Memory](Trait-WorkingMemory) - Capacity to process
-- [Persona Index](../personas/Persona-Index) - Pre-configured personas
+- [Trait Index](/traits/Trait-Index) - All cognitive traits
+- [Comprehension](/traits/Trait-Comprehension) - Understanding what is read
+- [Patience](/traits/Trait-Patience) - Time to read
+- [Working Memory](/traits/Trait-WorkingMemory) - Capacity to process
+- [Persona Index](/personas/Persona-Index) - Pre-configured personas
 
 ## Bibliography
 

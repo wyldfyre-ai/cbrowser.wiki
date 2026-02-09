@@ -140,11 +140,11 @@ Rensink, R. A., O'Regan, J. K., & Clark, J. J. (1997). To see or not to see: The
 
 ## See Also
 
-- [Mental Model Rigidity](Trait-MentalModelRigidity) - Related perceptual limitation
-- [Working Memory](Trait-WorkingMemory) - Capacity constraint that affects change detection
-- [Reading Tendency](Trait-ReadingTendency) - Scanning patterns affect peripheral awareness
-- [Trait Index](Trait-Index) - Complete trait listing
-- [Distracted Dave](../personas/Persona-DistractedDave) - High change blindness persona
+- [Mental Model Rigidity](/traits/Trait-MentalModelRigidity) - Related perceptual limitation
+- [Working Memory](/traits/Trait-WorkingMemory) - Capacity constraint that affects change detection
+- [Reading Tendency](/traits/Trait-ReadingTendency) - Scanning patterns affect peripheral awareness
+- [Trait Index](/traits/Trait-Index) - Complete trait listing
+- [Distracted Dave](/personas/Persona-DistractedDave) - High change blindness persona
 
 ## Bibliography
 
