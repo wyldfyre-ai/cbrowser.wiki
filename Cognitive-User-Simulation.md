@@ -94,7 +94,9 @@ CBrowser's simulation is grounded in established cognitive science research:
 
 ### Decision Fatigue (v9.9.0)
 
-Based on Baumeister's ego depletion research. Fatigue accumulates logarithmically with each decision:
+Based on decision fatigue research. Fatigue accumulates logarithmically with each decision:
+
+> *Note: The original ego depletion model (Baumeister et al., 1998) has faced significant replication challenges (Hagger et al., 2016 multi-lab replication). CBrowser uses a simplified decision fatigue model focused on observable choice degradation patterns rather than the contested resource depletion mechanism.*
 
 | Metric | Description |
 |--------|-------------|
@@ -115,7 +117,7 @@ Classic motor control research: `MT = a + b × log₂(D/W + 1)`
 
 ### Dual-Process Theory (v10.0.0)
 
-Based on Kahneman's Nobel-winning research on System 1/2 thinking:
+Based on Kahneman's influential research on System 1/2 thinking (Kahneman, 2011):
 
 | System | Mode | When Used |
 |--------|------|-----------|
@@ -150,7 +152,7 @@ Eye-tracking research shows scan patterns narrow under cognitive load:
 
 ### Prospect Theory Loss Aversion (v10.1.0)
 
-Based on Kahneman & Tversky's Nobel-winning research:
+Based on Kahneman & Tversky's foundational research in behavioral economics (Kahneman & Tversky, 1979):
 
 | Frame Type | Keywords | Click Modifier |
 |------------|----------|----------------|
