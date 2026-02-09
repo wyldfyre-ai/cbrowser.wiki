@@ -4,6 +4,8 @@
 
 Most tools test if buttons click. CBrowser tests if **real humans** can use your site — simulating patience, frustration, confusion, and the moment users give up. The only browser automation with cognitive user simulation, abandonment detection, and constitutional safety for autonomous AI.
 
+**Built for AI agents. Trusted by humans.** Sites that pass CBrowser's cognitive tests are easier for both humans **and** AI agents to navigate. The same principles that reduce user friction—clear structure, predictable patterns, accessible design—make sites more reliable for autonomous AI.
+
 ---
 
 ## The AI-Native Difference
