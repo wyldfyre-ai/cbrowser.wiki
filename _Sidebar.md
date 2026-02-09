@@ -8,66 +8,75 @@
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 
-### v16.x Features ⭐ NEW
-- [Persona Questionnaire](Persona-Questionnaire) ⭐
-- 25 Cognitive Traits (v16.6.0) ⭐
-- Research-Backed Trait Mapping ⭐
-- Trait Correlations ⭐
-- 48 MCP Tools Total
+### Cognitive Traits (25)
+- [Trait Index](traits/Trait-Index)
+- **Tier 1: Core**
+  - [Patience](traits/Trait-Patience)
+  - [Risk Tolerance](traits/Trait-RiskTolerance)
+  - [Comprehension](traits/Trait-Comprehension)
+  - [Persistence](traits/Trait-Persistence)
+  - [Curiosity](traits/Trait-Curiosity)
+  - [Working Memory](traits/Trait-WorkingMemory)
+  - [Reading Tendency](traits/Trait-ReadingTendency)
+- **Tier 2: Emotional**
+  - [Resilience](traits/Trait-Resilience)
+  - [Self-Efficacy](traits/Trait-SelfEfficacy)
+  - [Trust Calibration](traits/Trait-TrustCalibration)
+  - [Interrupt Recovery](traits/Trait-InterruptRecovery)
+- **Tier 3: Decision-Making**
+  - [Satisficing](traits/Trait-Satisficing)
+  - [Information Foraging](traits/Trait-InformationForaging)
+  - [Anchoring Bias](traits/Trait-AnchoringBias)
+  - [Time Horizon](traits/Trait-TimeHorizon)
+  - [Attribution Style](traits/Trait-AttributionStyle)
+- **Tier 4: Planning**
+  - [Metacognitive Planning](traits/Trait-MetacognitivePlanning)
+  - [Procedural Fluency](traits/Trait-ProceduralFluency)
+  - [Transfer Learning](traits/Trait-TransferLearning)
+- **Tier 5: Perception**
+  - [Change Blindness](traits/Trait-ChangeBlindness)
+  - [Mental Model Rigidity](traits/Trait-MentalModelRigidity)
+- **Tier 6: Social**
+  - [Authority Sensitivity](traits/Trait-AuthoritySensitivity)
+  - [Emotional Contagion](traits/Trait-EmotionalContagion)
+  - [FOMO](traits/Trait-FOMO)
+  - [Social Proof](traits/Trait-SocialProofSensitivity)
 
-### v11.x Features
-- Self-Efficacy Trait (v11.5)
-- Satisficing Trait (v11.5)
-- Trust Calibration (v11.5)
-- Interrupt Recovery (v11.5)
-- 12 Core Cognitive Traits
-- Research-Backed State Systems
+### Personas (9)
+- [Persona Index](personas/Persona-Index)
+- **General Users**
+  - [Power User](personas/Persona-PowerUser)
+  - [First Timer](personas/Persona-FirstTimer)
+  - [Mobile User](personas/Persona-MobileUser)
+  - [Impatient User](personas/Persona-ImpatientUser)
+- **Accessibility**
+  - [Elderly User](personas/Persona-ElderlyUser)
+  - [Screen Reader](personas/Persona-ScreenReaderUser)
+  - [Motor Tremor](personas/Persona-MotorTremor)
+  - [Low Vision](personas/Persona-LowVision)
+  - [ADHD](personas/Persona-ADHD)
 
-### v10.x Features
-- Resilience Trait (v10.7)
-- Persona Aliases (v10.4)
-- Research-Grounded Scoring (v10.3)
-- Dual-Process Theory (v10.0)
-- GOMS/KLM Timing (v10.0)
-- F-Pattern Degradation (v10.1)
-- Prospect Theory (v10.1)
-- WebGazer Saliency (v10.2)
-- Tunnel Vision (v10.2)
-- Banner Blindness (v10.2)
+### Research
+- [Bibliography](research/Bibliography)
+- [Research Methodology](research/Research-Methodology)
 
-### v9.x Features
+### Cognitive Features
+- [Cognitive User Simulation](Cognitive-User-Simulation)
+- [Persona Questionnaire](Persona-Questionnaire)
+- [Multi-Persona Comparison](Multi-Persona-Comparison)
+- [Persona Testing](Persona-Testing)
+
+### Testing Features
+- [Natural Language Tests](Natural-Language-Tests)
+- [AI Test Repair](AI-Test-Repair)
+- [Flaky Test Detection](Flaky-Test-Detection)
+- [Performance Regression](Performance-Regression)
+- [Test Coverage Map](Test-Coverage-Map)
+
+### UX Analysis
 - [UX Analysis Suite](UX-Analysis-Suite)
 - [API-Free Cognitive Features](API-Free-Cognitive-Features)
-- Chrome Extension (v9.1)
-- Deterministic Journeys (v9.6)
-- Session Bridge (v9.8)
-- Cognitive Enhancements (v9.9)
-
-### v8.x Features
-- [Cognitive User Simulation](Cognitive-User-Simulation)
-- Vision Mode (v8.4)
-- Hover-Before-Click (v8.4)
-- Daemon Mode (v8.4)
-
-### Unique Features
 - [Constitutional Safety](Constitutional-Safety)
-- [Persona Testing](Persona-Testing)
-- [Multi-Persona Comparison](Multi-Persona-Comparison)
-
-### v7.x Features
-- AI Visual Regression (v7.0)
-- Cross-Browser Testing (v7.1)
-- Responsive Testing (v7.2)
-- A/B Comparison (v7.3)
-- Auth0 OAuth (v7.4.6)
-- Claude Skill System (v7.4.7)
-
-### v6.x Features
-- [Natural Language Tests](Natural-Language-Tests) (v6.1)
-- [AI Test Repair](AI-Test-Repair) (v6.2)
-- [Flaky Test Detection](Flaky-Test-Detection) (v6.3)
-- [Performance Regression](Performance-Regression) (v6.4)
-- [Test Coverage Map](Test-Coverage-Map) (v6.5)
 
 ### Integration
 - [MCP Server](MCP-Server) (Local)
