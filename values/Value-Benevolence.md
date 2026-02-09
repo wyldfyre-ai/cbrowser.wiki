@@ -76,10 +76,10 @@ Deci, E. L., & Ryan, R. M. (2000). The "what" and "why" of goal pursuits: Human 
 
 | Value | Relationship |
 |-------|--------------|
-| [[values/Value-Universalism|Universalism]] | Compatible — both in Self-Transcendence cluster |
-| [[values/Value-Conformity|Conformity]] | Adjacent — both other-focused |
-| [[values/Value-Power|Power]] | Opposing — caring vs. dominance |
-| [[values/Value-Achievement|Achievement]] | Opposing — other vs. self focus |
+| [Universalism](Value-Universalism) | Compatible — both in Self-Transcendence cluster |
+| [Conformity](Value-Conformity) | Adjacent — both other-focused |
+| [Power](Value-Power) | Opposing — caring vs. dominance |
+| [Achievement](Value-Achievement) | Opposing — other vs. self focus |
 
 ---
 
@@ -96,9 +96,9 @@ Deci, E. L., & Ryan, R. M. (2000). The "what" and "why" of goal pursuits: Human 
 
 ## See Also
 
-- [[values/Values-Index|Values Index]] - All values overview
-- [[traits/Trait-EmotionalContagion|Emotional Contagion]] - Related trait
-- [[values/Value-Universalism|Universalism]] - Related value
+- [Values Index](Values-Index) - All values overview
+- [Emotional Contagion](../traits/Trait-EmotionalContagion) - Related trait
+- [Universalism](Value-Universalism) - Related value
 
 ---
 

@@ -79,10 +79,10 @@ Fogg, B. J. (2003). Prominence-interpretation theory: Explaining how people asse
 
 | Value | Relationship |
 |-------|--------------|
-| [[values/Value-Conformity|Conformity]] | Compatible — both in Conservation cluster |
-| [[values/Value-Tradition|Tradition]] | Compatible — both in Conservation cluster |
-| [[values/Value-Stimulation|Stimulation]] | Opposing — stability vs. novelty |
-| [[values/Value-SelfDirection|Self-Direction]] | Distant — different focus |
+| [Conformity](Value-Conformity) | Compatible — both in Conservation cluster |
+| [Tradition](Value-Tradition) | Compatible — both in Conservation cluster |
+| [Stimulation](Value-Stimulation) | Opposing — stability vs. novelty |
+| [Self-Direction](Value-SelfDirection) | Distant — different focus |
 
 ---
 
@@ -100,9 +100,9 @@ Fogg, B. J. (2003). Prominence-interpretation theory: Explaining how people asse
 
 ## See Also
 
-- [[values/Values-Index|Values Index]] - All values overview
-- [[traits/Trait-RiskTolerance|Risk Tolerance]] - Related trait (inverse)
-- [[traits/Trait-TrustCalibration|Trust Calibration]] - Related trait
+- [Values Index](Values-Index) - All values overview
+- [Risk Tolerance](../traits/Trait-RiskTolerance) - Related trait (inverse)
+- [Trust Calibration](../traits/Trait-TrustCalibration) - Related trait
 
 ---
 

@@ -77,10 +77,10 @@ Goldstein, N. J., Cialdini, R. B., & Griskevicius, V. (2008). A room with a view
 
 | Value | Relationship |
 |-------|--------------|
-| [[values/Value-Security|Security]] | Compatible — both in Conservation cluster |
-| [[values/Value-Tradition|Tradition]] | Compatible — both in Conservation cluster |
-| [[values/Value-SelfDirection|Self-Direction]] | Opposing — following vs. questioning norms |
-| [[values/Value-Stimulation|Stimulation]] | Opposing — safety vs. novelty |
+| [Security](Value-Security) | Compatible — both in Conservation cluster |
+| [Tradition](Value-Tradition) | Compatible — both in Conservation cluster |
+| [Self-Direction](Value-SelfDirection) | Opposing — following vs. questioning norms |
+| [Stimulation](Value-Stimulation) | Opposing — safety vs. novelty |
 
 ---
 
@@ -98,9 +98,9 @@ Goldstein, N. J., Cialdini, R. B., & Griskevicius, V. (2008). A room with a view
 
 ## See Also
 
-- [[values/Values-Index|Values Index]] - All values overview
-- [[traits/Trait-SocialProofSensitivity|Social Proof Sensitivity]] - Related trait
-- [[traits/Trait-AuthoritySensitivity|Authority Sensitivity]] - Related trait
+- [Values Index](Values-Index) - All values overview
+- [Social Proof Sensitivity](../traits/Trait-SocialProofSensitivity) - Related trait
+- [Authority Sensitivity](../traits/Trait-AuthoritySensitivity) - Related trait
 
 ---
 

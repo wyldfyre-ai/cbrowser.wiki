@@ -204,7 +204,7 @@ npx cbrowser cognitive-journey \
 
 ## See Also
 
-- [[traits/Trait-Index|Trait Index]] - All 25 cognitive traits
+- [Trait Index](../traits/Trait-Index) - All 25 cognitive traits
 - [[personas/Persona-Index|Persona Index]] - Pre-configured personas
 - [[research/Values-Framework|Values Framework]] - Academic citations
 - [[research/Bibliography|Bibliography]] - Complete references

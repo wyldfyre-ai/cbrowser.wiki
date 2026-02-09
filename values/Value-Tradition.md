@@ -77,10 +77,10 @@ Wiedmann, K. P., Hennigs, N., Schmidt, S., & Wuestefeld, T. (2011). The importan
 
 | Value | Relationship |
 |-------|--------------|
-| [[values/Value-Conformity|Conformity]] | Compatible — both in Conservation cluster |
-| [[values/Value-Security|Security]] | Compatible — both in Conservation cluster |
-| [[values/Value-SelfDirection|Self-Direction]] | Opposing — heritage vs. innovation |
-| [[values/Value-Stimulation|Stimulation]] | Opposing — stability vs. novelty |
+| [Conformity](Value-Conformity) | Compatible — both in Conservation cluster |
+| [Security](Value-Security) | Compatible — both in Conservation cluster |
+| [Self-Direction](Value-SelfDirection) | Opposing — heritage vs. innovation |
+| [Stimulation](Value-Stimulation) | Opposing — stability vs. novelty |
 
 ---
 
@@ -98,9 +98,9 @@ Wiedmann, K. P., Hennigs, N., Schmidt, S., & Wuestefeld, T. (2011). The importan
 
 ## See Also
 
-- [[values/Values-Index|Values Index]] - All values overview
-- [[traits/Trait-MentalModelRigidity|Mental Model Rigidity]] - Related trait
-- [[traits/Trait-Curiosity|Curiosity]] - Related trait (inverse)
+- [Values Index](Values-Index) - All values overview
+- [Mental Model Rigidity](../traits/Trait-MentalModelRigidity) - Related trait
+- [Curiosity](../traits/Trait-Curiosity) - Related trait (inverse)
 
 ---
 

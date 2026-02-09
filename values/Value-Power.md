@@ -77,10 +77,10 @@ Eastman, J. K., Goldsmith, R. E., & Flynn, L. R. (1999). Status consumption in c
 
 | Value | Relationship |
 |-------|--------------|
-| [[values/Value-Achievement|Achievement]] | Compatible — both in Self-Enhancement cluster |
-| [[values/Value-SelfDirection|Self-Direction]] | Adjacent — control orientation |
-| [[values/Value-Benevolence|Benevolence]] | Opposing — dominance vs. caring |
-| [[values/Value-Universalism|Universalism]] | Opposing — hierarchy vs. equality |
+| [Achievement](Value-Achievement) | Compatible — both in Self-Enhancement cluster |
+| [Self-Direction](Value-SelfDirection) | Adjacent — control orientation |
+| [Benevolence](Value-Benevolence) | Opposing — dominance vs. caring |
+| [Universalism](Value-Universalism) | Opposing — hierarchy vs. equality |
 
 ---
 
@@ -97,9 +97,9 @@ Eastman, J. K., Goldsmith, R. E., & Flynn, L. R. (1999). Status consumption in c
 
 ## See Also
 
-- [[values/Values-Index|Values Index]] - All values overview
-- [[traits/Trait-AuthoritySensitivity|Authority Sensitivity]] - Related trait
-- [[traits/Trait-SocialProofSensitivity|Social Proof Sensitivity]] - Related trait
+- [Values Index](Values-Index) - All values overview
+- [Authority Sensitivity](../traits/Trait-AuthoritySensitivity) - Related trait
+- [Social Proof Sensitivity](../traits/Trait-SocialProofSensitivity) - Related trait
 
 ---
 

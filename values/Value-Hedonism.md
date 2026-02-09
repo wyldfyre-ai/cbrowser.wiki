@@ -77,10 +77,10 @@ Venkatesh, V., Thong, J. Y., & Xu, X. (2012). Consumer acceptance and use of inf
 
 | Value | Relationship |
 |-------|--------------|
-| [[values/Value-Stimulation|Stimulation]] | Adjacent — both seek experiences |
-| [[values/Value-Achievement|Achievement]] | Adjacent — both self-focused |
-| [[values/Value-Benevolence|Benevolence]] | Distant — self vs. other focus |
-| [[values/Value-Tradition|Tradition]] | Opposing — indulgence vs. restraint |
+| [Stimulation](Value-Stimulation) | Adjacent — both seek experiences |
+| [Achievement](Value-Achievement) | Adjacent — both self-focused |
+| [Benevolence](Value-Benevolence) | Distant — self vs. other focus |
+| [Tradition](Value-Tradition) | Opposing — indulgence vs. restraint |
 
 ---
 
@@ -97,9 +97,9 @@ Venkatesh, V., Thong, J. Y., & Xu, X. (2012). Consumer acceptance and use of inf
 
 ## See Also
 
-- [[values/Values-Index|Values Index]] - All values overview
-- [[traits/Trait-Patience|Patience]] - Related trait
-- [[traits/Trait-Curiosity|Curiosity]] - Related trait
+- [Values Index](Values-Index) - All values overview
+- [Patience](../traits/Trait-Patience) - Related trait
+- [Curiosity](../traits/Trait-Curiosity) - Related trait
 
 ---
 

@@ -76,10 +76,10 @@ Nielsen. (2015). *The sustainability imperative: New insights on consumer expect
 
 | Value | Relationship |
 |-------|--------------|
-| [[values/Value-Benevolence|Benevolence]] | Compatible — both in Self-Transcendence cluster |
-| [[values/Value-SelfDirection|Self-Direction]] | Adjacent — both openness-oriented |
-| [[values/Value-Power|Power]] | Opposing — equality vs. hierarchy |
-| [[values/Value-Achievement|Achievement]] | Opposing — collective vs. personal success |
+| [Benevolence](Value-Benevolence) | Compatible — both in Self-Transcendence cluster |
+| [Self-Direction](Value-SelfDirection) | Adjacent — both openness-oriented |
+| [Power](Value-Power) | Opposing — equality vs. hierarchy |
+| [Achievement](Value-Achievement) | Opposing — collective vs. personal success |
 
 ---
 
@@ -97,9 +97,9 @@ Nielsen. (2015). *The sustainability imperative: New insights on consumer expect
 
 ## See Also
 
-- [[values/Values-Index|Values Index]] - All values overview
-- [[traits/Trait-EmotionalContagion|Emotional Contagion]] - Related trait
-- [[values/Value-Benevolence|Benevolence]] - Related value
+- [Values Index](Values-Index) - All values overview
+- [Emotional Contagion](../traits/Trait-EmotionalContagion) - Related trait
+- [Benevolence](Value-Benevolence) - Related value
 
 ---
 

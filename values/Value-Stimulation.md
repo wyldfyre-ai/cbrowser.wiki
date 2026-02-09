@@ -78,10 +78,10 @@ Zuckerman, M. (1994). *Behavioral expressions and biosocial bases of sensation s
 
 | Value | Relationship |
 |-------|--------------|
-| [[values/Value-SelfDirection|Self-Direction]] | Compatible — both in Openness cluster |
-| [[values/Value-Hedonism|Hedonism]] | Adjacent — pleasure-seeking overlap |
-| [[values/Value-Security|Security]] | Opposing — novelty vs. stability |
-| [[values/Value-Tradition|Tradition]] | Opposing — change vs. heritage |
+| [Self-Direction](Value-SelfDirection) | Compatible — both in Openness cluster |
+| [Hedonism](Value-Hedonism) | Adjacent — pleasure-seeking overlap |
+| [Security](Value-Security) | Opposing — novelty vs. stability |
+| [Tradition](Value-Tradition) | Opposing — change vs. heritage |
 
 ---
 
@@ -98,9 +98,9 @@ Zuckerman, M. (1994). *Behavioral expressions and biosocial bases of sensation s
 
 ## See Also
 
-- [[values/Values-Index|Values Index]] - All values overview
-- [[traits/Trait-Curiosity|Curiosity]] - Related trait
-- [[traits/Trait-FOMO|FOMO]] - Related trait
+- [Values Index](Values-Index) - All values overview
+- [Curiosity](../traits/Trait-Curiosity) - Related trait
+- [FOMO](../traits/Trait-FOMO) - Related trait
 
 ---
 

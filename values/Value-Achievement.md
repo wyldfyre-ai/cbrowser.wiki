@@ -78,10 +78,10 @@ McClelland, D. C. (1961). *The achieving society*. Van Nostrand.
 
 | Value | Relationship |
 |-------|--------------|
-| [[values/Value-Power|Power]] | Compatible — both in Self-Enhancement cluster |
-| [[values/Value-Hedonism|Hedonism]] | Adjacent — self-focused |
-| [[values/Value-Benevolence|Benevolence]] | Opposing — self vs. other focus |
-| [[values/Value-Universalism|Universalism]] | Opposing — personal vs. collective success |
+| [Power](Value-Power) | Compatible — both in Self-Enhancement cluster |
+| [Hedonism](Value-Hedonism) | Adjacent — self-focused |
+| [Benevolence](Value-Benevolence) | Opposing — self vs. other focus |
+| [Universalism](Value-Universalism) | Opposing — personal vs. collective success |
 
 ---
 
@@ -98,9 +98,9 @@ McClelland, D. C. (1961). *The achieving society*. Van Nostrand.
 
 ## See Also
 
-- [[values/Values-Index|Values Index]] - All values overview
-- [[traits/Trait-Patience|Patience]] - Related trait
-- [[traits/Trait-SelfEfficacy|Self-Efficacy]] - Related trait
+- [Values Index](Values-Index) - All values overview
+- [Patience](../traits/Trait-Patience) - Related trait
+- [Self-Efficacy](../traits/Trait-SelfEfficacy) - Related trait
 
 ---
 
