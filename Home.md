@@ -79,8 +79,10 @@ See [[MCP-Server]] for Claude Desktop setup.
 ### Cognitive Documentation (v16.7.1)
 - **[[traits/Trait-Index|Trait Index]]** - All 25 cognitive traits with research citations
 - **[[personas/Persona-Index|Persona Index]]** - 9 pre-configured user personas
+- **[[values/Values-Index|Values Index]]** - Schwartz's 10 universal values (NEW)
 - **[[research/Bibliography|Bibliography]]** - 60+ peer-reviewed academic sources
 - **[[research/Research-Methodology|Research Methodology]]** - How traits were selected and validated
+- **[[research/Values-Framework|Values Framework]]** - Academic foundations for values system (NEW)
 
 ### Features (v16.x)
 - **[[Persona-Questionnaire]]** - Research-backed custom persona creation (v16.6.0)

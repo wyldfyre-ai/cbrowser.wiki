@@ -56,9 +56,27 @@
   - [[personas/Persona-LowVision|Low Vision]]
   - [[personas/Persona-ADHD|ADHD]]
 
+### Values (10)
+- [[values/Values-Index|Values Index]]
+- **Openness to Change**
+  - [[values/Value-SelfDirection|Self-Direction]]
+  - [[values/Value-Stimulation|Stimulation]]
+- **Self-Enhancement**
+  - [[values/Value-Hedonism|Hedonism]]
+  - [[values/Value-Achievement|Achievement]]
+  - [[values/Value-Power|Power]]
+- **Conservation**
+  - [[values/Value-Security|Security]]
+  - [[values/Value-Conformity|Conformity]]
+  - [[values/Value-Tradition|Tradition]]
+- **Self-Transcendence**
+  - [[values/Value-Benevolence|Benevolence]]
+  - [[values/Value-Universalism|Universalism]]
+
 ### Research
 - [[research/Bibliography|Bibliography]]
 - [[research/Research-Methodology|Research Methodology]]
+- [[research/Values-Framework|Values Framework]]
 
 ### Cognitive Features
 - [[Cognitive-User-Simulation]]
