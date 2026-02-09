@@ -123,6 +123,11 @@ See [[MCP-Server]] for Claude Desktop setup.
 - **Daemon Mode** - Persistent browser sessions between CLI commands (v8.4.0)
 - **Abandonment Detection** - Know when simulated users would give up
 
+### Enterprise Features
+- **[[Marketing-Suite]]** - Influence effectiveness research with 8 marketing personas
+- **Constitutional Stealth** - Authorized testing with full stealth measures
+- **Enterprise MCP Server** - All base tools + 8 marketing MCP tools
+
 ### Features (v7.x)
 - **Claude Skill System** - Install as Claude Code skill (v7.4.7)
 - **AI Visual Regression** - Semantic screenshot comparison (v7.0.0)
