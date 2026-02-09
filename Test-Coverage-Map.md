@@ -229,9 +229,9 @@ const htmlReport = generateCoverageHtmlReport(result);
 
 ## Related
 
-- [Natural Language Tests](Natural-Language-Tests) - Write the tests that get analyzed
-- [Flaky Test Detection](Flaky-Test-Detection) - Ensure test reliability
-- [CLI Reference](CLI-Reference) - Full command documentation
+- [[Natural Language Tests|Natural-Language-Tests]] - Write the tests that get analyzed
+- [[Flaky Test Detection|Flaky-Test-Detection]] - Ensure test reliability
+- [[CLI Reference|CLI-Reference]] - Full command documentation
 
 ---
 

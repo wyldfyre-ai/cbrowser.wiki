@@ -125,11 +125,11 @@ npx cbrowser cognitive-journey --persona impatient-user --start https://example.
 
 ## See Also
 
-- [Persona Index](/personas/Persona-Index)
-- [Trait Index](/traits/Trait-Index)
-- [Patience](/traits/Trait-Patience)
-- [FOMO](/traits/Trait-FOMO)
-- [Persistence](/traits/Trait-Persistence)
+- [[Persona Index|Persona-Index]]
+- [[Trait Index|Trait-Index]]
+- [[Patience|Trait-Patience]]
+- [[FOMO|Trait-FOMO]]
+- [[Persistence|Trait-Persistence]]
 
 ---
 

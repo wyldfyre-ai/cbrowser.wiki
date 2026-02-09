@@ -166,11 +166,11 @@ Design interventions can leverage the four sources:
 
 ## See Also
 
-- [Trait-Resilience](/traits/Trait-Resilience) - Recovery from setbacks (strongly correlated)
-- [Trait-Persistence](/traits/Trait-Persistence) - Behavioral persistence (downstream effect)
-- [Trait-Comprehension](/traits/Trait-Comprehension) - Understanding ability (distinct from confidence)
-- [Trait-RiskTolerance](/traits/Trait-RiskTolerance) - Willingness to take interface risks
-- [Trait-Index](/traits/Trait-Index) - Complete trait listing
+- [[Resilience|Trait-Resilience]] - Recovery from setbacks (strongly correlated)
+- [[Persistence|Trait-Persistence]] - Behavioral persistence (downstream effect)
+- [[Comprehension|Trait-Comprehension]] - Understanding ability (distinct from confidence)
+- [[Risk Tolerance|Trait-RiskTolerance]] - Willingness to take interface risks
+- [[Trait Index|Trait-Index]] - Complete trait listing
 
 ## Bibliography
 

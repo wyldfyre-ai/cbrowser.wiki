@@ -124,11 +124,11 @@ npx cbrowser cognitive-journey --persona first-timer --start https://example.com
 
 ## See Also
 
-- [Persona Index](/personas/Persona-Index)
-- [Trait Index](/traits/Trait-Index)
-- [Curiosity](/traits/Trait-Curiosity)
-- [Comprehension](/traits/Trait-Comprehension)
-- [Risk Tolerance](/traits/Trait-RiskTolerance)
+- [[Persona Index|Persona-Index]]
+- [[Trait Index|Trait-Index]]
+- [[Curiosity|Trait-Curiosity]]
+- [[Comprehension|Trait-Comprehension]]
+- [[Risk Tolerance|Trait-RiskTolerance]]
 
 ---
 

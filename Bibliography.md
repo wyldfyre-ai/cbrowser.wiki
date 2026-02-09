@@ -252,15 +252,15 @@ For example:
 
 All citations follow APA 7th Edition format. When citing CBrowser's trait system, use:
 
-> CBrowser cognitive traits are based on peer-reviewed psychological research. See the complete bibliography at https://github.com/alexandriashai/cbrowser/wiki/research/Bibliography
+> CBrowser cognitive traits are based on peer-reviewed psychological research. See the complete bibliography at https://github.com/alexandriashai/cbrowser/wiki/Bibliography
 
 ---
 
 ## See Also
 
-- [Trait Index](/traits/Trait-Index) - All 25 cognitive traits
-- [Persona Index](/personas/Persona-Index) - Pre-configured personas
-- [Research Methodology](/research/Research-Methodology) - Trait selection process
+- [[Trait Index|Trait-Index]] - All 25 cognitive traits
+- [[Persona Index|Persona-Index]] - Pre-configured personas
+- [[Research Methodology|Research-Methodology]] - Trait selection process
 
 ---
 

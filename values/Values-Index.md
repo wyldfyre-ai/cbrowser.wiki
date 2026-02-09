@@ -18,7 +18,7 @@ Values predict behavior tendencies across contexts. A user high in **Security** 
 | **Hierarchy of Needs** | Maslow | 1943 | Motivational priority ordering |
 | **Self-Determination Theory** | Deci & Ryan | 1985, 2000 | Autonomy, competence, relatedness |
 
-See [[research/Values-Framework|Values Framework]] for complete academic citations.
+See [[Values Framework|Values-Framework]] for complete academic citations.
 
 ---
 
@@ -28,16 +28,16 @@ The primary framework. Values are organized in a circular structure where adjace
 
 | Value | Definition | Scale |
 |-------|------------|-------|
-| [Self-Direction](Value-SelfDirection) | Independent thought, creativity, freedom | 0.0-1.0 |
-| [Stimulation](Value-Stimulation) | Excitement, novelty, challenge | 0.0-1.0 |
-| [Hedonism](Value-Hedonism) | Pleasure, sensuous gratification | 0.0-1.0 |
-| [Achievement](Value-Achievement) | Personal success through competence | 0.0-1.0 |
-| [Power](Value-Power) | Social status, prestige, control | 0.0-1.0 |
-| [Security](Value-Security) | Safety, harmony, stability | 0.0-1.0 |
-| [Conformity](Value-Conformity) | Restraint, following social norms | 0.0-1.0 |
-| [Tradition](Value-Tradition) | Respect for customs, heritage | 0.0-1.0 |
-| [Benevolence](Value-Benevolence) | Welfare of close others | 0.0-1.0 |
-| [Universalism](Value-Universalism) | Tolerance, social justice, environment | 0.0-1.0 |
+| [[Self-Direction|Value-SelfDirection]] | Independent thought, creativity, freedom | 0.0-1.0 |
+| [[Stimulation|Value-Stimulation]] | Excitement, novelty, challenge | 0.0-1.0 |
+| [[Hedonism|Value-Hedonism]] | Pleasure, sensuous gratification | 0.0-1.0 |
+| [[Achievement|Value-Achievement]] | Personal success through competence | 0.0-1.0 |
+| [[Power|Value-Power]] | Social status, prestige, control | 0.0-1.0 |
+| [[Security|Value-Security]] | Safety, harmony, stability | 0.0-1.0 |
+| [[Conformity|Value-Conformity]] | Restraint, following social norms | 0.0-1.0 |
+| [[Tradition|Value-Tradition]] | Respect for customs, heritage | 0.0-1.0 |
+| [[Benevolence|Value-Benevolence]] | Welfare of close others | 0.0-1.0 |
+| [[Universalism|Value-Universalism]] | Tolerance, social justice, environment | 0.0-1.0 |
 
 ---
 
@@ -204,10 +204,10 @@ npx cbrowser cognitive-journey \
 
 ## See Also
 
-- [Trait Index](../traits/Trait-Index) - All 25 cognitive traits
-- [[personas/Persona-Index|Persona Index]] - Pre-configured personas
-- [[research/Values-Framework|Values Framework]] - Academic citations
-- [[research/Bibliography|Bibliography]] - Complete references
+- [[Trait Index|Trait-Index]] - All 25 cognitive traits
+- [[Persona Index|Persona-Index]] - Pre-configured personas
+- [[Values Framework|Values-Framework]] - Academic citations
+- [[Bibliography]] - Complete references
 
 ---
 

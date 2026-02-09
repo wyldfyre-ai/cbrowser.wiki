@@ -126,11 +126,11 @@ npx cbrowser cognitive-journey --persona screen-reader-user --start https://exam
 
 ## See Also
 
-- [Persona Index](/personas/Persona-Index)
-- [Trait Index](/traits/Trait-Index)
-- [Persistence](/traits/Trait-Persistence)
-- [Patience](/traits/Trait-Patience)
-- [Reading Tendency](/traits/Trait-ReadingTendency)
+- [[Persona Index|Persona-Index]]
+- [[Trait Index|Trait-Index]]
+- [[Persistence|Trait-Persistence]]
+- [[Patience|Trait-Patience]]
+- [[Reading Tendency|Trait-ReadingTendency]]
 
 ---
 

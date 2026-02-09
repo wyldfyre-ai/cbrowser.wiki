@@ -95,12 +95,12 @@ Sweller, J., & Cooper, G. A. (1985). The use of worked examples as a substitute 
 
 | Related Trait | Correlation | Research Basis |
 |---------------|-------------|----------------|
-| [Working Memory](/traits/Trait-WorkingMemory) | r = 0.48 | Procedural fluency frees working memory capacity (Sweller, 1988) |
-| [Comprehension](/traits/Trait-Comprehension) | r = 0.55 | Understanding enables procedure learning (Anderson, 1982) |
-| [MetacognitivePlanning](/traits/Trait-MetacognitivePlanning) | r = 0.41 | Metacognition monitors procedural execution (Veenman et al., 2006) |
-| [Transfer Learning](/traits/Trait-TransferLearning) | r = 0.62 | Fluent procedures transfer more readily to similar contexts (Thorndike & Woodworth, 1901) |
-| [Patience](/traits/Trait-Patience) | r = 0.38 | Low fluency requires more patience to complete tasks (Nah, 2004) |
-| [Interrupt Recovery](/traits/Trait-InterruptRecovery) | r = 0.45 | Automatic procedures easier to resume after interruption (Mark et al., 2005) |
+| [[Working Memory|Trait-WorkingMemory]] | r = 0.48 | Procedural fluency frees working memory capacity (Sweller, 1988) |
+| [[Comprehension|Trait-Comprehension]] | r = 0.55 | Understanding enables procedure learning (Anderson, 1982) |
+| [[Metacognitive Planning|Trait-MetacognitivePlanning]] | r = 0.41 | Metacognition monitors procedural execution (Veenman et al., 2006) |
+| [[Transfer Learning|Trait-TransferLearning]] | r = 0.62 | Fluent procedures transfer more readily to similar contexts (Thorndike & Woodworth, 1901) |
+| [[Patience|Trait-Patience]] | r = 0.38 | Low fluency requires more patience to complete tasks (Nah, 2004) |
+| [[Interrupt Recovery|Trait-InterruptRecovery]] | r = 0.45 | Automatic procedures easier to resume after interruption (Mark et al., 2005) |
 
 ## Persona Values
 
@@ -167,12 +167,12 @@ function calculateCognitiveLoad(
 
 ## See Also
 
-- [Trait-WorkingMemory](/traits/Trait-WorkingMemory) - Capacity freed by procedural automaticity
-- [Trait-MetacognitivePlanning](/traits/Trait-MetacognitivePlanning) - Strategic monitoring of procedures
-- [Trait-TransferLearning](/traits/Trait-TransferLearning) - Applying procedures across contexts
-- [Trait-Comprehension](/traits/Trait-Comprehension) - Understanding that enables procedure learning
-- [Cognitive-User-Simulation](Cognitive-User-Simulation) - Main simulation documentation
-- [Persona-Index](/personas/Persona-Index) - Pre-configured trait combinations
+- [[Working Memory|Trait-WorkingMemory]] - Capacity freed by procedural automaticity
+- [[Metacognitive Planning|Trait-MetacognitivePlanning]] - Strategic monitoring of procedures
+- [[Transfer Learning|Trait-TransferLearning]] - Applying procedures across contexts
+- [[Comprehension|Trait-Comprehension]] - Understanding that enables procedure learning
+- [[Cognitive User Simulation|Cognitive-User-Simulation]] - Main simulation documentation
+- [[Persona Index|Persona-Index]] - Pre-configured trait combinations
 
 ## Bibliography
 

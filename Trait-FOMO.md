@@ -123,11 +123,11 @@ FOMO-targeting design patterns are effective but can be manipulative. Ethical de
 
 ## See Also
 
-- [Social Proof Sensitivity](/traits/Trait-SocialProofSensitivity) - Influence by others' behavior
-- [Emotional Contagion](/traits/Trait-EmotionalContagion) - Absorption of social emotions
-- [Patience](/traits/Trait-Patience) - Time tolerance and urgency response
-- [Satisficing](/traits/Trait-Satisficing) - Decision-making strategies
-- [Trait Index](/traits/Trait-Index) - All cognitive traits
+- [[Social Proof Sensitivity|Trait-SocialProofSensitivity]] - Influence by others' behavior
+- [[Emotional Contagion|Trait-EmotionalContagion]] - Absorption of social emotions
+- [[Patience|Trait-Patience]] - Time tolerance and urgency response
+- [[Satisficing|Trait-Satisficing]] - Decision-making strategies
+- [[Trait Index|Trait-Index]] - All cognitive traits
 
 ## Bibliography
 

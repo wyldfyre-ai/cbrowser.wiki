@@ -122,11 +122,11 @@ npx cbrowser cognitive-journey --persona power-user --start https://example.com 
 
 ## See Also
 
-- [Persona Index](/personas/Persona-Index)
-- [Trait Index](/traits/Trait-Index)
-- [Patience](/traits/Trait-Patience)
-- [Comprehension](/traits/Trait-Comprehension)
-- [Working Memory](/traits/Trait-WorkingMemory)
+- [[Persona Index|Persona-Index]]
+- [[Trait Index|Trait-Index]]
+- [[Patience|Trait-Patience]]
+- [[Comprehension|Trait-Comprehension]]
+- [[Working Memory|Trait-WorkingMemory]]
 
 ---
 

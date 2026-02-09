@@ -53,11 +53,11 @@ Nielsen, J. (1993). *Usability Engineering*. Academic Press. ISBN 978-0125184069
 
 | Related Trait | Correlation | Mechanism |
 |---------------|-------------|-----------|
-| [Persistence](/traits/Trait-Persistence) | r = 0.45 | Both load on conscientiousness factor; patient users persist longer |
-| [Resilience](/traits/Trait-Resilience) | r = 0.38 | Patient users recover better from delays |
-| [Self-Efficacy](/traits/Trait-SelfEfficacy) | r = 0.32 | Confident users wait longer, believing success is coming |
-| [Risk Tolerance](/traits/Trait-RiskTolerance) | r = -0.22 | Impatient users take more shortcuts (risky behavior) |
-| [FOMO](/traits/Trait-FOMO) | r = -0.41 | FOMO drives impatience to not miss out |
+| [[Persistence|Trait-Persistence]] | r = 0.45 | Both load on conscientiousness factor; patient users persist longer |
+| [[Resilience|Trait-Resilience]] | r = 0.38 | Patient users recover better from delays |
+| [[Self-Efficacy|Trait-SelfEfficacy]] | r = 0.32 | Confident users wait longer, believing success is coming |
+| [[Risk Tolerance|Trait-RiskTolerance]] | r = -0.22 | Impatient users take more shortcuts (risky behavior) |
+| [[FOMO|Trait-FOMO]] | r = -0.41 | FOMO drives impatience to not miss out |
 
 ## Impact on Web Behavior
 
@@ -85,12 +85,12 @@ Very Patient (0.8-1.0): Tolerates 30+ seconds
 
 | Persona | Patience Value | Rationale |
 |---------|----------------|-----------|
-| [Rushed Professional](/personas/Persona-RushedProfessional) | 0.2 | Time-pressured, multitasking, low tolerance |
-| [Anxious First-Timer](/personas/Persona-AnxiousFirstTimer) | 0.3 | Nervous but slightly more willing to wait when unsure |
-| [Distracted Parent](/personas/Persona-DistractedParent) | 0.25 | Frequent interruptions reduce patience |
-| [Methodical Senior](/personas/Persona-MethodicalSenior) | 0.85 | Takes time, reads carefully, not rushed |
-| [Tech-Savvy Explorer](/personas/Persona-TechSavvyExplorer) | 0.6 | Moderate patience, expects performance |
-| [Accessibility User](/personas/Persona-AccessibilityUser) | 0.7 | Accustomed to slower interactions |
+| [[Rushed Professional|Persona-RushedProfessional]] | 0.2 | Time-pressured, multitasking, low tolerance |
+| [[Anxious First-Timer|Persona-AnxiousFirstTimer]] | 0.3 | Nervous but slightly more willing to wait when unsure |
+| [[Distracted Parent|Persona-DistractedParent]] | 0.25 | Frequent interruptions reduce patience |
+| [[Methodical Senior|Persona-MethodicalSenior]] | 0.85 | Takes time, reads carefully, not rushed |
+| [[Tech-Savvy Explorer|Persona-TechSavvyExplorer]] | 0.6 | Moderate patience, expects performance |
+| [[Accessibility User|Persona-AccessibilityUser]] | 0.7 | Accustomed to slower interactions |
 
 ## UX Design Implications
 
@@ -109,10 +109,10 @@ Very Patient (0.8-1.0): Tolerates 30+ seconds
 
 ## See Also
 
-- [Trait Index](/traits/Trait-Index) - All cognitive traits
-- [Persistence](/traits/Trait-Persistence) - Related grit trait
-- [Working Memory](/traits/Trait-WorkingMemory) - Affects wait perception
-- [Persona Index](/personas/Persona-Index) - Pre-configured personas
+- [[Trait Index|Trait-Index]] - All cognitive traits
+- [[Persistence|Trait-Persistence]] - Related grit trait
+- [[Working Memory|Trait-WorkingMemory]] - Affects wait perception
+- [[Persona Index|Persona-Index]] - Pre-configured personas
 
 ## Bibliography
 

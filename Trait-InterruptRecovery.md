@@ -216,11 +216,11 @@ Research and theoretical models indicate the following correlations:
 
 ## See Also
 
-- [Trait-WorkingMemory](/traits/Trait-WorkingMemory) - Memory capacity (strongly related)
-- [Trait-Resilience](/traits/Trait-Resilience) - Emotional recovery from setbacks (different type of recovery)
-- [Trait-Patience](/traits/Trait-Patience) - Time tolerance for recovery process
-- [Trait-Persistence](/traits/Trait-Persistence) - Motivation to resume rather than abandon
-- [Trait-Index](/traits/Trait-Index) - Complete trait listing
+- [[Working Memory|Trait-WorkingMemory]] - Memory capacity (strongly related)
+- [[Resilience|Trait-Resilience]] - Emotional recovery from setbacks (different type of recovery)
+- [[Patience|Trait-Patience]] - Time tolerance for recovery process
+- [[Persistence|Trait-Persistence]] - Motivation to resume rather than abandon
+- [[Trait Index|Trait-Index]] - Complete trait listing
 
 ## Bibliography
 

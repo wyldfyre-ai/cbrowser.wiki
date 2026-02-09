@@ -180,7 +180,7 @@ Carroll, J. M., & Rosson, M. B. (1987). Paradox of the active user. In J. M. Car
 
 ## Interaction with Change Blindness
 
-Mental Model Rigidity and [Change Blindness](/traits/Trait-ChangeBlindness) interact in complex ways:
+Mental Model Rigidity and [[Change Blindness|Trait-ChangeBlindness]] interact in complex ways:
 
 | Scenario | High Rigidity + High Blindness | High Rigidity + Low Blindness |
 |----------|-------------------------------|------------------------------|
@@ -190,12 +190,12 @@ Mental Model Rigidity and [Change Blindness](/traits/Trait-ChangeBlindness) inte
 
 ## See Also
 
-- [Change Blindness](/traits/Trait-ChangeBlindness) - Related perceptual limitation
-- [Transfer Learning](/traits/Trait-TransferLearning) - Ability to apply knowledge across contexts
-- [Procedural Fluency](/traits/Trait-ProceduralFluency) - Automated interaction patterns
-- [Persistence](/traits/Trait-Persistence) - Continuing despite obstacles
-- [Trait Index](/traits/Trait-Index) - Complete trait listing
-- [Senior Sam](/personas/Persona-SeniorSam) - High rigidity persona
+- [[Change Blindness|Trait-ChangeBlindness]] - Related perceptual limitation
+- [[Transfer Learning|Trait-TransferLearning]] - Ability to apply knowledge across contexts
+- [[Procedural Fluency|Trait-ProceduralFluency]] - Automated interaction patterns
+- [[Persistence|Trait-Persistence]] - Continuing despite obstacles
+- [[Trait Index|Trait-Index]] - Complete trait listing
+- [[Senior Sam|Persona-SeniorSam]] - High rigidity persona
 
 ## Bibliography
 

@@ -450,9 +450,9 @@ npx cbrowser daemon stop
 
 ## Related
 
-- [Persona Testing](Persona-Testing) - Traditional persona-based journeys
-- [Multi-Persona Comparison](Multi-Persona-Comparison) - Compare across personas
-- [Examples](Examples) - More code examples
+- [[Persona Testing|Persona-Testing]] - Traditional persona-based journeys
+- [[Multi-Persona Comparison|Multi-Persona-Comparison]] - Compare across personas
+- [[Examples]] - More code examples
 
 ---
 
