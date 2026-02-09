@@ -306,3 +306,9 @@ npx cbrowser test-suite tests.txt --persona elderly-user
 - [[AI Test Repair]] - Fix broken tests automatically
 - [[Flaky Test Detection]] - Find unreliable tests
 - [[CLI Reference]] - All test-suite options
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

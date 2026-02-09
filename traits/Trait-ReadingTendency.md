@@ -206,3 +206,9 @@ Nielsen, J. (2006). F-shaped pattern for reading web content. *Nielsen Norman Gr
 Nielsen, J. (2008). How little do users read? *Nielsen Norman Group*. https://www.nngroup.com/articles/how-little-do-users-read/
 
 Pernice, K. (2017). F-shaped pattern of reading on the web: Misunderstood, but still relevant (even on mobile). *Nielsen Norman Group*. https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

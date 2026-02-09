@@ -330,3 +330,9 @@ Run flaky detection in your pipeline:
 - [[AI Test Repair]] - Automatically fix flaky tests
 - [[Natural Language Tests]] - The test format this analyzes
 - [[CLI Reference]] - All flaky-check options
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

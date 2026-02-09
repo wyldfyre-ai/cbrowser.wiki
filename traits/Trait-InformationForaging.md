@@ -207,3 +207,9 @@ Pirolli, P. (2007). *Information foraging theory: Adaptive interaction with info
 Pirolli, P., & Card, S. K. (1999). Information foraging. *Psychological Review, 106*(4), 643-675. https://doi.org/10.1037/0033-295x.106.4.643
 
 Spool, J. M., Perfetti, C., & Brittan, D. (2004). *Designing for the scent of information*. User Interface Engineering.
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

@@ -127,3 +127,9 @@ Nah, F. F.-H. (2004). A study on tolerable waiting time: How long are Web users 
 Nielsen, J. (1993). *Usability Engineering*. Academic Press. ISBN 978-0125184069
 
 Nielsen, J. (1999). *Designing Web Usability: The Practice of Simplicity*. New Riders Publishing.
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

@@ -152,3 +152,9 @@ Smith, B. W., Dalen, J., Wiggins, K., Steger, M. F., & Tooley, E. M. (2008). The
 Tugade, M. M., & Fredrickson, B. L. (2004). Resilient individuals use positive emotions to bounce back from negative emotional experiences. *Journal of Personality and Social Psychology*, 86(2), 320-333. https://doi.org/10.1037/0022-3514.86.2.320
 
 Windle, G., Bennett, K. M., & Noyes, J. (2011). A methodological review of resilience measurement scales. *Health and Quality of Life Outcomes*, 9(1), 1-18. https://doi.org/10.1186/1477-7525-9-8
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

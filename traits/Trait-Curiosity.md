@@ -179,3 +179,9 @@ Litman, J. A. (2005). Curiosity and the pleasures of learning: Wanting and likin
 Loewenstein, G. (1994). The psychology of curiosity: A review and reinterpretation. *Psychological Bulletin*, 116(1), 75-98. https://doi.org/10.1037/0033-2909.116.1.75
 
 ProductPlan. (2019). Feature adoption and product exploration study. ProductPlan Research Report.
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

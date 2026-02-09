@@ -131,3 +131,9 @@ Milgram, S. (1963). Behavioral study of obedience. *Journal of Abnormal and Soci
 Milgram, S. (1965). Some conditions of obedience and disobedience to authority. *Human Relations, 18*(1), 57-76.
 
 Milgram, S. (1974). *Obedience to authority: An experimental view*. Harper & Row.
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

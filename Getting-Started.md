@@ -229,3 +229,9 @@ Create `.cbrowserrc.json` in your project:
 - [[Persona Testing]] - Deep dive into user perspective testing
 - [[CLI Reference]] - All available commands
 - [[Examples]] - More code samples
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

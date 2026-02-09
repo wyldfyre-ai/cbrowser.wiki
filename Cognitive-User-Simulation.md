@@ -453,3 +453,9 @@ npx cbrowser daemon stop
 - [Persona Testing](Persona-Testing) - Traditional persona-based journeys
 - [Multi-Persona Comparison](Multi-Persona-Comparison) - Compare across personas
 - [Examples](Examples) - More code examples
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

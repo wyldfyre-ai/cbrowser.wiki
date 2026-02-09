@@ -402,3 +402,9 @@ For complete deployment guide with Cloudflare configuration, Docker setup, and m
 - [[Constitutional Safety]] - Safety in automation
 - [Auth0 Setup Guide](https://github.com/alexandriashai/cbrowser/blob/main/docs/AUTH0-SETUP.md) - Full OAuth configuration
 - [Remote MCP Deployment Guide](https://github.com/alexandriashai/cbrowser/blob/main/docs/REMOTE-MCP-SERVER.md) - Complete deployment docs
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

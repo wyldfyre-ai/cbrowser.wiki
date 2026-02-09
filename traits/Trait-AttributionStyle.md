@@ -270,3 +270,9 @@ Weiner, B. (1985). An attributional theory of achievement motivation and emotion
 Weiner, B. (1986). *An attributional theory of motivation and emotion*. Springer-Verlag.
 
 Weiner, B. (2000). Intrapersonal and interpersonal theories of motivation from an attributional perspective. *Educational Psychology Review, 12*(1), 1-14. https://doi.org/10.1023/A:1009017532121
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

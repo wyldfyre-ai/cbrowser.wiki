@@ -145,3 +145,9 @@ Goldstein, N. J., Cialdini, R. B., & Griskevicius, V. (2008). A room with a view
 Spiegel Research Center. (2017). *How online reviews influence sales*. Northwestern University.
 
 Zhu, F., & Zhang, X. (2010). Impact of online consumer reviews on sales: The moderating role of product and consumer characteristics. *Journal of Marketing, 74*(2), 133-148.
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

@@ -131,3 +131,9 @@ npx cbrowser cognitive-journey --persona mobile-user --start https://example.com
 - [Patience](../traits/Trait-Patience.md)
 - [Satisficing](../traits/Trait-Satisficing.md)
 - [Reading Tendency](../traits/Trait-ReadingTendency.md)
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

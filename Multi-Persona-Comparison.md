@@ -326,3 +326,9 @@ Fix high priority first—they have the biggest impact.
 - [[CLI Reference]] - compare-personas command
 - [[API Reference]] - Programmatic usage
 - [[Examples]] - More comparison examples
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

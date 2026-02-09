@@ -189,3 +189,9 @@ Marakas, G. M., Yi, M. Y., & Johnson, R. D. (1998). The multilevel and multiface
 Stajkovic, A. D., & Luthans, F. (1998). Self-efficacy and work-related performance: A meta-analysis. *Psychological Bulletin*, 124(2), 240-261. https://doi.org/10.1037/0033-2909.124.2.240
 
 Venkatesh, V. (2000). Determinants of perceived ease of use: Integrating control, intrinsic motivation, and emotion into the technology acceptance model. *Information Systems Research*, 11(4), 342-365. https://doi.org/10.1287/isre.11.4.342.11872
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

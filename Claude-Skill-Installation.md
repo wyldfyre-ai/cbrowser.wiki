@@ -262,3 +262,9 @@ sudo chown -R $(whoami) ~/.claude/skills/CBrowser/
 - [[Getting-Started]] - General quickstart
 - [[Constitutional-Safety]] - Safety principles
 - [[Persona-Testing]] - User perspective testing
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

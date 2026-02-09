@@ -169,3 +169,9 @@ All scoring is research-grounded with 13+ academic citations. See [METHODOLOGY.m
 - [[Cognitive User Simulation]] - How cognitive simulation works
 - [[Multi-Persona Comparison]] - Compare user experiences
 - [[Constitutional Safety]] - Safe AI automation
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

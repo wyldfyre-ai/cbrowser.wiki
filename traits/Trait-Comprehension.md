@@ -170,3 +170,9 @@ McDonald, A. M., & Cranor, L. F. (2008). The cost of reading privacy policies. *
 Nielsen Norman Group. (2015). How users read on the web. https://www.nngroup.com/articles/how-users-read-on-the-web/
 
 Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. *Cognitive Science*, 12(2), 257-285. https://doi.org/10.1207/s15516709cog1202_4
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.

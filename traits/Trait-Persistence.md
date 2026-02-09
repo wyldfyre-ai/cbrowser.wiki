@@ -155,3 +155,9 @@ Duckworth, A. L., & Quinn, P. D. (2009). Development and validation of the Short
 Formisimo. (2018). Form analytics: How users interact with web forms. https://www.formisimo.com/research
 
 Nielsen Norman Group. (2015). Error message guidelines. https://www.nngroup.com/articles/error-message-guidelines/
+
+---
+
+> **Copyright**: (c) 2026 WF Media (Alexandria Eden). All rights reserved.
+>
+> **License**: [Business Source License 1.1](https://github.com/alexandriashai/cbrowser/blob/main/LICENSE) - Converts to Apache 2.0 on February 5, 2030.
