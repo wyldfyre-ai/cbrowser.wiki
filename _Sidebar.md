@@ -1,6 +1,6 @@
 ## CBrowser Wiki
 
-**[Home](Home)** | v11.5.0
+**[Home](Home)** | v16.7.0
 
 ### Getting Started
 - [Installation](Getting-Started)
@@ -8,12 +8,19 @@
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 
-### v11.x Features ⭐ NEW
-- Self-Efficacy Trait (v11.5) ⭐
-- Satisficing Trait (v11.5) ⭐
-- Trust Calibration (v11.5) ⭐
-- Interrupt Recovery (v11.5) ⭐
-- 12 Cognitive Traits Total
+### v16.x Features ⭐ NEW
+- [Persona Questionnaire](Persona-Questionnaire) ⭐
+- 25 Cognitive Traits (v16.6.0) ⭐
+- Research-Backed Trait Mapping ⭐
+- Trait Correlations ⭐
+- 48 MCP Tools Total
+
+### v11.x Features
+- Self-Efficacy Trait (v11.5)
+- Satisficing Trait (v11.5)
+- Trust Calibration (v11.5)
+- Interrupt Recovery (v11.5)
+- 12 Core Cognitive Traits
 - Research-Backed State Systems
 
 ### v10.x Features

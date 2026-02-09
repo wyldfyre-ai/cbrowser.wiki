@@ -74,12 +74,20 @@ See [[MCP Server]] for Claude Desktop setup.
 - [[Remote MCP Server]] - Deploy for claude.ai
 - [[MCP Server]] - Claude Desktop integration
 
-### Features (v11.x) - NEW ⭐
-- **Self-Efficacy Trait** - Bandura (1977) belief in problem-solving ability (v11.5.0) ⭐
-- **Satisficing Trait** - Simon (1956) "good enough" vs. optimal decisions (v11.5.0) ⭐
-- **Trust Calibration** - Fogg (2003) website trust with 8 signal types (v11.5.0) ⭐
-- **Interrupt Recovery** - Mark (2005) task resumption after interruption (v11.5.0) ⭐
-- **12 Cognitive Traits** - Research-backed state systems for realistic simulation
+### Features (v16.x) - NEW ⭐
+- **[[Persona Questionnaire]]** - Research-backed custom persona creation (v16.6.0) ⭐
+- **25 Cognitive Traits** - Expanded from 12 to 25 research-backed traits (v16.6.0) ⭐
+- **Trait Reference Matrix** - 5 behavioral levels per trait with research citations ⭐
+- **Trait Correlations** - Automatic adjustment of related traits (e.g., low self-efficacy → high internal attribution) ⭐
+- **48 MCP Tools** - Full Claude integration with 3 new persona questionnaire tools
+- **AskUserQuestion Integration** - Create personas via Claude's structured question format
+
+### Features (v11.x)
+- **Self-Efficacy Trait** - Bandura (1977) belief in problem-solving ability (v11.5.0)
+- **Satisficing Trait** - Simon (1956) "good enough" vs. optimal decisions (v11.5.0)
+- **Trust Calibration** - Fogg (2003) website trust with 8 signal types (v11.5.0)
+- **Interrupt Recovery** - Mark (2005) task resumption after interruption (v11.5.0)
+- **12 Core Cognitive Traits** - Research-backed state systems for realistic simulation
 - **Resilience Trait** - Smith (2008) emotional recovery from setbacks (v10.7.0)
 
 ### Features (v10.x)
@@ -139,7 +147,8 @@ No other browser automation tool has these capabilities:
 | **Constitutional Safety** | Risk zones (Green/Yellow/Red/Black) prevent destructive actions | Safe to run AI agents unsupervised |
 | **Chaos Engineering** | Inject failures — network slowdown, timeouts, failed assets | Verify error handling before production incidents |
 | **Autonomous Bug Hunting** | AI explores your site and reports issues without being told what to test | Finds bugs you didn't know to look for |
-| **12 Cognitive Traits** | patience, riskTolerance, comprehension, persistence, curiosity, workingMemory, readingTendency | Model realistic user behavior, not just click timing |
+| **25 Cognitive Traits** | patience, riskTolerance, selfEfficacy, satisficing, trustCalibration, interruptRecovery + 19 more | Model realistic user behavior with research-backed correlations |
+| **Persona Questionnaire** | Build custom personas via behavioral questions with 5-level trait mapping | No more 0.5 defaults — differentiated profiles with proper research grounding |
 
 ---
 
