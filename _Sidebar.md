@@ -1,65 +1,65 @@
 ## CBrowser Wiki
 
-**[[Home]]** | v16.14.4
+**[[Home]]** | v16.15.0
 
 ### Getting Started
-- [[Getting-Started|Installation]]
+- [[Installation|Getting-Started]]
 - [[Claude-Skill-Installation]]
 - [[FAQ]]
 - [[Troubleshooting]]
 
 ### Cognitive Traits (25)
-- [[Trait-Index|Trait Index]]
+- [[Trait Index|Trait-Index]]
 - **Tier 1: Core**
-  - [[Trait-Patience|Patience]]
-  - [[Trait-RiskTolerance|Risk Tolerance]]
-  - [[Trait-Comprehension|Comprehension]]
-  - [[Trait-Persistence|Persistence]]
-  - [[Trait-Curiosity|Curiosity]]
-  - [[Trait-WorkingMemory|Working Memory]]
-  - [[Trait-ReadingTendency|Reading Tendency]]
+  - [[Patience|Trait-Patience]]
+  - [[Risk Tolerance|Trait-RiskTolerance]]
+  - [[Comprehension|Trait-Comprehension]]
+  - [[Persistence|Trait-Persistence]]
+  - [[Curiosity|Trait-Curiosity]]
+  - [[Working Memory|Trait-WorkingMemory]]
+  - [[Reading Tendency|Trait-ReadingTendency]]
 - **Tier 2: Emotional**
-  - [[Trait-Resilience|Resilience]]
-  - [[Trait-SelfEfficacy|Self-Efficacy]]
-  - [[Trait-TrustCalibration|Trust Calibration]]
-  - [[Trait-InterruptRecovery|Interrupt Recovery]]
+  - [[Resilience|Trait-Resilience]]
+  - [[Self-Efficacy|Trait-SelfEfficacy]]
+  - [[Trust Calibration|Trait-TrustCalibration]]
+  - [[Interrupt Recovery|Trait-InterruptRecovery]]
 - **Tier 3: Decision-Making**
-  - [[Trait-Satisficing|Satisficing]]
-  - [[Trait-InformationForaging|Information Foraging]]
-  - [[Trait-AnchoringBias|Anchoring Bias]]
-  - [[Trait-TimeHorizon|Time Horizon]]
-  - [[Trait-AttributionStyle|Attribution Style]]
+  - [[Satisficing|Trait-Satisficing]]
+  - [[Information Foraging|Trait-InformationForaging]]
+  - [[Anchoring Bias|Trait-AnchoringBias]]
+  - [[Time Horizon|Trait-TimeHorizon]]
+  - [[Attribution Style|Trait-AttributionStyle]]
 - **Tier 4: Planning**
-  - [[Trait-MetacognitivePlanning|Metacognitive Planning]]
-  - [[Trait-ProceduralFluency|Procedural Fluency]]
-  - [[Trait-TransferLearning|Transfer Learning]]
+  - [[Metacognitive Planning|Trait-MetacognitivePlanning]]
+  - [[Procedural Fluency|Trait-ProceduralFluency]]
+  - [[Transfer Learning|Trait-TransferLearning]]
 - **Tier 5: Perception**
-  - [[Trait-ChangeBlindness|Change Blindness]]
-  - [[Trait-MentalModelRigidity|Mental Model Rigidity]]
+  - [[Change Blindness|Trait-ChangeBlindness]]
+  - [[Mental Model Rigidity|Trait-MentalModelRigidity]]
 - **Tier 6: Social**
-  - [[Trait-AuthoritySensitivity|Authority Sensitivity]]
-  - [[Trait-EmotionalContagion|Emotional Contagion]]
-  - [[Trait-FOMO|FOMO]]
-  - [[Trait-SocialProofSensitivity|Social Proof]]
+  - [[Authority Sensitivity|Trait-AuthoritySensitivity]]
+  - [[Emotional Contagion|Trait-EmotionalContagion]]
+  - [[FOMO|Trait-FOMO]]
+  - [[Social Proof|Trait-SocialProofSensitivity]]
 
 ### Personas (9)
-- [[Persona-Index|Persona Index]]
+- [[Persona Index|Persona-Index]]
 - **General Users**
-  - [[Persona-PowerUser|Power User]]
-  - [[Persona-FirstTimer|First Timer]]
-  - [[Persona-MobileUser|Mobile User]]
-  - [[Persona-ImpatientUser|Impatient User]]
+  - [[Power User|Persona-PowerUser]]
+  - [[First Timer|Persona-FirstTimer]]
+  - [[Mobile User|Persona-MobileUser]]
+  - [[Impatient User|Persona-ImpatientUser]]
 - **Accessibility**
-  - [[Persona-ElderlyUser|Elderly User]]
-  - [[Persona-ScreenReaderUser|Screen Reader]]
-  - [[Persona-MotorTremor|Motor Tremor]]
-  - [[Persona-LowVision|Low Vision]]
-  - [[Persona-ADHD|ADHD]]
+  - [[Elderly User|Persona-ElderlyUser]]
+  - [[Screen Reader|Persona-ScreenReaderUser]]
+  - [[Motor Tremor|Persona-MotorTremor]]
+  - [[Low Vision|Persona-LowVision]]
+  - [[ADHD|Persona-ADHD]]
 
 ### Research
 - [[Bibliography]]
 - [[Research-Methodology]]
-- [[Values-Research|Values Framework]]
+- [[Values Framework|Values-Framework]]
 
 ### Cognitive Features
 - [[Cognitive-User-Simulation]]
