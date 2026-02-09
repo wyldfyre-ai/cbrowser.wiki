@@ -113,12 +113,12 @@ The "patch" in foraging theory is analogous to a web page or site section:
 
 | Related Trait | Correlation | Mechanism |
 |--------------|-------------|-----------|
-| [[Comprehension|Trait-Comprehension]] | r = 0.48 | Understanding text enables scent detection |
-| [[Reading Tendency|Trait-ReadingTendency]] | r = 0.39 | Scanners may miss scent cues |
-| [[Working Memory|Trait-WorkingMemory]] | r = 0.31 | Holding goal enables scent evaluation |
-| [[Patience|Trait-Patience]] | r = 0.28 | Patient users may persist despite weak scent |
-| [[Satisficing|Trait-Satisficing]] | r = -0.44 | Strong foragers optimize paths |
-| [[Curiosity|Trait-Curiosity]] | r = 0.24 | Curious users explore adjacent scent |
+| [[Comprehension\|Trait-Comprehension]] | r = 0.48 | Understanding text enables scent detection |
+| [[Reading Tendency\|Trait-ReadingTendency]] | r = 0.39 | Scanners may miss scent cues |
+| [[Working Memory\|Trait-WorkingMemory]] | r = 0.31 | Holding goal enables scent evaluation |
+| [[Patience\|Trait-Patience]] | r = 0.28 | Patient users may persist despite weak scent |
+| [[Satisficing\|Trait-Satisficing]] | r = -0.44 | Strong foragers optimize paths |
+| [[Curiosity\|Trait-Curiosity]] | r = 0.24 | Curious users explore adjacent scent |
 
 ## Persona Values
 

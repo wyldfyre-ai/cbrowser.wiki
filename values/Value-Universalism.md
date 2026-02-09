@@ -76,10 +76,10 @@ Nielsen. (2015). *The sustainability imperative: New insights on consumer expect
 
 | Value | Relationship |
 |-------|--------------|
-| [[Benevolence|Value-Benevolence]] | Compatible — both in Self-Transcendence cluster |
-| [[Self-Direction|Value-SelfDirection]] | Adjacent — both openness-oriented |
-| [[Power|Value-Power]] | Opposing — equality vs. hierarchy |
-| [[Achievement|Value-Achievement]] | Opposing — collective vs. personal success |
+| [[Benevolence\|Value-Benevolence]] | Compatible — both in Self-Transcendence cluster |
+| [[Self-Direction\|Value-SelfDirection]] | Adjacent — both openness-oriented |
+| [[Power\|Value-Power]] | Opposing — equality vs. hierarchy |
+| [[Achievement\|Value-Achievement]] | Opposing — collective vs. personal success |
 
 ---
 

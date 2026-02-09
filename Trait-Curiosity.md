@@ -73,11 +73,11 @@ Loewenstein (1994) extended Berlyne's work:
 
 | Related Trait | Correlation | Mechanism |
 |---------------|-------------|-----------|
-| [[Risk Tolerance|Trait-RiskTolerance]] | r = 0.44 | Curiosity accepts risk of unknown content |
-| [[Information Foraging|Trait-InformationForaging]] | r = 0.51 | Curiosity drives broader foraging patterns |
-| [[Working Memory|Trait-WorkingMemory]] | r = 0.28 | Capacity limits exploration complexity |
-| [[Patience|Trait-Patience]] | r = 0.32 | Time allows for exploration |
-| [[Persistence|Trait-Persistence]] | r = 0.35 | Persistence enables deep curiosity dives |
+| [[Risk Tolerance\|Trait-RiskTolerance]] | r = 0.44 | Curiosity accepts risk of unknown content |
+| [[Information Foraging\|Trait-InformationForaging]] | r = 0.51 | Curiosity drives broader foraging patterns |
+| [[Working Memory\|Trait-WorkingMemory]] | r = 0.28 | Capacity limits exploration complexity |
+| [[Patience\|Trait-Patience]] | r = 0.32 | Time allows for exploration |
+| [[Persistence\|Trait-Persistence]] | r = 0.35 | Persistence enables deep curiosity dives |
 
 ## Impact on Web Behavior
 
@@ -130,12 +130,12 @@ High curiosity users click:
 
 | Persona | Curiosity Value | Rationale |
 |---------|-----------------|-----------|
-| [[Rushed Professional|Persona-RushedProfessional]] | 0.2 | No time for exploration |
-| [[Distracted Parent|Persona-DistractedParent]] | 0.3 | Task-focused due to time pressure |
-| [[Anxious First-Timer|Persona-AnxiousFirstTimer]] | 0.35 | Fear limits exploration |
-| [[Methodical Senior|Persona-MethodicalSenior]] | 0.55 | Thorough but not exploratory |
-| [[Tech-Savvy Explorer|Persona-TechSavvyExplorer]] | 0.9 | Exploration is intrinsically rewarding |
-| [[Impulsive Shopper|Persona-ImpulsiveShopper]] | 0.65 | Curious about products, not features |
+| [[Rushed Professional\|Persona-RushedProfessional]] | 0.2 | No time for exploration |
+| [[Distracted Parent\|Persona-DistractedParent]] | 0.3 | Task-focused due to time pressure |
+| [[Anxious First-Timer\|Persona-AnxiousFirstTimer]] | 0.35 | Fear limits exploration |
+| [[Methodical Senior\|Persona-MethodicalSenior]] | 0.55 | Thorough but not exploratory |
+| [[Tech-Savvy Explorer\|Persona-TechSavvyExplorer]] | 0.9 | Exploration is intrinsically rewarding |
+| [[Impulsive Shopper\|Persona-ImpulsiveShopper]] | 0.65 | Curious about products, not features |
 
 ## UX Design Implications
 

@@ -70,11 +70,11 @@ Miller discovered that while raw information capacity is limited, we can increas
 
 | Related Trait | Correlation | Mechanism |
 |---------------|-------------|-----------|
-| [[Comprehension|Trait-Comprehension]] | r = 0.52 | Memory capacity enables complex understanding |
-| [[Procedural Fluency|Trait-ProceduralFluency]] | r = 0.45 | Procedure execution requires memory |
-| [[Metacognitive Planning|Trait-MetacognitivePlanning]] | r = 0.48 | Planning requires holding multiple options |
-| [[Curiosity|Trait-Curiosity]] | r = 0.28 | Limited memory restricts exploration |
-| [[Interrupt Recovery|Trait-InterruptRecovery]] | r = 0.41 | Memory enables task resumption |
+| [[Comprehension\|Trait-Comprehension]] | r = 0.52 | Memory capacity enables complex understanding |
+| [[Procedural Fluency\|Trait-ProceduralFluency]] | r = 0.45 | Procedure execution requires memory |
+| [[Metacognitive Planning\|Trait-MetacognitivePlanning]] | r = 0.48 | Planning requires holding multiple options |
+| [[Curiosity\|Trait-Curiosity]] | r = 0.28 | Limited memory restricts exploration |
+| [[Interrupt Recovery\|Trait-InterruptRecovery]] | r = 0.41 | Memory enables task resumption |
 
 ## Impact on Web Behavior
 
@@ -135,12 +135,12 @@ Sweller's Cognitive Load Theory (1988) extends Miller's work:
 
 | Persona | Working Memory Value | Rationale |
 |---------|----------------------|-----------|
-| [[Distracted Parent|Persona-DistractedParent]] | 0.35 | Divided attention reduces available WM |
-| [[Anxious First-Timer|Persona-AnxiousFirstTimer]] | 0.4 | Anxiety consumes WM capacity |
-| [[Methodical Senior|Persona-MethodicalSenior]] | 0.45 | Age-related decline, compensated by strategy |
-| [[Rushed Professional|Persona-RushedProfessional]] | 0.55 | Distraction reduces available capacity |
-| [[Tech-Savvy Explorer|Persona-TechSavvyExplorer]] | 0.75 | Practice and familiarity increase effective capacity |
-| [[Power User|Persona-PowerUser]] | 0.85 | High baseline plus extensive chunking |
+| [[Distracted Parent\|Persona-DistractedParent]] | 0.35 | Divided attention reduces available WM |
+| [[Anxious First-Timer\|Persona-AnxiousFirstTimer]] | 0.4 | Anxiety consumes WM capacity |
+| [[Methodical Senior\|Persona-MethodicalSenior]] | 0.45 | Age-related decline, compensated by strategy |
+| [[Rushed Professional\|Persona-RushedProfessional]] | 0.55 | Distraction reduces available capacity |
+| [[Tech-Savvy Explorer\|Persona-TechSavvyExplorer]] | 0.75 | Practice and familiarity increase effective capacity |
+| [[Power User\|Persona-PowerUser]] | 0.85 | High baseline plus extensive chunking |
 
 ## UX Design Implications
 

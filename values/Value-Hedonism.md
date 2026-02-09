@@ -77,10 +77,10 @@ Venkatesh, V., Thong, J. Y., & Xu, X. (2012). Consumer acceptance and use of inf
 
 | Value | Relationship |
 |-------|--------------|
-| [[Stimulation|Value-Stimulation]] | Adjacent — both seek experiences |
-| [[Achievement|Value-Achievement]] | Adjacent — both self-focused |
-| [[Benevolence|Value-Benevolence]] | Distant — self vs. other focus |
-| [[Tradition|Value-Tradition]] | Opposing — indulgence vs. restraint |
+| [[Stimulation\|Value-Stimulation]] | Adjacent — both seek experiences |
+| [[Achievement\|Value-Achievement]] | Adjacent — both self-focused |
+| [[Benevolence\|Value-Benevolence]] | Distant — self vs. other focus |
+| [[Tradition\|Value-Tradition]] | Opposing — indulgence vs. restraint |
 
 ---
 

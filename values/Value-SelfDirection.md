@@ -78,10 +78,10 @@ Deci, E. L., & Ryan, R. M. (2000). The "what" and "why" of goal pursuits: Human 
 
 | Value | Relationship |
 |-------|--------------|
-| [[Stimulation|Value-Stimulation]] | Compatible — both in Openness cluster |
-| [[Conformity|Value-Conformity]] | Opposing — follows vs. questions norms |
-| [[Tradition|Value-Tradition]] | Opposing — innovation vs. heritage |
-| [[Power|Value-Power]] | Adjacent — control orientation |
+| [[Stimulation\|Value-Stimulation]] | Compatible — both in Openness cluster |
+| [[Conformity\|Value-Conformity]] | Opposing — follows vs. questions norms |
+| [[Tradition\|Value-Tradition]] | Opposing — innovation vs. heritage |
+| [[Power\|Value-Power]] | Adjacent — control orientation |
 
 ---
 

@@ -63,11 +63,11 @@ Duckworth's Grit Scale measures two factors relevant to web behavior:
 
 | Related Trait | Correlation | Mechanism |
 |---------------|-------------|-----------|
-| [[Patience|Trait-Patience]] | r = 0.45 | Both load on conscientiousness |
-| [[Resilience|Trait-Resilience]] | r = 0.52 | Emotional recovery enables persistence |
-| [[Self-Efficacy|Trait-SelfEfficacy]] | r = 0.48 | Confidence fuels continued effort |
-| [[Metacognitive Planning|Trait-MetacognitivePlanning]] | r = 0.41 | Planning enables strategic persistence |
-| [[Attribution Style|Trait-AttributionStyle]] | r = 0.39 | Internal locus promotes persistence |
+| [[Patience\|Trait-Patience]] | r = 0.45 | Both load on conscientiousness |
+| [[Resilience\|Trait-Resilience]] | r = 0.52 | Emotional recovery enables persistence |
+| [[Self-Efficacy\|Trait-SelfEfficacy]] | r = 0.48 | Confidence fuels continued effort |
+| [[Metacognitive Planning\|Trait-MetacognitivePlanning]] | r = 0.41 | Planning enables strategic persistence |
+| [[Attribution Style\|Trait-AttributionStyle]] | r = 0.39 | Internal locus promotes persistence |
 
 ## Impact on Web Behavior
 
@@ -109,12 +109,12 @@ Very High: Exhaust all options (5+ attempts)
 
 | Persona | Persistence Value | Rationale |
 |---------|-------------------|-----------|
-| [[Rushed Professional|Persona-RushedProfessional]] | 0.3 | Values time over persistence |
-| [[Distracted Parent|Persona-DistractedParent]] | 0.35 | Interruptions prevent sustained effort |
-| [[Anxious First-Timer|Persona-AnxiousFirstTimer]] | 0.4 | Anxiety undermines persistence |
-| [[Impulsive Shopper|Persona-ImpulsiveShopper]] | 0.25 | Low frustration tolerance |
-| [[Methodical Senior|Persona-MethodicalSenior]] | 0.75 | Patient and thorough |
-| [[Tech-Savvy Explorer|Persona-TechSavvyExplorer]] | 0.8 | Challenges are interesting problems |
+| [[Rushed Professional\|Persona-RushedProfessional]] | 0.3 | Values time over persistence |
+| [[Distracted Parent\|Persona-DistractedParent]] | 0.35 | Interruptions prevent sustained effort |
+| [[Anxious First-Timer\|Persona-AnxiousFirstTimer]] | 0.4 | Anxiety undermines persistence |
+| [[Impulsive Shopper\|Persona-ImpulsiveShopper]] | 0.25 | Low frustration tolerance |
+| [[Methodical Senior\|Persona-MethodicalSenior]] | 0.75 | Patient and thorough |
+| [[Tech-Savvy Explorer\|Persona-TechSavvyExplorer]] | 0.8 | Challenges are interesting problems |
 
 ## UX Design Implications
 

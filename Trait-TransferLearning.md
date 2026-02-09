@@ -107,11 +107,11 @@ Based on Barnett & Ceci (2002), transfer distance affects success rate:
 
 | Related Trait | Correlation | Research Basis |
 |---------------|-------------|----------------|
-| [[Comprehension|Trait-Comprehension]] | r = 0.61 | Deep comprehension enables recognition of structural similarities (Chi et al., 1981) |
-| [[Procedural Fluency|Trait-ProceduralFluency]] | r = 0.62 | Fluent procedures are more transferable than struggling procedures (Anderson, 1982) |
-| [[Metacognitive Planning|Trait-MetacognitivePlanning]] | r = 0.54 | Metacognition enables explicit strategy transfer (Perkins & Salomon, 1992) |
-| [[Working Memory|Trait-WorkingMemory]] | r = 0.45 | Holding source and target representations requires working memory (Gentner, 1983) |
-| [[Curiosity|Trait-Curiosity]] | r = 0.38 | Curious exploration facilitates pattern discovery (Berlyne, 1960) |
+| [[Comprehension\|Trait-Comprehension]] | r = 0.61 | Deep comprehension enables recognition of structural similarities (Chi et al., 1981) |
+| [[Procedural Fluency\|Trait-ProceduralFluency]] | r = 0.62 | Fluent procedures are more transferable than struggling procedures (Anderson, 1982) |
+| [[Metacognitive Planning\|Trait-MetacognitivePlanning]] | r = 0.54 | Metacognition enables explicit strategy transfer (Perkins & Salomon, 1992) |
+| [[Working Memory\|Trait-WorkingMemory]] | r = 0.45 | Holding source and target representations requires working memory (Gentner, 1983) |
+| [[Curiosity\|Trait-Curiosity]] | r = 0.38 | Curious exploration facilitates pattern discovery (Berlyne, 1960) |
 
 ## Persona Values
 

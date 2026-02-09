@@ -77,10 +77,10 @@ Wiedmann, K. P., Hennigs, N., Schmidt, S., & Wuestefeld, T. (2011). The importan
 
 | Value | Relationship |
 |-------|--------------|
-| [[Conformity|Value-Conformity]] | Compatible — both in Conservation cluster |
-| [[Security|Value-Security]] | Compatible — both in Conservation cluster |
-| [[Self-Direction|Value-SelfDirection]] | Opposing — heritage vs. innovation |
-| [[Stimulation|Value-Stimulation]] | Opposing — stability vs. novelty |
+| [[Conformity\|Value-Conformity]] | Compatible — both in Conservation cluster |
+| [[Security\|Value-Security]] | Compatible — both in Conservation cluster |
+| [[Self-Direction\|Value-SelfDirection]] | Opposing — heritage vs. innovation |
+| [[Stimulation\|Value-Stimulation]] | Opposing — stability vs. novelty |
 
 ---
 

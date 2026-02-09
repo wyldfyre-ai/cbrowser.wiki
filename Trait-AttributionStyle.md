@@ -141,12 +141,12 @@ The three dimensions create distinct patterns:
 
 | Related Trait | Correlation | Mechanism |
 |--------------|-------------|-----------|
-| [[Self-Efficacy|Trait-SelfEfficacy]] | r = 0.52 | Internal attribution builds confidence |
-| [[Persistence|Trait-Persistence]] | r = 0.41 | Internal + controllable = retry motivation |
-| [[Resilience|Trait-Resilience]] | r = 0.38 | Attribution style affects recovery |
-| [[Trust Calibration|Trait-TrustCalibration]] | r = -0.26 | External attributors distrust systems |
-| [[Patience|Trait-Patience]] | r = 0.23 | Internal attributors invest patience in self-improvement |
-| [[Comprehension|Trait-Comprehension]] | r = 0.19 | Understanding reduces need for external blame |
+| [[Self-Efficacy\|Trait-SelfEfficacy]] | r = 0.52 | Internal attribution builds confidence |
+| [[Persistence\|Trait-Persistence]] | r = 0.41 | Internal + controllable = retry motivation |
+| [[Resilience\|Trait-Resilience]] | r = 0.38 | Attribution style affects recovery |
+| [[Trust Calibration\|Trait-TrustCalibration]] | r = -0.26 | External attributors distrust systems |
+| [[Patience\|Trait-Patience]] | r = 0.23 | Internal attributors invest patience in self-improvement |
+| [[Comprehension\|Trait-Comprehension]] | r = 0.19 | Understanding reduces need for external blame |
 
 ## Persona Values
 

@@ -77,10 +77,10 @@ Goldstein, N. J., Cialdini, R. B., & Griskevicius, V. (2008). A room with a view
 
 | Value | Relationship |
 |-------|--------------|
-| [[Security|Value-Security]] | Compatible — both in Conservation cluster |
-| [[Tradition|Value-Tradition]] | Compatible — both in Conservation cluster |
-| [[Self-Direction|Value-SelfDirection]] | Opposing — following vs. questioning norms |
-| [[Stimulation|Value-Stimulation]] | Opposing — safety vs. novelty |
+| [[Security\|Value-Security]] | Compatible — both in Conservation cluster |
+| [[Tradition\|Value-Tradition]] | Compatible — both in Conservation cluster |
+| [[Self-Direction\|Value-SelfDirection]] | Opposing — following vs. questioning norms |
+| [[Stimulation\|Value-Stimulation]] | Opposing — safety vs. novelty |
 
 ---
 

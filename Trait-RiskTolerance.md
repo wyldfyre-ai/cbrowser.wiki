@@ -52,11 +52,11 @@ Tversky, A., & Kahneman, D. (1992). Advances in prospect theory: Cumulative repr
 
 | Related Trait | Correlation | Mechanism |
 |---------------|-------------|-----------|
-| [[Trust Calibration|Trait-TrustCalibration]] | r = -0.48 | Risk-averse users have stricter trust requirements |
-| [[Self-Efficacy|Trait-SelfEfficacy]] | r = 0.35 | Confident users take more risks |
-| [[Patience|Trait-Patience]] | r = -0.22 | Impatient users skip risk evaluation |
-| [[Curiosity|Trait-Curiosity]] | r = 0.44 | Curious users accept risk to explore |
-| [[FOMO|Trait-FOMO]] | r = 0.38 | Fear of missing out overrides risk concerns |
+| [[Trust Calibration\|Trait-TrustCalibration]] | r = -0.48 | Risk-averse users have stricter trust requirements |
+| [[Self-Efficacy\|Trait-SelfEfficacy]] | r = 0.35 | Confident users take more risks |
+| [[Patience\|Trait-Patience]] | r = -0.22 | Impatient users skip risk evaluation |
+| [[Curiosity\|Trait-Curiosity]] | r = 0.44 | Curious users accept risk to explore |
+| [[FOMO\|Trait-FOMO]] | r = 0.38 | Fear of missing out overrides risk concerns |
 
 ## Prospect Theory Application
 
@@ -106,12 +106,12 @@ Very Risk-Seeking: Submits any form without hesitation
 
 | Persona | Risk Tolerance Value | Rationale |
 |---------|----------------------|-----------|
-| [[Anxious First-Timer|Persona-AnxiousFirstTimer]] | 0.2 | High uncertainty amplifies risk perception |
-| [[Methodical Senior|Persona-MethodicalSenior]] | 0.3 | Cautious, has experienced scams |
-| [[Distracted Parent|Persona-DistractedParent]] | 0.35 | Protective instinct, limited verification time |
-| [[Rushed Professional|Persona-RushedProfessional]] | 0.55 | Trades security for speed on familiar sites |
-| [[Tech-Savvy Explorer|Persona-TechSavvyExplorer]] | 0.75 | Confident in detecting risks, explores freely |
-| [[Impulsive Shopper|Persona-ImpulsiveShopper]] | 0.8 | Emotion overrides risk calculation |
+| [[Anxious First-Timer\|Persona-AnxiousFirstTimer]] | 0.2 | High uncertainty amplifies risk perception |
+| [[Methodical Senior\|Persona-MethodicalSenior]] | 0.3 | Cautious, has experienced scams |
+| [[Distracted Parent\|Persona-DistractedParent]] | 0.35 | Protective instinct, limited verification time |
+| [[Rushed Professional\|Persona-RushedProfessional]] | 0.55 | Trades security for speed on familiar sites |
+| [[Tech-Savvy Explorer\|Persona-TechSavvyExplorer]] | 0.75 | Confident in detecting risks, explores freely |
+| [[Impulsive Shopper\|Persona-ImpulsiveShopper]] | 0.8 | Emotion overrides risk calculation |
 
 ## UX Design Implications
 

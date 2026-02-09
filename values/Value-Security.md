@@ -79,10 +79,10 @@ Fogg, B. J. (2003). Prominence-interpretation theory: Explaining how people asse
 
 | Value | Relationship |
 |-------|--------------|
-| [[Conformity|Value-Conformity]] | Compatible — both in Conservation cluster |
-| [[Tradition|Value-Tradition]] | Compatible — both in Conservation cluster |
-| [[Stimulation|Value-Stimulation]] | Opposing — stability vs. novelty |
-| [[Self-Direction|Value-SelfDirection]] | Distant — different focus |
+| [[Conformity\|Value-Conformity]] | Compatible — both in Conservation cluster |
+| [[Tradition\|Value-Tradition]] | Compatible — both in Conservation cluster |
+| [[Stimulation\|Value-Stimulation]] | Opposing — stability vs. novelty |
+| [[Self-Direction\|Value-SelfDirection]] | Distant — different focus |
 
 ---
 
