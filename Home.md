@@ -76,7 +76,7 @@ See [[MCP-Server]] for Claude Desktop setup.
 - [[Remote-MCP-Server]] - Deploy for claude.ai
 - [[MCP-Server]] - Claude Desktop integration
 
-### Cognitive Documentation (v16.15.0)
+### Cognitive Documentation (v17.x)
 - **[[Trait Index|Trait-Index]]** - All 25 cognitive traits with research citations
 - **[[Persona Index|Persona-Index]]** - 9 pre-configured user personas
 - **[[Values Index|Values-Index]]** - Schwartz's 10 universal values
@@ -89,7 +89,7 @@ See [[MCP-Server]] for Claude Desktop setup.
 - **25 Cognitive Traits** - Expanded from 12 to 25 research-backed traits (v16.6.0)
 - **Trait Reference Matrix** - 5 behavioral levels per trait with research citations
 - **Trait Correlations** - Automatic adjustment of related traits (e.g., low self-efficacy → high internal attribution)
-- **48 MCP Tools** - Full Claude integration with 3 new persona questionnaire tools
+- **68 MCP Tools** - Full Claude integration with cognitive, persona, and analysis tools
 - **AskUserQuestion Integration** - Create personas via Claude's structured question format
 
 ### Features (v11.x)

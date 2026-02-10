@@ -192,7 +192,7 @@ sudo nginx -t && sudo systemctl reload nginx
 
 ## Available Tools
 
-The remote MCP server provides 43 tools:
+The remote MCP server provides 52 tools:
 
 ### Core Tools
 
