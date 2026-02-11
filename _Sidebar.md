@@ -74,6 +74,25 @@
 - [[Performance-Regression]]
 - [[Test-Coverage-Map]]
 
+### Tools Reference (82)
+- [[Tools Overview|Tools-Overview]]
+- **By Category**
+  - [[Browser Automation|Tools-Browser-Automation]] (12)
+  - [[Cognitive Journeys|Tools-Cognitive-Journeys]] (6)
+  - [[Persona System|Tools-Persona-System]] (15)
+  - [[Testing & Quality|Tools-Testing-Quality]] (7)
+  - [[Visual & Performance|Tools-Visual-Performance]] (10)
+  - [[Marketing Intelligence|Tools-Marketing-Intelligence]] (11)
+  - [[Accessibility|Tools-Accessibility]] (7)
+  - [[Session & State|Tools-Session-State]] (14)
+- **Flagship Tools**
+  - [[Cognitive Journey|Tool-Cognitive-Journey-Autonomous]]
+  - [[Empathy Audit|Tool-Empathy-Audit]]
+  - [[Hunt Bugs|Tool-Hunt-Bugs]]
+  - [[Competitive Benchmark|Tool-Competitive-Benchmark]]
+  - [[Persona Creation|Tool-Persona-Create]]
+  - [[Marketing Campaigns|Tool-Marketing-Campaign]]
+
 ### UX Analysis
 - [[UX-Analysis-Suite]]
 - [[API-Free-Cognitive-Features]]
