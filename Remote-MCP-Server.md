@@ -27,14 +27,14 @@ Try CBrowser without any setup:
 
 | | |
 |---|---|
-| **URL** | `https://cbrowser-mcp-demo.wyldfyre.ai/mcp` |
+| **URL** | `https://demo.cbrowser.ai/mcp` |
 | **Auth** | None required |
 | **Rate Limit** | 5 requests/minute, burst of 10 |
 | **Purpose** | Evaluation only |
 
 1. Go to [claude.ai](https://claude.ai)
 2. Open **Settings → Integrations → Custom MCP Servers**
-3. Add: `https://cbrowser-mcp-demo.wyldfyre.ai/mcp`
+3. Add: `https://demo.cbrowser.ai/mcp`
 4. Click **Connect**
 
 ### Option 2: Deploy Your Own Authenticated Server
